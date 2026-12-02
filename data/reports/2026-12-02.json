@@ -25,7 +25,15 @@
     "Choc porte AV D"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90209098.jpg"
+   "photo": "data/photos/90209098.jpg",
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Choc porte avant droite et aile (photo)",
+     "level": 2
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 2,
@@ -49,7 +57,10 @@
     "CT à lire"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90267412.jpg"
+   "photo": "data/photos/90267412.jpg",
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false
   },
   {
    "rank": 3,
@@ -73,7 +84,15 @@
     "Plage arrière"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90245421.jpg"
+   "photo": "data/photos/90245421.jpg",
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Plage arrière manquante",
+     "level": 1
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 4,
@@ -99,7 +118,23 @@
     "Capot décalé"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90245420.jpg"
+   "photo": "data/photos/90245420.jpg",
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Capot mal aligné, petit choc avant (photo)",
+     "level": 2
+    },
+    {
+     "label": "Direction à contrôler",
+     "level": 3
+    },
+    {
+     "label": "Voyant moteur, boîtier papillon",
+     "level": 3
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 5,
@@ -123,7 +158,15 @@
     "EcoBoost"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90245424.jpg"
+   "photo": "data/photos/90245424.jpg",
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Moteur 1.0 EcoBoost : courroie et refroidissement à vérifier",
+     "level": 2
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 6,
@@ -147,7 +190,15 @@
     "Capot décalé"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90266853.jpg"
+   "photo": "data/photos/90266853.jpg",
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Capot légèrement décalé (photo)",
+     "level": 2
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 7,
@@ -171,7 +222,15 @@
     "Boîte auto"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90266838.jpg"
+   "photo": "data/photos/90266838.jpg",
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Boîte automatique à tester (215 000 km)",
+     "level": 2
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 8,
@@ -195,7 +254,15 @@
     "Grêle"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90195740.jpg"
+   "photo": "data/photos/90195740.jpg",
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Carrosserie grêlée : débosselage sans peinture",
+     "level": 3
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 9,
@@ -219,7 +286,15 @@
     "Grêle"
    ],
    "maxBid": 2560,
-   "photo": "data/photos/90196176.jpg"
+   "photo": "data/photos/90196176.jpg",
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Carrosserie grêlée : débosselage sans peinture",
+     "level": 3
+    }
+   ],
+   "ctRead": false
   },
   {
    "rank": 10,
@@ -241,7 +316,10 @@
    "notes": "Break, kilométrage élevé. Estimation 1 900 €.",
    "flags": [],
    "maxBid": 2560,
-   "photo": "data/photos/90196401.jpg"
+   "photo": "data/photos/90196401.jpg",
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false
   }
  ]
 }
