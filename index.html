@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#070a12">
+<meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Radar Auto">
@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Radar Enchères Auto</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap">
 <style>
 /* Layout: single-column HUD for the phone — header scanner, day selector, summary strip, stacked deal cards. Single dark look by choice. */
 :root{
@@ -116,6 +116,122 @@ h1{font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.
 .focus{font-family:var(--mono);font-size:.7rem;color:var(--accent2);padding:0 max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px))}
 @media (max-width:380px){.nums{grid-template-columns:repeat(2,1fr)}}
 body{margin:0}
+/* ---- Thème épuré (noir mat, typo fine, voiture en grand) ---- */
+:root{
+  --bg:#000; --panel:#111113; --panel2:#17171a; --line:#232327;
+  --fg:#f4f4f5; --muted:#8e8e93; --accent:#3e6ae1; --accent2:#f4f4f5;
+  --good:#f4f4f5; --warn:#d9a441; --bad:#e5484d;
+  --display:"Manrope",ui-sans-serif,system-ui,sans-serif;
+  --body:"Manrope",ui-sans-serif,system-ui,sans-serif;
+  --mono:"Manrope",ui-sans-serif,system-ui,sans-serif;
+}
+body{background-image:none;font-weight:400;letter-spacing:.005em}
+header{padding:18px 0 8px;background:linear-gradient(#000 75%,transparent)}
+.radar{display:none}
+h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:uppercase}
+.sub{font-size:.78rem;letter-spacing:.02em;text-transform:none;margin-top:2px}
+.days{gap:22px;padding:16px 0 4px;border-bottom:1px solid var(--line)}
+.day{border:0;background:none;border-radius:0;padding:0 0 10px;font-size:.88rem;font-weight:500;color:var(--muted);text-transform:capitalize}
+.day[aria-pressed="true"]{background:none;color:var(--fg);font-weight:600;box-shadow:inset 0 -2px 0 var(--fg)}
+.stats{gap:0;border-bottom:1px solid var(--line);padding-bottom:16px}
+.stat{background:none;border:0;border-radius:0;padding:4px 0;text-align:center}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{font-weight:300;font-size:1.7rem;letter-spacing:-.01em}
+.stat span{font-size:.7rem;letter-spacing:.04em;text-transform:none}
+.sort{justify-content:center;gap:4px;font-size:.78rem;background:var(--panel);border-radius:999px;padding:4px;align-self:center}
+.sort button{border:0;border-radius:999px;padding:7px 14px;color:var(--muted);font-weight:500}
+.sort button[aria-pressed="true"]{background:#2a2a2e;color:var(--fg);border:0}
+.list{gap:34px}
+.card{background:none;border:0;border-radius:0;overflow:visible}
+.card::before{display:none}
+.photo{border-radius:22px;background-color:var(--panel);aspect-ratio:4/3}
+.photo::after{background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.35) 30%,rgba(0,0,0,0) 48%,rgba(0,0,0,0) 72%,rgba(0,0,0,.5) 100%)}
+.photo .scan{display:none}
+.rank{top:auto;bottom:12px;left:14px;background:rgba(0,0,0,.55);border:0;color:var(--fg);font-weight:500;font-size:.75rem;letter-spacing:.06em;border-radius:999px;padding:5px 11px}
+.photo .ring{top:auto;bottom:8px;right:10px;width:54px;height:54px;background:rgba(0,0,0,.55)}
+.ring text{font-family:var(--display);font-weight:500}
+.over{top:16px;bottom:auto;left:18px;right:18px}
+.over .title{font-weight:500;font-size:1.32rem;letter-spacing:-.01em;line-height:1.2;text-shadow:none}
+.meta{font-size:.78rem;color:#c7c7cc;gap:2px 12px}
+.cd{color:var(--fg);font-weight:600}
+.more{display:none}
+.nums{background:none;border:0;gap:0;margin-top:14px;grid-template-columns:repeat(4,1fr)}
+.nums div{background:none;padding:2px 4px;text-align:center}
+.nums div+div{border-left:1px solid var(--line)}
+.nums span{font-size:.68rem;letter-spacing:.02em;text-transform:none}
+.nums b{font-weight:400;font-size:1.02rem}
+.pos{color:var(--fg)}
+.body{border-top:0;padding:16px 4px 0}
+.bars{font-size:.8rem;gap:8px 12px}
+.bar{height:3px;background:#2a2a2e}
+.bar i{background:var(--fg)}
+.notes{color:#d1d1d6}
+.flag{border:0;background:rgba(217,164,65,.14);color:var(--warn);border-radius:999px;padding:4px 10px;font-size:.72rem}
+.btn{font-family:var(--body);font-weight:600;letter-spacing:.02em;text-transform:none;font-size:.88rem;color:#000;background:var(--fg);border-radius:6px;padding:11px 18px}
+.btn.ghost{color:var(--fg);border:0;background:#2a2a2e}
+.empty,.status{border:0;background:var(--panel)}
+.fab{background:var(--panel2);color:var(--fg);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.6);font-family:var(--body);font-weight:600;letter-spacing:.02em;text-transform:none;font-size:.88rem;padding:13px 20px}
+.sheet{background:#111113;border-top:0;border-radius:22px 22px 0 0}
+.sh-head b{font-family:var(--body);font-weight:600;letter-spacing:.02em;text-transform:none}
+.sh-head button{border:0;background:#2a2a2e;color:var(--fg);border-radius:999px}
+.msg.u{background:var(--accent);border:0;color:#fff}
+.msg.a{background:#1c1c1f;border:0}
+.chips button{border:0;background:#1c1c1f;color:var(--fg)}
+.ask textarea{background:#1c1c1f;border:0}
+.ask button{background:var(--fg);color:#000;font-family:var(--body);text-transform:none;letter-spacing:.02em;border-radius:12px}
+.focus{color:var(--muted)}
+.foot{font-size:.72rem}
+@media (max-width:380px){.nums{grid-template-columns:repeat(2,1fr);row-gap:10px}.nums div:nth-child(3){border-left:0}}
+
+/* ---- Interactions ---- */
+.tools{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.seg{display:flex;background:var(--panel);border-radius:999px;padding:4px}
+.seg button,.favf{font:inherit;font-size:.8rem;font-weight:500;color:var(--muted);background:none;border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:#2a2a2e;color:var(--fg)}
+.favf{background:var(--panel)}
+.favf[aria-pressed="true"]{color:#000;background:var(--fg)}
+.list.swipe{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));scrollbar-width:none;align-items:flex-start}
+.list.swipe::-webkit-scrollbar{display:none}
+.list.swipe>.card{flex:0 0 88%;scroll-snap-align:center;scroll-snap-stop:always}
+.list.swipe>.empty{flex:1}
+.dots{display:flex;justify-content:center;gap:6px;min-height:6px}
+.dots i{width:6px;height:6px;border-radius:3px;background:#3a3a3e;transition:width .25s,background .25s}
+.dots i.on{width:22px;background:var(--fg)}
+.counter{text-align:center;font-size:.78rem;color:var(--muted);margin-top:-8px}
+.photo img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card[open] .photo img{transform:scale(1.04)}
+.card summary:active .photo{transform:scale(.985)}
+.photo{transition:transform .15s}
+.star{position:absolute;z-index:3;bottom:12px;left:62px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:var(--fg);font-size:1rem;line-height:34px;text-align:center;cursor:pointer;padding:0;transition:transform .2s}
+.star[aria-pressed="true"]{color:#000;background:var(--fg)}
+.star.pop{animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.35)}}
+.sim{background:var(--panel);border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px}
+.simh{display:flex;justify-content:space-between;align-items:baseline;font-size:.8rem;color:var(--muted)}
+.simh b{font-size:1.5rem;font-weight:300;color:var(--fg);font-variant-numeric:tabular-nums}
+.sim input[type=range]{width:100%;accent-color:var(--fg);height:28px}
+.simr{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.simr div+div{border-left:1px solid var(--line)}
+.simr span{display:block;font-size:.68rem;color:var(--muted)}
+.simr b{font-weight:500;font-variant-numeric:tabular-nums}
+.simv{font-size:.8rem;margin:0;color:var(--muted)}
+.simv.ok{color:#4cc38a}.simv.mid{color:var(--warn)}.simv.ko{color:var(--bad)}
+@media (prefers-reduced-motion:reduce){.photo img,.dots i,.star{transition:none;animation:none}}
+
+/* ---- Difficulté de réparation ---- */
+.rfilter{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center;font-size:.78rem;color:var(--muted)}
+.rfilter::-webkit-scrollbar{display:none}
+.rfilter button{flex:none;font:inherit;font-weight:500;color:var(--muted);background:var(--panel);border:0;border-radius:999px;padding:7px 12px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.rfilter button[aria-pressed="true"]{color:#000;background:var(--fg)}
+.lvl{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.rep{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;color:var(--fg);background:rgba(0,0,0,.55);border-radius:999px;padding:5px 10px}
+.photo .rep{position:absolute;z-index:3;bottom:12px;left:104px}
+.defects{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.defects li{display:flex;align-items:center;gap:10px;font-size:.88rem;background:var(--panel);border-radius:12px;padding:9px 12px}
+.defects li small{margin-left:auto;color:var(--muted);font-size:.72rem;white-space:nowrap}
+.dh{font-size:.78rem;color:var(--muted);margin:0}
+.sort,.rfilter{white-space:nowrap;max-width:100%}
+.sort{overflow-x:auto;scrollbar-width:none}
 </style>
 </head><body>
 
@@ -141,12 +257,28 @@ body{margin:0}
     Trier :
     <button type="button" data-sort="score" aria-pressed="true">Note</button>
     <button type="button" data-sort="marge" aria-pressed="false">Marge</button>
-    <button type="button" data-sort="saleAt" aria-pressed="false">Date de vente</button>
+    <button type="button" data-sort="saleAt" aria-pressed="false">Date</button>
+    <button type="button" data-sort="repair" aria-pressed="false">Réparation</button>
+  </div>
+
+  <div class="rfilter" id="rfilter" role="group" aria-label="Difficulté de réparation">
+    Défaillances :
+    <button type="button" data-lvl="0" aria-pressed="true">Toutes</button>
+    <button type="button" data-lvl="1" aria-pressed="false"><i class="lvl" style="--c:#4cc38a"></i>Facile</button>
+    <button type="button" data-lvl="2" aria-pressed="false"><i class="lvl" style="--c:#d9a441"></i>Moyen</button>
+    <button type="button" data-lvl="3" aria-pressed="false"><i class="lvl" style="--c:#e5484d"></i>Garage</button>
+  </div>
+
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Affichage"><button type="button" data-view="list" aria-pressed="true">Liste</button><button type="button" data-view="swipe" aria-pressed="false">Carrousel</button></div>
+    <button type="button" class="favf" id="favf" aria-pressed="false">★ Favoris</button>
   </div>
 
   <main class="list" id="list">
     <div class="status" id="status">Connexion au radar… Le top 10 du jour apparaît ici dès que le rapport du matin est publié.</div>
   </main>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <div class="counter" id="counter"></div>
 
   <div style="height:56px" aria-hidden="true"></div>
   <p class="foot">Lecture seule : aucune enchère n'est placée. Cotes = médiane LeBonCoin. Total = adjudication estimée + frais.</p>
@@ -171,7 +303,17 @@ body{margin:0}
   const $=id=>document.getElementById(id);
   const eur=n=>(n==null||isNaN(n))?"–":Math.round(n).toLocaleString("fr-FR")+" €";
   const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  let reports=[],current=null,sortKey="score";
+  let reports=[],current=null,sortKey="score",favOnly=false,view="list",lvlMax=0;
+  let favs=new Set(); try{ favs=new Set(JSON.parse(localStorage.getItem("radarFavs")||"[]")); }catch(e){}
+  try{ view=localStorage.getItem("radarView2")||"list"; }catch(e){}
+  const buzz=()=>{ try{ navigator.vibrate&&navigator.vibrate(12); }catch(e){} };
+  function dots(){
+    const list=$("list"), n=list.querySelectorAll(".card").length;
+    if(view!=="swipe"||n<2){ $("dots").innerHTML=""; $("counter").textContent=""; return; }
+    const w=list.querySelector(".card").offsetWidth+14, i=Math.min(n-1,Math.max(0,Math.round(list.scrollLeft/w)));
+    $("dots").innerHTML=Array.from({length:n},(_,k)=>`<i class="${k===i?"on":""}"></i>`).join("");
+    $("counter").textContent=`${i+1} / ${n}`;
+  }
 
   function ring(score){
     const r=26,c=2*Math.PI*r,p=Math.max(0,Math.min(10,score||0))/10;
@@ -210,6 +352,7 @@ body{margin:0}
         ${photo?`<img src="${esc(photo)}" alt="Photo du lot : ${esc(c.title)}" loading="lazy">`:`<div class="noimg">Pas de photo</div>`}
         <div class="scan" aria-hidden="true"></div>
         <span class="rank">#${esc(c.rank??"")}</span>${ring(c.score)}
+        ${repBadge(c)}<button type="button" class="star" data-key="${esc(c.url||c.title)}" aria-pressed="${favs.has(c.url||c.title)}" aria-label="Favori">★</button>
         <div class="over"><p class="title">${esc(c.title)}</p>
           <div class="meta"><span>${esc(c.city||"")}</span><span>${esc(saleLabel(c.saleAt))}</span><span class="cd">${esc(countdown(c.saleAt))}</span><span class="more">+ détails</span></div></div>
       </div>
@@ -220,12 +363,48 @@ body{margin:0}
         <div><span>Marge</span><b class="pos">${eur(c.marge)}</b></div>
       </div></summary>
       <div class="body">
+        ${defectsList(c)}
         ${bars(c.sub)}
         ${c.notes?`<p class="notes">${esc(c.notes)}</p>`:""}
         ${Array.isArray(c.flags)&&c.flags.length?`<div class="flags">${c.flags.map(f=>`<span class="flag">${esc(f)}</span>`).join("")}</div>`:""}
-        ${c.maxBid?`<p class="notes">Enchère max conseillée : <b>${eur(c.maxBid)}</b></p>`:""}
+        ${sim(c)}
         <div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Voir le lot ↗</a>`:""}<button type="button" class="btn ghost askcar" data-rank="${esc(c.rank??"")}">Demander à Claude</button></div>
       </div></details>`;
+  }
+  // Simulateur : total = enchère × (1 + frais) + frais fixes ; marge = cote − total − remise en état estimée.
+  function simParams(c){
+    const rate=c.feeRate??0.144, fixed=c.feeFixed??72;
+    const hammer=c.total?Math.round(((c.total-fixed)/(1+rate))/50)*50:0;
+    const repairs=(c.cote!=null&&c.total!=null&&c.marge!=null)?Math.max(0,c.cote-c.total-c.marge):0;
+    return {rate,fixed,hammer,repairs};
+  }
+  function sim(c){
+    if(!c.total||!c.cote) return c.maxBid?`<p class="notes">Enchère max conseillée : <b>${eur(c.maxBid)}</b></p>`:"";
+    const p=simParams(c);
+    const max=Math.max(p.hammer*1.6,(c.maxBid||0)*1.2,500);
+    return `<div class="sim" data-cote="${c.cote}" data-rate="${p.rate}" data-fixed="${p.fixed}" data-rep="${p.repairs}" data-max="${c.maxBid||0}">
+      <div class="simh"><span>Et si l'enchère montait à…</span><b class="sv">${eur(p.hammer)}</b></div>
+      <input type="range" min="${Math.round(p.hammer*0.4/50)*50}" max="${Math.round(max/50)*50}" step="50" value="${p.hammer}" aria-label="Montant de l'enchère simulée">
+      <div class="simr"><div><span>Total frais inclus</span><b class="st">${eur(c.total)}</b></div><div><span>Marge</span><b class="sm">${eur(c.marge)}</b></div><div><span>Décote</span><b class="sd">${esc(c.decote)} %</b></div></div>
+      <p class="simv"></p></div>`;
+  }
+  function updSim(el){
+    const r=el.querySelector("input"), v=+r.value, cote=+el.dataset.cote, rate=+el.dataset.rate, fixed=+el.dataset.fixed, rep=+el.dataset.rep, maxB=+el.dataset.max;
+    const total=v*(1+rate)+fixed, marge=cote-total-rep, dec=Math.round((1-total/cote)*100);
+    el.querySelector(".sv").textContent=eur(v); el.querySelector(".st").textContent=eur(total); el.querySelector(".sm").textContent=eur(marge); el.querySelector(".sd").textContent=dec+" %";
+    const msg=el.querySelector(".simv");
+    if(total>3000){ msg.className="simv ko"; msg.textContent="Hors budget : plus de 3 000 € frais compris."; }
+    else if(dec<40||marge<800){ msg.className="simv mid"; msg.textContent="Ça passe, mais la marge devient serrée."; }
+    else { msg.className="simv ok"; msg.textContent=maxB&&v>maxB?"Au-dessus de l'enchère max conseillée, mais encore rentable.":"Bonne affaire à ce prix."; }
+  }
+  // Difficulté : 1 facile (cosmétique / rien), 2 moyen (à faire soi-même), 3 garage, 4 lourd.
+  const LV={1:["Facile","#4cc38a"],2:["Moyen","#d9a441"],3:["Garage","#e5484d"],4:["Lourd","#e5484d"]};
+  const lvlOf=c=>{ const n=+c.repairLevel; if(n>=1&&n<=4) return n; const d=Array.isArray(c.defects)?c.defects:[]; return d.length?Math.max(...d.map(x=>+x.level||1)):0; };
+  function repBadge(c){ const n=lvlOf(c); if(!n) return ""; const [t,col]=LV[n]; return `<span class="rep"><i class="lvl" style="--c:${col}"></i>${t}</span>`; }
+  function defectsList(c){
+    const d=Array.isArray(c.defects)?c.defects.slice().sort((a,b)=>(+a.level||1)-(+b.level||1)):[];
+    if(!d.length) return "";
+    return `<p class="dh">Défaillances, de la plus facile à la plus difficile${c.ctRead===false?" (CT pas encore lu)":""}</p><ul class="defects">${d.map(x=>{const [t,col]=LV[+x.level]||LV[1]; return `<li><i class="lvl" style="--c:${col}"></i>${esc(x.label)}<small>${t}</small></li>`;}).join("")}</ul>`;
   }
   function renderDays(){
     $("days").innerHTML=reports.map(r=>{
@@ -243,9 +422,27 @@ body{margin:0}
     const cars=Array.isArray(r.cars)?[...r.cars]:[];
     $("sBest").textContent=cars.length?eur(Math.max(...cars.map(c=>c.marge||0))):"–";
     if(r.note) $("subline").textContent=r.note;
-    cars.sort((a,b)=>sortKey==="saleAt"?String(a.saleAt).localeCompare(String(b.saleAt)):(b[sortKey]||0)-(a[sortKey]||0));
-    $("list").innerHTML=cars.length?cars.map(card).join(""):`<div class="empty">Aucune voiture ne passe les filtres ce jour-là.</div>`;
+    cars.sort((a,b)=>sortKey==="repair"?(lvlOf(a)-lvlOf(b))||((b.score||0)-(a.score||0)):sortKey==="saleAt"?String(a.saleAt).localeCompare(String(b.saleAt)):(b[sortKey]||0)-(a[sortKey]||0));
+    const shown=cars.filter(c=>(!favOnly||favs.has(c.url||c.title))&&(!lvlMax||(lvlMax===3?lvlOf(c)>=3:lvlOf(c)===lvlMax)));
+    $("list").innerHTML=shown.length?shown.map(card).join(""):`<div class="empty">${favOnly?"Aucun favori ce jour-là. Touche l'étoile d'une voiture pour l'ajouter.":"Aucune voiture ne correspond à ces filtres."}</div>`;
+    $("list").querySelectorAll(".sim").forEach(updSim);
+    $("list").scrollLeft=0; dots();
   }
+  function setView(v){ view=v; $("list").classList.toggle("swipe",v==="swipe"); document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v))); try{ localStorage.setItem("radarView2",v); }catch(e){} dots(); }
+  setView(view);
+  document.querySelector(".seg").addEventListener("click",e=>{ const b=e.target.closest("button[data-view]"); if(b){ buzz(); setView(b.dataset.view); } });
+  $("rfilter").addEventListener("click",e=>{ const b=e.target.closest("button[data-lvl]"); if(!b) return; lvlMax=+b.dataset.lvl; document.querySelectorAll("#rfilter button").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); buzz(); render(); });
+  $("favf").addEventListener("click",()=>{ favOnly=!favOnly; $("favf").setAttribute("aria-pressed",String(favOnly)); buzz(); render(); });
+  let st=null; $("list").addEventListener("scroll",()=>{ cancelAnimationFrame(st); st=requestAnimationFrame(dots); },{passive:true});
+  $("list").addEventListener("input",e=>{ const s=e.target.closest(".sim"); if(s) updSim(s); });
+  $("list").addEventListener("click",e=>{
+    const b=e.target.closest(".star"); if(!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const k=b.dataset.key; if(favs.has(k)) favs.delete(k); else favs.add(k);
+    try{ localStorage.setItem("radarFavs",JSON.stringify([...favs])); }catch(e){}
+    b.setAttribute("aria-pressed",String(favs.has(k))); b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); buzz();
+    if(favOnly&&!favs.has(k)) render();
+  });
   $("days").addEventListener("click",e=>{const b=e.target.closest(".day"); if(b){current=b.dataset.id; render();}});
   document.querySelector(".sort").addEventListener("click",e=>{
     const b=e.target.closest("button[data-sort]"); if(!b) return;
