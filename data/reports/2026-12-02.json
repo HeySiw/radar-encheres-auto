@@ -41,7 +41,8 @@
     }
    ],
    "repairLevel": 2,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90267250.jpg"
   },
   {
    "rank": 2,
@@ -76,7 +77,8 @@
     }
    ],
    "repairLevel": 2,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90245444.jpg"
   },
   {
    "rank": 3,
@@ -114,7 +116,8 @@
     }
    ],
    "repairLevel": 2,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90195723.jpg"
   },
   {
    "rank": 4,
@@ -240,7 +243,8 @@
     }
    ],
    "repairLevel": 3,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90266862.jpg"
   },
   {
    "rank": 7,
@@ -313,7 +317,8 @@
     }
    ],
    "repairLevel": 2,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/89931136.jpg"
   },
   {
    "rank": 9,
@@ -355,7 +360,8 @@
     }
    ],
    "repairLevel": 3,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90195791.jpg"
   },
   {
    "rank": 10,
@@ -397,7 +403,8 @@
     }
    ],
    "repairLevel": 3,
-   "ctRead": true
+   "ctRead": true,
+   "photo": "data/photos/90195826.jpg"
   }
  ]
 }
