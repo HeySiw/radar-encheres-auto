@@ -12,7 +12,11 @@ App web installable (PWA) qui affiche chaque matin le top 10 des bonnes affaires
 
 Le rapport du matin ajoute un fichier dans `data/` et le pousse sur `main` ; Vercel redéploie tout seul.
 
-## Mise en ligne (Vercel)
+## En ligne
+
+Publiée avec GitHub Pages : https://heysiw.github.io/radar-encheres-auto/ . Sur GitHub Pages, le chat appelle directement l'API Claude avec la clé que tu colles une fois dans l'app (gardée uniquement sur ton téléphone).
+
+## Option : mise en ligne sur Vercel
 
 1. Crée un compte sur vercel.com avec ton compte GitHub.
 2. « Add New… > Project », importe ce dépôt, garde les réglages par défaut, puis « Deploy ».

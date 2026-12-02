@@ -285,10 +285,28 @@ body{margin:0}
     return c;
   }
   const blobToB64=b=>new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(String(r.result).split(",")[1]); r.onerror=rej; r.readAsDataURL(b); });
+  // Chat : fonction serveur /api/chat si elle existe (Vercel), sinon appel direct avec la clé API
+  // saisie une fois sur ce téléphone (stockée uniquement dans ce navigateur).
+  const SYSTEM=()=>"Tu es l'assistant de Siwar, qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant. Ne propose jamais d'enchérir à sa place.";
+  async function direct(turns,image){
+    let key=null; try{ key=localStorage.getItem("radarKey"); }catch(e){}
+    if(!key){ key=prompt("Colle ta clé API Anthropic (console.anthropic.com). Elle reste uniquement sur ce téléphone :"); if(!key) throw {code:"no_key"}; try{ localStorage.setItem("radarKey",key.trim()); }catch(e){} key=key.trim(); }
+    const msgs=turns.map(m=>({role:m.role,content:m.content}));
+    if(image){ const last=msgs[msgs.length-1]; last.content=[{type:"image",source:{type:"base64",media_type:"image/jpeg",data:image}},{type:"text",text:last.content}]; }
+    const res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",signal:ctrl.signal,headers:{"content-type":"application/json","x-api-key":key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},body:JSON.stringify({model:"claude-sonnet-5-5",max_tokens:1500,system:SYSTEM(),messages:msgs})});
+    const j=await res.json().catch(()=>({}));
+    if(res.status===401){ try{ localStorage.removeItem("radarKey"); }catch(e){} throw {code:"bad_key"}; }
+    if(!res.ok) throw {code:j?.error?.type||("http_"+res.status)};
+    return (j.content||[]).filter(x=>x.type==="text").map(x=>x.text).join("\n").trim();
+  }
+  let hasServer=null;
   async function callClaude(turns,image){
-    const code=getCode(false); if(!code) throw {code:"no_code"};
-    const res=await fetch("api/chat",{method:"POST",headers:{"content-type":"application/json","x-app-code":code},body:JSON.stringify({messages:turns,image}),signal:ctrl.signal});
-    if(res.status===401){ try{ localStorage.removeItem("radarCode"); }catch(e){} throw {code:"bad_code"}; }
+    if(hasServer===false) return direct(turns,image);
+    const code=(()=>{ try{ return localStorage.getItem("radarCode")||""; }catch(e){ return ""; } })();
+    const res=await fetch("api/chat",{method:"POST",headers:{"content-type":"application/json","x-app-code":code},body:JSON.stringify({messages:turns,image}),signal:ctrl.signal}).catch(()=>null);
+    if(!res||res.status===404||res.status===405){ hasServer=false; return direct(turns,image); }
+    hasServer=true;
+    if(res.status===401){ const c=getCode(true); if(!c) throw {code:"no_code"}; return callClaude(turns,image); }
     const j=await res.json().catch(()=>({}));
     if(!res.ok) throw {code:j.error||("http_"+res.status)};
     return j.text||"";
@@ -320,7 +338,7 @@ Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'invent
     catch(e){
       chat.pop();
       a.className="msg sys";
-      a.textContent=e?.code==="bad_code"?"Code d'accès incorrect. Réessaie, il te sera redemandé.":e?.code==="no_code"?"Il faut le code d'accès pour discuter avec Claude.":e?.name==="AbortError"?"Réponse interrompue.":e?.code==="no_api_key"?"La clé API Anthropic n'est pas encore configurée dans Vercel.":"Claude n'a pas pu répondre ("+(e?.code||"erreur réseau")+").";
+      a.textContent=e?.code==="bad_key"?"Clé API refusée. Elle te sera redemandée à la prochaine question.":e?.code==="no_key"?"Il faut ta clé API Anthropic pour discuter avec Claude.":e?.code==="no_code"?"Il faut le code d'accès pour discuter avec Claude.":e?.name==="AbortError"?"Réponse interrompue.":e?.code==="no_api_key"?"La clé API Anthropic n'est pas encore configurée dans Vercel.":"Claude n'a pas pu répondre ("+(e?.code||"erreur réseau")+").";
     }
     busy=false; $("send").disabled=false; ctrl=null;
   }
