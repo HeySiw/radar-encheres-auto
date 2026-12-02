@@ -315,7 +315,7 @@ body{margin:0}
     const r=reports.find(x=>x.id===current)||{};
     const cars=(r.cars||[]).map(({photo,...c})=>c);
     return `Tu es l'assistant d'un acheteur qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant.
-Critères : budget 3 000 € tous frais compris par voiture ; décote visée ≥ 40 % sous la cote ; exclusions : avant 2010, > 250 000 km, moteurs peu fiables (PureTech, etc.), sans carte grise, moteur bloqué, problèmes de boîte/distribution/moteur complexes, airbag, accident structurel, VGE. Siwar fait soi-même suspensions, freins, carrosserie légère, vidange ; le reste au garage à 90 € HT/h. Note /10 = revendabilité 3 + marge 3 + CT 2 + mécanique 2. Lecture seule : ne propose jamais d'enchérir à sa place.
+Critères : budget 3 000 € tous frais compris par voiture ; décote visée ≥ 40 % sous la cote ; exclusions : avant 2010, > 250 000 km, moteurs peu fiables (PureTech, etc.), sans carte grise, moteur bloqué, problèmes de boîte/distribution/moteur complexes, airbag, accident structurel, VGE. L'acheteur fait lui-même suspensions, freins, carrosserie légère, vidange ; le reste au garage à 90 € HT/h. Note /10 = revendabilité 3 + marge 3 + CT 2 + mécanique 2. Lecture seule : ne propose jamais d'enchérir à sa place.
 Rapport du ${r.date||current} (cotes = médiane LeBonCoin ; total = adjudication estimée + frais ; marge = cote − total − remise en état estimée) :
 ${JSON.stringify(cars)}
 Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'inventer.`;
