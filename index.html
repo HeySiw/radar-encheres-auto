@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070a12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar Auto">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Radar Enchères Auto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: single-column HUD for the phone — header scanner, day selector, summary strip, stacked deal cards. Single dark look by choice. */
+:root{
+  --bg:#070a12; --panel:#0d1322; --panel2:#111a2e; --line:#1f2b45;
+  --fg:#e6ecf7; --muted:#8a97b3; --accent:#3ef0d0; --accent2:#a77bff;
+  --good:#3ef0a0; --warn:#ffc24b; --bad:#ff5c7a;
+  --display:"Chakra Petch",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 40px;
+  background-image:radial-gradient(1200px 500px at 80% -10%,rgba(62,240,208,.10),transparent 60%),radial-gradient(900px 500px at -10% 10%,rgba(167,123,255,.10),transparent 60%),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:auto,auto,28px 28px,28px 28px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding:14px 0 10px;background:linear-gradient(var(--bg) 70%,transparent)}
+.brand{display:flex;align-items:center;gap:12px}
+.radar{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--accent);position:relative;overflow:hidden;box-shadow:0 0 18px rgba(62,240,208,.35) inset}
+.radar::before{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(62,240,208,.55),transparent 25%);animation:sweep 3.2s linear infinite}
+.radar::after{content:"";position:absolute;inset:45%;border-radius:50%;background:var(--accent)}
+@keyframes sweep{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.radar::before{animation:none}}
+h1{font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.06em;text-transform:uppercase;margin:0;text-wrap:balance}
+.sub{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.days{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:none;font-family:var(--mono);font-size:.78rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
+.day[aria-pressed="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:600}
+.day:focus-visible,.btn:focus-visible,.sort button:focus-visible,.card summary:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.stat b{display:block;font-family:var(--display);font-size:1.35rem;font-variant-numeric:tabular-nums}
+.stat span{font-family:var(--mono);font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.sort{display:flex;gap:6px;align-items:center;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.sort button{font:inherit;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:8px;padding:5px 9px;cursor:pointer}
+.sort button[aria-pressed="true"]{border-color:var(--accent2);color:var(--accent2)}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--tone,var(--accent))}
+.card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:62px 1fr;gap:12px;padding:14px 14px 12px 16px;align-items:center}
+.card summary::-webkit-details-marker{display:none}
+.ring{width:62px;height:62px}
+.ring text{font-family:var(--display);font-weight:700;fill:var(--fg)}
+.ring .rk{font-family:var(--mono);font-size:9px;fill:var(--muted);font-weight:400}
+.head{min-width:0}
+.title{font-family:var(--display);font-weight:600;font-size:1.02rem;line-height:1.25;margin:0 0 4px;text-wrap:balance}
+.meta{font-family:var(--mono);font-size:.72rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+.cd{color:var(--warn)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.nums div{background:var(--panel);padding:8px 10px;min-width:0}
+.nums span{display:block;font-family:var(--mono);font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.nums b{font-family:var(--mono);font-weight:600;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--good)}
+.body{padding:12px 16px 16px;display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line)}
+.bars{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-family:var(--mono);font-size:.72rem}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.notes{margin:0;color:var(--fg);font-size:.9rem}
+.flags{display:flex;flex-wrap:wrap;gap:6px}
+.flag{font-family:var(--mono);font-size:.68rem;padding:3px 8px;border-radius:6px;border:1px solid rgba(255,194,75,.4);color:var(--warn)}
+.btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--bg);background:var(--accent);border-radius:10px;padding:9px 14px;text-decoration:none}
+.empty,.status{border:1px dashed var(--line);border-radius:14px;padding:22px;color:var(--muted);text-align:center;font-size:.9rem}
+.foot{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-align:center}
+.card summary.ph{display:block;padding:0}
+.photo{position:relative;aspect-ratio:4/3;background:#0a1020 center/cover no-repeat;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,18,.15) 0%,transparent 35%,rgba(7,10,18,.55) 65%,rgba(7,10,18,.96) 100%);pointer-events:none}
+.photo .scan{position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(62,240,208,.18),transparent);width:40%;transform:translateX(-120%);animation:scan 4.5s ease-in-out infinite;z-index:1;pointer-events:none}
+@keyframes scan{60%,100%{transform:translateX(300%)}}
+@media (prefers-reduced-motion:reduce){.photo .scan{display:none}}
+.noimg{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mono);font-size:.75rem;color:var(--muted)}
+.rank{position:absolute;top:10px;left:12px;z-index:2;font-family:var(--display);font-weight:700;font-size:.85rem;letter-spacing:.08em;padding:4px 10px;border-radius:8px;background:rgba(7,10,18,.7);border:1px solid var(--tone,var(--accent));color:var(--tone,var(--accent));backdrop-filter:blur(6px)}
+.photo .ring{position:absolute;top:8px;right:10px;z-index:2;background:rgba(7,10,18,.72);border-radius:50%;backdrop-filter:blur(6px)}
+.over{position:absolute;left:14px;right:14px;bottom:10px;z-index:2}
+.over .title{font-size:1.12rem;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.more{font-family:var(--mono);font-size:.66rem;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+.card[open] .more{display:none}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);cursor:pointer}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.82rem;color:var(--bg);background:linear-gradient(135deg,var(--accent),var(--accent2));border:0;border-radius:999px;padding:12px 18px;box-shadow:0 8px 28px rgba(62,240,208,.35);cursor:pointer}
+.fab[hidden]{display:none}
+.nosample .askcar{display:none}
+.sheet{position:fixed;inset:auto 0 0 0;z-index:30;max-height:82vh;height:82vh;display:flex;flex-direction:column;background:rgba(9,13,24,.97);border-top:1px solid var(--accent);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.6);backdrop-filter:blur(10px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.sheet[hidden]{display:none}
+.sh-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+.sh-head b{font-family:var(--display);letter-spacing:.06em;text-transform:uppercase}
+.sh-head button{font:inherit;font-family:var(--mono);font-size:.75rem;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer}
+.msgs{flex:1;overflow-y:auto;padding:14px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;padding:9px 12px;border-radius:14px;font-size:.92rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.u{align-self:flex-end;background:rgba(167,123,255,.18);border:1px solid rgba(167,123,255,.4)}
+.msg.a{align-self:flex-start;background:var(--panel2);border:1px solid var(--line)}
+.msg.sys{align-self:center;color:var(--muted);font-family:var(--mono);font-size:.72rem;background:none;text-align:center}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));scrollbar-width:none}
+.chips button{flex:none;font-family:var(--mono);font-size:.72rem;color:var(--accent);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer}
+.ask{display:flex;gap:8px;padding:8px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));border-top:1px solid var(--line)}
+.ask textarea{flex:1;min-width:0;resize:none;font:inherit;font-size:16px;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;height:46px}
+.ask button{flex:none;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--bg);background:var(--accent);border:0;border-radius:12px;padding:0 16px;cursor:pointer}
+.ask button:disabled{opacity:.5}
+.focus{font-family:var(--mono);font-size:.7rem;color:var(--accent2);padding:0 max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px))}
+@media (max-width:380px){.nums{grid-template-columns:repeat(2,1fr)}}
+body{margin:0}
+</style>
+</head><body>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="radar" aria-hidden="true"></div>
+      <div>
+        <h1>Radar Enchères Auto</h1>
+        <div class="sub" id="subline">Top 10 Interenchères · mise à jour chaque matin</div>
+      </div>
+    </div>
+    <nav class="days" id="days" aria-label="Rapports par jour"></nav>
+  </header>
+
+  <section class="stats" aria-label="Résumé du jour">
+    <div class="stat"><b id="sScan">–</b><span>lots scannés</span></div>
+    <div class="stat"><b id="sKeep">–</b><span>après filtres</span></div>
+    <div class="stat"><b id="sBest">–</b><span>meilleure marge</span></div>
+  </section>
+
+  <div class="sort" role="group" aria-label="Trier">
+    Trier :
+    <button type="button" data-sort="score" aria-pressed="true">Note</button>
+    <button type="button" data-sort="marge" aria-pressed="false">Marge</button>
+    <button type="button" data-sort="saleAt" aria-pressed="false">Date de vente</button>
+  </div>
+
+  <main class="list" id="list">
+    <div class="status" id="status">Connexion au radar… Le top 10 du jour apparaît ici dès que le rapport du matin est publié.</div>
+  </main>
+
+  <div style="height:56px" aria-hidden="true"></div>
+  <p class="foot">Lecture seule : aucune enchère n'est placée. Cotes = médiane LeBonCoin. Total = adjudication estimée + frais.</p>
+</div>
+
+<button class="fab" id="fab" type="button" hidden>◉ Parler à Claude</button>
+<section class="sheet" id="sheet" hidden aria-label="Discussion avec Claude">
+  <div class="sh-head"><b>Claude · Radar</b><span style="display:flex;gap:6px"><button type="button" id="clear">Effacer</button><button type="button" id="close">Fermer</button></span></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="focus" id="focus" hidden></div>
+  <div class="chips" id="chips">
+    <button type="button">Laquelle acheter en priorité ?</button>
+    <button type="button">Quels frais de remise en état prévoir ?</button>
+    <button type="button">Laquelle se revend le plus vite ?</button>
+    <button type="button">Résume le top 3</button>
+  </div>
+  <form class="ask" id="ask"><textarea id="q" placeholder="Ta question…" aria-label="Ta question"></textarea><button type="submit" id="send">Envoyer</button></form>
+</section>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const eur=n=>(n==null||isNaN(n))?"–":Math.round(n).toLocaleString("fr-FR")+" €";
+  const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let reports=[],current=null,sortKey="score";
+
+  function ring(score){
+    const r=26,c=2*Math.PI*r,p=Math.max(0,Math.min(10,score||0))/10;
+    const col=score>=8?"var(--good)":score>=6.5?"var(--accent)":"var(--warn)";
+    return `<svg class="ring" viewBox="0 0 62 62" role="img" aria-label="Note ${esc(score)} sur 10">
+      <circle cx="31" cy="31" r="${r}" fill="none" stroke="var(--line)" stroke-width="5"/>
+      <circle cx="31" cy="31" r="${r}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round"
+        stroke-dasharray="${(c*p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 31 31)"/>
+      <text x="31" y="33" text-anchor="middle" font-size="16">${esc(String(score).replace(".",","))}</text>
+      <text x="31" y="45" text-anchor="middle" class="rk">/10</text></svg>`;
+  }
+  function countdown(iso){
+    if(!iso) return "";
+    const d=new Date(iso), ms=d-Date.now();
+    if(isNaN(ms)) return "";
+    if(ms<0) return "vente passée";
+    const h=Math.floor(ms/3.6e6);
+    return h<48? `dans ${h} h` : `dans ${Math.round(h/24)} j`;
+  }
+  function saleLabel(iso){
+    if(!iso) return "";
+    const d=new Date(iso); if(isNaN(d)) return "";
+    return d.toLocaleString("fr-FR",{weekday:"short",day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Paris"});
+  }
+  function bars(sub){
+    if(!sub) return "";
+    const rows=[["Revendabilité",sub.reve,3],["Marge",sub.marge,3],["Contrôle tech.",sub.ct,2],["Mécanique",sub.meca,2]];
+    return `<div class="bars">${rows.map(([l,v,m])=>`<span>${l}</span><span class="bar"><i style="width:${Math.max(0,Math.min(100,(v||0)/m*100))}%"></i></span><span>${esc(String(v??"–").replace(".",","))}/${m}</span>`).join("")}</div>`;
+  }
+  function card(c){
+    const tone=c.score>=8?"var(--good)":c.score>=6.5?"var(--accent)":"var(--warn)";
+    const url=(typeof c.url==="string"&&c.url.startsWith("https://"))?c.url:null;
+    const photo=(typeof c.photo==="string"&&/^data\/photos\/[\w.-]+$/.test(c.photo))?c.photo:null;
+    return `<details class="card" style="--tone:${tone}">
+      <summary class="ph"><div class="photo">
+        ${photo?`<img src="${esc(photo)}" alt="Photo du lot : ${esc(c.title)}" loading="lazy">`:`<div class="noimg">Pas de photo</div>`}
+        <div class="scan" aria-hidden="true"></div>
+        <span class="rank">#${esc(c.rank??"")}</span>${ring(c.score)}
+        <div class="over"><p class="title">${esc(c.title)}</p>
+          <div class="meta"><span>${esc(c.city||"")}</span><span>${esc(saleLabel(c.saleAt))}</span><span class="cd">${esc(countdown(c.saleAt))}</span><span class="more">+ détails</span></div></div>
+      </div>
+      <div class="nums">
+        <div><span>Total</span><b>${eur(c.total)}</b></div>
+        <div><span>Cote</span><b>${eur(c.cote)}</b></div>
+        <div><span>Décote</span><b class="pos">${c.decote!=null?esc(c.decote)+" %":"–"}</b></div>
+        <div><span>Marge</span><b class="pos">${eur(c.marge)}</b></div>
+      </div></summary>
+      <div class="body">
+        ${bars(c.sub)}
+        ${c.notes?`<p class="notes">${esc(c.notes)}</p>`:""}
+        ${Array.isArray(c.flags)&&c.flags.length?`<div class="flags">${c.flags.map(f=>`<span class="flag">${esc(f)}</span>`).join("")}</div>`:""}
+        ${c.maxBid?`<p class="notes">Enchère max conseillée : <b>${eur(c.maxBid)}</b></p>`:""}
+        <div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Voir le lot ↗</a>`:""}<button type="button" class="btn ghost askcar" data-rank="${esc(c.rank??"")}">Demander à Claude</button></div>
+      </div></details>`;
+  }
+  function renderDays(){
+    $("days").innerHTML=reports.map(r=>{
+      const d=new Date(r.id+"T12:00:00");
+      const lab=isNaN(d)?r.id:d.toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"});
+      return `<button type="button" class="day" data-id="${esc(r.id)}" aria-pressed="${r.id===current}">${esc(lab)}</button>`;
+    }).join("");
+  }
+  function render(){
+    renderDays();
+    const r=reports.find(x=>x.id===current);
+    if(!r){ $("list").innerHTML=`<div class="empty">Aucun rapport publié pour l'instant. Le top 10 arrive chaque matin avant 9 h.</div>`; return; }
+    $("sScan").textContent=r.scanned??"–";
+    $("sKeep").textContent=r.kept??"–";
+    const cars=Array.isArray(r.cars)?[...r.cars]:[];
+    $("sBest").textContent=cars.length?eur(Math.max(...cars.map(c=>c.marge||0))):"–";
+    if(r.note) $("subline").textContent=r.note;
+    cars.sort((a,b)=>sortKey==="saleAt"?String(a.saleAt).localeCompare(String(b.saleAt)):(b[sortKey]||0)-(a[sortKey]||0));
+    $("list").innerHTML=cars.length?cars.map(card).join(""):`<div class="empty">Aucune voiture ne passe les filtres ce jour-là.</div>`;
+  }
+  $("days").addEventListener("click",e=>{const b=e.target.closest(".day"); if(b){current=b.dataset.id; render();}});
+  document.querySelector(".sort").addEventListener("click",e=>{
+    const b=e.target.closest("button[data-sort]"); if(!b) return;
+    sortKey=b.dataset.sort;
+    document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+    render();
+  });
+
+  async function load(){
+    try{
+      const idx=await (await fetch("data/reports/index.json",{cache:"no-cache"})).json();
+      const ids=(idx.reports||[]).slice().sort().reverse().slice(0,14);
+      reports=(await Promise.all(ids.map(id=>fetch("data/reports/"+id+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean).map((r,i)=>({id:r.date||ids[i],...r}));
+      if(!current||!reports.some(r=>r.id===current)) current=reports[0]?.id||null;
+      render();
+    }catch(e){ $("list").innerHTML=`<div class="empty">Impossible de charger les rapports. Vérifie ta connexion puis rouvre l'app.</div>`; }
+  }
+  load();
+  document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") load(); });
+  setInterval(()=>{ if(current) render(); },60000);
+
+  // ---- Chat avec Claude ----
+  let sample=true, chat=[], busy=false, focusRank=null, ctrl=null;
+  const msgs=$("msgs");
+  function bubble(role,text){ const d=document.createElement("div"); d.className="msg "+role; d.textContent=text; msgs.appendChild(d); msgs.scrollTop=msgs.scrollHeight; return d; }
+  function hello(){ msgs.innerHTML=""; bubble("sys","Je connais le top 10 affiché et tes critères. Je ne place jamais d'enchère."); }
+  function openSheet(rank){
+    focusRank=rank||null;
+    $("focus").hidden=!focusRank; $("focus").textContent=focusRank?`À propos de la voiture #${focusRank} (photo jointe)`:"";
+    $("sheet").hidden=false; $("fab").hidden=true; if(!msgs.childElementCount) hello();
+    setTimeout(()=>$("q").focus(),50);
+  }
+  function closeSheet(){ if(ctrl) ctrl.abort(); $("sheet").hidden=true; $("fab").hidden=false; }
+  function getCode(force){
+    let c=null; try{ c=localStorage.getItem("radarCode"); }catch(e){}
+    if(!c||force){ c=prompt("Code d'accès au chat (défini dans Vercel) :"); if(c){ try{ localStorage.setItem("radarCode",c); }catch(e){} } }
+    return c;
+  }
+  const blobToB64=b=>new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(String(r.result).split(",")[1]); r.onerror=rej; r.readAsDataURL(b); });
+  async function callClaude(turns,image){
+    const code=getCode(false); if(!code) throw {code:"no_code"};
+    const res=await fetch("api/chat",{method:"POST",headers:{"content-type":"application/json","x-app-code":code},body:JSON.stringify({messages:turns,image}),signal:ctrl.signal});
+    if(res.status===401){ try{ localStorage.removeItem("radarCode"); }catch(e){} throw {code:"bad_code"}; }
+    const j=await res.json().catch(()=>({}));
+    if(!res.ok) throw {code:j.error||("http_"+res.status)};
+    return j.text||"";
+  }
+  function context(){
+    const r=reports.find(x=>x.id===current)||{};
+    const cars=(r.cars||[]).map(({photo,...c})=>c);
+    return `Tu es l'assistant de Siwar, qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant.
+Critères : budget 3 000 € tous frais compris par voiture ; décote visée ≥ 40 % sous la cote ; exclusions : avant 2010, > 250 000 km, moteurs peu fiables (PureTech, etc.), sans carte grise, moteur bloqué, problèmes de boîte/distribution/moteur complexes, airbag, accident structurel, VGE. Siwar fait soi-même suspensions, freins, carrosserie légère, vidange ; le reste au garage à 90 € HT/h. Note /10 = revendabilité 3 + marge 3 + CT 2 + mécanique 2. Lecture seule : ne propose jamais d'enchérir à sa place.
+Rapport du ${r.date||current} (cotes = médiane LeBonCoin ; total = adjudication estimée + frais ; marge = cote − total − remise en état estimée) :
+${JSON.stringify(cars)}
+Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'inventer.`;
+  }
+  async function ask(text){
+    if(busy||!sample||!text.trim()) return;
+    busy=true; $("send").disabled=true;
+    const label=focusRank?`[#${focusRank}] ${text}`:text;
+    bubble("u",label);
+    chat.push({role:"user",content:(focusRank?`(Question sur la voiture #${focusRank}, photo jointe) `:"")+text});
+    const a=bubble("a","Réflexion…");
+    const turns=[{role:"user",content:context()+"\n\nPremière question ci-dessous."},{role:"assistant",content:"Compris, j'ai le rapport sous les yeux."},...chat.slice(-12)];
+    ctrl=new AbortController();
+    let image=null;
+    if(focusRank){
+      const r=reports.find(x=>x.id===current); const c=(r?.cars||[]).find(x=>String(x.rank)===String(focusRank));
+      try{ if(c?.photo) image=await blobToB64(await (await fetch(c.photo)).blob()); }catch(e){}
+    }
+    try{ const text=await callClaude(turns,image); a.textContent=text; chat.push({role:"assistant",content:text}); msgs.scrollTop=msgs.scrollHeight; }
+    catch(e){
+      chat.pop();
+      a.className="msg sys";
+      a.textContent=e?.code==="bad_code"?"Code d'accès incorrect. Réessaie, il te sera redemandé.":e?.code==="no_code"?"Il faut le code d'accès pour discuter avec Claude.":e?.name==="AbortError"?"Réponse interrompue.":e?.code==="no_api_key"?"La clé API Anthropic n'est pas encore configurée dans Vercel.":"Claude n'a pas pu répondre ("+(e?.code||"erreur réseau")+").";
+    }
+    busy=false; $("send").disabled=false; ctrl=null;
+  }
+  $("fab").addEventListener("click",()=>openSheet(null));
+  $("close").addEventListener("click",closeSheet);
+  $("clear").addEventListener("click",()=>{ chat=[]; focusRank=null; $("focus").hidden=true; hello(); });
+  $("chips").addEventListener("click",e=>{ const b=e.target.closest("button"); if(b) ask(b.textContent); });
+  $("ask").addEventListener("submit",e=>{ e.preventDefault(); const v=$("q").value; $("q").value=""; ask(v); });
+  $("q").addEventListener("keydown",e=>{ if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); $("ask").requestSubmit(); } });
+  $("list").addEventListener("click",e=>{ const b=e.target.closest(".askcar"); if(b){ e.preventDefault(); openSheet(b.dataset.rank); } });
+  $("fab").hidden=false;
+  if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+})();
+</script>
+</body></html>
