@@ -287,7 +287,7 @@ body{margin:0}
   const blobToB64=b=>new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(String(r.result).split(",")[1]); r.onerror=rej; r.readAsDataURL(b); });
   // Chat : fonction serveur /api/chat si elle existe (Vercel), sinon appel direct avec la clé API
   // saisie une fois sur ce téléphone (stockée uniquement dans ce navigateur).
-  const SYSTEM=()=>"Tu es l'assistant de Siwar, qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant. Ne propose jamais d'enchérir à sa place.";
+  const SYSTEM=()=>"Tu es l'assistant d'un acheteur qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant. Ne propose jamais d'enchérir à sa place.";
   async function direct(turns,image){
     let key=null; try{ key=localStorage.getItem("radarKey"); }catch(e){}
     if(!key){ key=prompt("Colle ta clé API Anthropic (console.anthropic.com). Elle reste uniquement sur ce téléphone :"); if(!key) throw {code:"no_key"}; try{ localStorage.setItem("radarKey",key.trim()); }catch(e){} key=key.trim(); }
@@ -314,7 +314,7 @@ body{margin:0}
   function context(){
     const r=reports.find(x=>x.id===current)||{};
     const cars=(r.cars||[]).map(({photo,...c})=>c);
-    return `Tu es l'assistant de Siwar, qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant.
+    return `Tu es l'assistant d'un acheteur qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant.
 Critères : budget 3 000 € tous frais compris par voiture ; décote visée ≥ 40 % sous la cote ; exclusions : avant 2010, > 250 000 km, moteurs peu fiables (PureTech, etc.), sans carte grise, moteur bloqué, problèmes de boîte/distribution/moteur complexes, airbag, accident structurel, VGE. Siwar fait soi-même suspensions, freins, carrosserie légère, vidange ; le reste au garage à 90 € HT/h. Note /10 = revendabilité 3 + marge 3 + CT 2 + mécanique 2. Lecture seule : ne propose jamais d'enchérir à sa place.
 Rapport du ${r.date||current} (cotes = médiane LeBonCoin ; total = adjudication estimée + frais ; marge = cote − total − remise en état estimée) :
 ${JSON.stringify(cars)}

@@ -40,7 +40,7 @@ export default async function handler(req, res) {
   }
 
   const report = await latestReport().catch(() => null);
-  const system = `Tu es l'assistant de Siwar, qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant. Ne propose jamais d'enchérir à sa place.` +
+  const system = `Tu es l'assistant d'un acheteur qui achète des voitures d'occasion aux enchères Interenchères pour les réparer et les revendre partout en France. Réponds en français, de façon concise et concrète, en tutoyant. Ne propose jamais d'enchérir à sa place.` +
     (report ? `\nDernier rapport connu côté serveur (${report.date}) : ${JSON.stringify((report.cars || []).map(({ photo, ...c }) => c))}` : "");
 
   try {
