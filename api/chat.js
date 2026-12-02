@@ -17,8 +17,9 @@ async function latestReport() {
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "method" });
-  if (!process.env.APP_CODE || req.headers["x-app-code"] !== process.env.APP_CODE) return res.status(401).json({ error: "bad_code" });
-  if (!process.env.ANTHROPIC_API_KEY) return res.status(500).json({ error: "no_api_key" });
+  // Sans clé ni code configurés dans Vercel, l'app passe en mode direct (clé saisie sur le téléphone).
+  if (!process.env.ANTHROPIC_API_KEY || !process.env.APP_CODE) return res.status(404).json({ error: "disabled" });
+  if (req.headers["x-app-code"] !== process.env.APP_CODE) return res.status(401).json({ error: "bad_code" });
 
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : (req.body || {});
   let turns = Array.isArray(body.messages) ? body.messages.slice(-14) : [];
