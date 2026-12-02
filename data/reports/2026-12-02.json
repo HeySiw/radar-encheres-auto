@@ -1,46 +1,127 @@
 {
  "date": "2026-12-02",
- "note": "Rapport test : cotes LeBonCoin, CT pas encore lus.",
+ "scanned": 310,
+ "kept": 125,
+ "note": "310 lots scannés, 125 dans le budget, 26 CT lus. Exclus : airbag (i20, Duster), numéro de série absent (Sandero TCe), moteurs à risque.",
  "cars": [
   {
    "rank": 1,
-   "title": "Dacia Sandero SCe 75 · 2018 · 51 517 km",
-   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html",
-   "city": "Alcopa Marseille Vitrolles",
-   "saleAt": "2026-12-04T10:00:00Z",
-   "score": 8.5,
+   "title": "Dacia Sandero 1.5 dCi 90 · 2013 · 104 744 km",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267250.html",
+   "city": "Alcopa Paris Sud, Sainte-Geneviève-des-Bois (91)",
+   "saleAt": "2026-12-07T09:00:00Z",
+   "score": 9.5,
    "sub": {
     "reve": 3,
     "marge": 3,
-    "ct": 1,
+    "ct": 2,
     "meca": 1.5
    },
-   "total": 2820,
-   "cote": 7990,
-   "decote": 65,
-   "marge": 4900,
-   "notes": "Faible kilométrage, modèle très demandé. Estimation 2 400 €. Photo : choc visible sur la porte avant droite et l'aile, à chiffrer.",
-   "flags": [
-    "CT à lire",
-    "Choc porte AV D"
-   ],
-   "maxBid": 2560,
-   "photo": "data/photos/90209098.jpg",
-   "repairLevel": 2,
+   "total": 2589,
+   "cote": 6990,
+   "decote": 63,
+   "marge": 4151,
+   "notes": "CT propre : seulement un feu, un clignotant et le pare-chocs arrière. Diesel fiable, très demandé, vendu en Île-de-France. Estimation 2 200 €.",
+   "flags": [],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
    "defects": [
     {
-     "label": "Choc porte avant droite et aile (photo)",
+     "label": "Réglage feu de croisement AVG",
+     "level": 1
+    },
+    {
+     "label": "Glace de clignotant ARD",
+     "level": 1
+    },
+    {
+     "label": "Pare-chocs arrière",
      "level": 2
     }
    ],
-   "ctRead": false
+   "repairLevel": 2,
+   "ctRead": true
   },
   {
    "rank": 2,
-   "title": "Dacia Sandero TCe 90 · 2014 · 67 026 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267412.html",
-   "city": "Alcopa Paris Sud, Ste-Geneviève-des-Bois",
-   "saleAt": "2026-12-07T09:00:00Z",
+   "title": "Fiat Punto 1.2 69 ch · 2017 · 120 145 km",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html",
+   "city": "Alcopa Tours, Esvres (37)",
+   "saleAt": "2026-12-04T09:30:00Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 2,
+    "marge": 3,
+    "ct": 2,
+    "meca": 2
+   },
+   "total": 1788,
+   "cote": 5490,
+   "decote": 67,
+   "marge": 3552,
+   "notes": "Moteur 1.2 Fire simple et fiable. CT : soufflets de direction et réglage des feux, à faire toi-même. Estimation 1 500 €.",
+   "flags": [],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Soufflets de direction AV G et D",
+     "level": 2
+    }
+   ],
+   "repairLevel": 2,
+   "ctRead": true
+  },
+  {
+   "rank": 3,
+   "title": "Peugeot 208 Affaire 1.6 BlueHDi 75 · 2017 · 183 475 km",
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195723.html",
+   "city": "Alcopa Lyon, Saint-Priest (69)",
+   "saleAt": "2026-12-03T09:00:00Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 2,
+    "marge": 3,
+    "ct": 2,
+    "meca": 1.5
+   },
+   "total": 758,
+   "cote": 5500,
+   "decote": 86,
+   "marge": 4492,
+   "notes": "CT favorable, sans aucune défaillance majeure. Version société 2 places (VASP) : clientèle d'artisans. L'estimation de 600 € va sûrement monter. Vente demain 10 h.",
+   "flags": [
+    "Vente demain",
+    "VASP 2 places"
+   ],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "Corrosion châssis AR et berceau (mineure)",
+     "level": 1
+    },
+    {
+     "label": "Silentblocs AV",
+     "level": 2
+    }
+   ],
+   "repairLevel": 2,
+   "ctRead": true
+  },
+  {
+   "rank": 4,
+   "title": "Hyundai i10 1.0 66 · 2018 · 107 960 km",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
+   "city": "Alcopa Tours, Esvres (37)",
+   "saleAt": "2026-12-04T09:30:00Z",
    "score": 8.5,
    "sub": {
     "reve": 3,
@@ -48,278 +129,275 @@
     "ct": 1,
     "meca": 1.5
    },
-   "total": 2820,
-   "cote": 7990,
-   "decote": 65,
-   "marge": 4900,
-   "notes": "Proche IDF, très revendable. Estimation 2 400 €.",
+   "total": 2360,
+   "cote": 7490,
+   "decote": 68,
+   "marge": 4430,
+   "notes": "Petite citadine récente, très recherchée. CT : crémaillère de direction usée (garage, environ 600 à 800 €). Photo : capot mal aligné.",
    "flags": [
-    "CT à lire"
+    "Crémaillère",
+    "Capot décalé"
    ],
-   "maxBid": 2560,
-   "photo": "data/photos/90267412.jpg",
-   "repairLevel": 1,
-   "defects": [],
-   "ctRead": false
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "Feu G",
+     "level": 1
+    },
+    {
+     "label": "Capot mal aligné (photo)",
+     "level": 2
+    },
+    {
+     "label": "Crémaillère de direction usée",
+     "level": 3
+    }
+   ],
+   "repairLevel": 3,
+   "ctRead": true,
+   "photo": "data/photos/90245420.jpg"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "title": "Opel Astra 1.6 CDTI 110 · 2016 · 174 129 km",
    "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html",
-   "city": "Alcopa Tours, Esvres",
+   "city": "Alcopa Tours, Esvres (37)",
    "saleAt": "2026-12-04T09:30:00Z",
-   "score": 7.5,
+   "score": 8.5,
    "sub": {
-    "reve": 2,
+    "reve": 2.5,
+    "marge": 3,
+    "ct": 2,
+    "meca": 1
+   },
+   "total": 2932,
+   "cote": 6990,
+   "decote": 58,
+   "marge": 3458,
+   "notes": "CT quasi parfait (essuie-glace AR). Codes défaut vanne EGR à traiter au garage. Proche du budget max.",
+   "flags": [
+    "Vanne EGR"
+   ],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "Balai d'essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Vanne EGR (codes P0401, P042F)",
+     "level": 3
+    }
+   ],
+   "repairLevel": 3,
+   "ctRead": true,
+   "photo": "data/photos/90245421.jpg"
+  },
+  {
+   "rank": 6,
+   "title": "Renault Grand Scénic III dCi 130 Bose 7 pl · 2011 · 72 637 km",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266862.html",
+   "city": "Alcopa Paris Sud, Sainte-Geneviève-des-Bois (91)",
+   "saleAt": "2026-12-07T09:00:00Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 2.5,
     "marge": 3,
     "ct": 1,
     "meca": 1.5
    },
-   "total": 2930,
-   "cote": 6990,
-   "decote": 58,
-   "marge": 3700,
-   "notes": "Plage arrière manquante. Estimation 2 500 €.",
+   "total": 2360,
+   "cote": 6950,
+   "decote": 66,
+   "marge": 3990,
+   "notes": "Très faible kilométrage pour un 7 places. CT : amortisseur ARD, protection sous réservoir, pare-chocs. Émissions non contrôlées : demander pourquoi.",
    "flags": [
-    "Plage arrière"
+    "Émissions non contrôlées"
    ],
-   "maxBid": 2560,
-   "photo": "data/photos/90245421.jpg",
-   "repairLevel": 1,
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
    "defects": [
     {
-     "label": "Plage arrière manquante",
-     "level": 1
+     "label": "Pare-chocs AV et AR",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur ARD endommagé",
+     "level": 2
+    },
+    {
+     "label": "Réservoir ou carter de protection ARD",
+     "level": 3
+    },
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
     }
    ],
-   "ctRead": false
+   "repairLevel": 3,
+   "ctRead": true
   },
   {
-   "rank": 4,
-   "title": "Hyundai i10 · 2018 · 107 960 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
-   "city": "Alcopa Tours, Esvres",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 7.5,
+   "rank": 7,
+   "title": "Dacia Sandero SCe 75 · 2018 · 51 517 km",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html",
+   "city": "Alcopa Marseille, Vitrolles (13)",
+   "saleAt": "2026-12-04T10:00:00Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 3,
+    "marge": 3,
+    "ct": 0.5,
+    "meca": 1.5
+   },
+   "total": 2818,
+   "cote": 7990,
+   "decote": 65,
+   "marge": 3972,
+   "notes": "Très faible kilométrage. Choc avant gauche (panneau dangereux au CT), 4 pneus, contre-visite dépassée. Carrosserie à ta portée.",
+   "flags": [
+    "Choc AV G",
+    "Contre-visite dépassée"
+   ],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "4 pneus, rétroviseur, feux",
+     "level": 1
+    },
+    {
+     "label": "Panneau AVG dangereux, choc avant gauche",
+     "level": 2
+    }
+   ],
+   "repairLevel": 2,
+   "ctRead": true,
+   "photo": "data/photos/90209098.jpg"
+  },
+  {
+   "rank": 8,
+   "title": "Peugeot 208 1.4 HDi 68 · 2014 · 145 079 km",
+   "url": "https://www.interencheres.com/vehicules/x-693852/lot-89931136.html",
+   "city": "Jakobowicz & Associés, Vaux-le-Pénil (77)",
+   "saleAt": "2026-12-05T10:00:00Z",
+   "score": 8.0,
    "sub": {
     "reve": 3,
     "marge": 3,
     "ct": 1,
-    "meca": 0.5
-   },
-   "total": 2360,
-   "cote": 7000,
-   "decote": 66,
-   "marge": 3800,
-   "notes": "Voyant moteur, boîtier papillon, direction à contrôler. Estimation 2 000 €. Photo : capot mal aligné, petit choc avant possible.",
-   "flags": [
-    "Voyant moteur",
-    "Direction",
-    "Capot décalé"
-   ],
-   "maxBid": 2560,
-   "photo": "data/photos/90245420.jpg",
-   "repairLevel": 3,
-   "defects": [
-    {
-     "label": "Capot mal aligné, petit choc avant (photo)",
-     "level": 2
-    },
-    {
-     "label": "Direction à contrôler",
-     "level": 3
-    },
-    {
-     "label": "Voyant moteur, boîtier papillon",
-     "level": 3
-    }
-   ],
-   "ctRead": false
-  },
-  {
-   "rank": 5,
-   "title": "Ford Fiesta 1.0 EcoBoost 100 · 2016 · 143 773 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245424.html",
-   "city": "Alcopa Tours, Esvres",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 7.5,
-   "sub": {
-    "reve": 2.5,
-    "marge": 3,
-    "ct": 1,
     "meca": 1
    },
-   "total": 2930,
-   "cote": 6990,
-   "decote": 58,
-   "marge": 3750,
-   "notes": "Moteur EcoBoost : signalé, pas exclu. Estimation 2 500 €.",
+   "total": 1344,
+   "cote": 6299,
+   "decote": 79,
+   "marge": 4055,
+   "notes": "En Île-de-France. Carrosserie abîmée côté droit (portes, bas de caisse) et panneau gauche : à ta portée. Pas de CT publié, mécanique inconnue. Estimation 700 à 1 500 €, frais 15,6 %.",
    "flags": [
-    "EcoBoost"
+    "Pas de CT",
+    "Carrosserie"
    ],
-   "maxBid": 2560,
-   "photo": "data/photos/90245424.jpg",
-   "repairLevel": 2,
+   "maxBid": 2500,
+   "feeRate": 0.156,
+   "feeFixed": 72,
    "defects": [
     {
-     "label": "Moteur 1.0 EcoBoost : courroie et refroidissement à vérifier",
+     "label": "Enfoncements portes D, bas de caisse, panneau G",
      "level": 2
     }
    ],
-   "ctRead": false
-  },
-  {
-   "rank": 6,
-   "title": "Opel Corsa 1.4 Turbo · 2016 · 178 440 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266853.html",
-   "city": "Alcopa Paris Sud, Ste-Geneviève-des-Bois",
-   "saleAt": "2026-12-07T09:00:00Z",
-   "score": 7,
-   "sub": {
-    "reve": 2,
-    "marge": 2.5,
-    "ct": 1,
-    "meca": 1.5
-   },
-   "total": 2820,
-   "cote": 5890,
-   "decote": 52,
-   "marge": 2750,
-   "notes": "Estimation 2 400 €. Photo : capot légèrement décalé.",
-   "flags": [
-    "Capot décalé"
-   ],
-   "maxBid": 2560,
-   "photo": "data/photos/90266853.jpg",
    "repairLevel": 2,
-   "defects": [
-    {
-     "label": "Capot légèrement décalé (photo)",
-     "level": 2
-    }
-   ],
-   "ctRead": false
-  },
-  {
-   "rank": 7,
-   "title": "Opel Zafira Tourer 2.0 CDTI 170 auto · 2017 · 215 428 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266838.html",
-   "city": "Alcopa Paris Sud, Ste-Geneviève-des-Bois",
-   "saleAt": "2026-12-07T09:00:00Z",
-   "score": 7,
-   "sub": {
-    "reve": 1.5,
-    "marge": 3,
-    "ct": 1,
-    "meca": 1.5
-   },
-   "total": 2360,
-   "cote": 6990,
-   "decote": 66,
-   "marge": 4200,
-   "notes": "Boîte auto, kilométrage élevé. Estimation 2 000 €.",
-   "flags": [
-    "Boîte auto"
-   ],
-   "maxBid": 2560,
-   "photo": "data/photos/90266838.jpg",
-   "repairLevel": 2,
-   "defects": [
-    {
-     "label": "Boîte automatique à tester (215 000 km)",
-     "level": 2
-    }
-   ],
-   "ctRead": false
-  },
-  {
-   "rank": 8,
-   "title": "Peugeot 2008 1.6 BlueHDi 120 · 2015 · 162 534 km",
-   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195740.html",
-   "city": "Alcopa Lyon Saint-Priest",
-   "saleAt": "2026-12-03T09:00:00Z",
-   "score": 6.5,
-   "sub": {
-    "reve": 2.5,
-    "marge": 2,
-    "ct": 1,
-    "meca": 1
-   },
-   "total": 2930,
-   "cote": 6590,
-   "decote": 55,
-   "marge": 2150,
-   "notes": "Grêlé. Estimation 2 500 €.",
-   "flags": [
-    "Grêle"
-   ],
-   "maxBid": 2560,
-   "photo": "data/photos/90195740.jpg",
-   "repairLevel": 3,
-   "defects": [
-    {
-     "label": "Carrosserie grêlée : débosselage sans peinture",
-     "level": 3
-    }
-   ],
-   "ctRead": false
+   "ctRead": true
   },
   {
    "rank": 9,
-   "title": "Peugeot 208 1.6 BlueHDi 75 · 2018 · 208 020 km",
-   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90196176.html",
-   "city": "Alcopa Lyon Saint-Priest",
+   "title": "Peugeot 208 1.6 BlueHDi 100 · 2015 · 215 852 km",
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195791.html",
+   "city": "Alcopa Lyon, Saint-Priest (69)",
    "saleAt": "2026-12-03T09:00:00Z",
-   "score": 6.5,
+   "score": 7.5,
    "sub": {
     "reve": 2,
-    "marge": 2,
-    "ct": 1,
-    "meca": 1.5
+    "marge": 3,
+    "ct": 1.5,
+    "meca": 1
    },
-   "total": 2360,
-   "cote": 5580,
-   "decote": 58,
-   "marge": 2000,
-   "notes": "Grêlé. Estimation 2 000 €.",
+   "total": 1674,
+   "cote": 5499,
+   "decote": 70,
+   "marge": 3325,
+   "notes": "Kilométrage élevé. CT : feu D et fuite de liquide à l'avant à identifier. Vente demain 10 h.",
    "flags": [
-    "Grêle"
+    "Vente demain",
+    "Fuite AV"
    ],
-   "maxBid": 2560,
-   "photo": "data/photos/90196176.jpg",
-   "repairLevel": 3,
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
    "defects": [
     {
-     "label": "Carrosserie grêlée : débosselage sans peinture",
+     "label": "Feu D",
+     "level": 1
+    },
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Émissions non contrôlables",
      "level": 3
     }
    ],
-   "ctRead": false
+   "repairLevel": 3,
+   "ctRead": true
   },
   {
    "rank": 10,
-   "title": "Opel Astra Sports Tourer 1.6 CDTI 160 · 2017 · 221 573 km",
-   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90196401.html",
-   "city": "Alcopa Lyon Saint-Priest",
+   "title": "Citroën C3 HDi 90 Exclusive · 2010 · 116 532 km",
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195826.html",
+   "city": "Alcopa Lyon, Saint-Priest (69)",
    "saleAt": "2026-12-03T09:00:00Z",
-   "score": 6.5,
+   "score": 7.5,
    "sub": {
-    "reve": 1.5,
-    "marge": 2.5,
+    "reve": 2,
+    "marge": 3,
     "ct": 1,
     "meca": 1.5
    },
-   "total": 2250,
-   "cote": 5490,
-   "decote": 59,
-   "marge": 2850,
-   "notes": "Break, kilométrage élevé. Estimation 1 900 €.",
-   "flags": [],
-   "maxBid": 2560,
-   "photo": "data/photos/90196401.jpg",
-   "repairLevel": 1,
-   "defects": [],
-   "ctRead": false
+   "total": 1788,
+   "cote": 5400,
+   "decote": 67,
+   "marge": 3112,
+   "notes": "Kilométrage raisonnable. CT : freinage avant déséquilibré, 4 pneus, feux. Code défaut P1351 (préchauffage) à vérifier. Vente demain 10 h.",
+   "flags": [
+    "Vente demain",
+    "Code P1351"
+   ],
+   "maxBid": 2550,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "defects": [
+    {
+     "label": "Feux, rétroviseur D, 4 pneus",
+     "level": 1
+    },
+    {
+     "label": "Déséquilibre de freinage AV",
+     "level": 2
+    },
+    {
+     "label": "Code P1351, émissions non contrôlables",
+     "level": 3
+    }
+   ],
+   "repairLevel": 3,
+   "ctRead": true
   }
  ]
 }
