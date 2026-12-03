@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-03",
+ "updatedAt": "2026-12-03T19:45:00Z",
+ "items": [
+  {
+   "id": 90195723,
+   "status": "vendu",
+   "hammer": 2800,
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195723.html",
+   "source": "https://www.interencheres.com/vehicules/x-694196/lot-90195723.html"
+  },
+  {
+   "id": 90195791,
+   "status": "vendu",
+   "hammer": 2700,
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195791.html",
+   "source": "https://www.interencheres.com/vehicules/x-694196/lot-90195791.html"
+  },
+  {
+   "id": 90195826,
+   "status": "vendu",
+   "hammer": 4000,
+   "url": "https://www.interencheres.com/vehicules/x-694196/lot-90195826.html",
+   "source": "https://www.interencheres.com/vehicules/x-694196/lot-90195826.html"
+  }
+ ]
+}
