@@ -1,7 +1,7 @@
 {
 "date": "2026-12-03",
 "scanned": 841,
-"kept": 87,
+"kept": 75,
 "note": "841 lots scannés sur toutes les ventes des 7 prochains jours. 27 voitures à 3 000 € max, 24 à 5 000 €, 25 à 7 000 €. Cote = médiane des prix demandés sur LeBonCoin (même modèle, année ±1, ±30 000 km) : le lien sous chaque cote ouvre la recherche exacte. Ce sont des prix d'annonce, pas des prix de vente. Total = prix probable (estimation basse ou 45 % de la cote, + frais, + TVA pour les utilitaires de pro). 59 CT lus. Rien n'a été enchéri.",
 "cars": [
 {
@@ -95,40 +95,6 @@
 "photo": "data/photos/90266896.jpg"
 },
 {
-"id": 90258560,
-"tier": 3000,
-"title": "Dacia Duster 1.5 Dci 110 4x2 Prestige",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90258560.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 7.5,
-"sub": {
-"reve": 8,
-"marge": 8.3,
-"ct": 5,
-"meca": 7.5
-},
-"total": 2913,
-"cote": 5490,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20duster%201.5%20dci&regdate=2010-2012&mileage=168204-228204",
-"coteN": 35,
-"marge": 2277,
-"notes": "2011, 198 204 km. Estimation catalogue 2 200 €, prix probable au marteau 2 470 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « dacia duster 1.5 dci », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 5 000 € ; ne dépasse pas 2 500 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 2500,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 3,
-"photo": "data/photos/90258560.jpg"
-},
-{
 "id": 90245166,
 "tier": 3000,
 "title": "Renault Clio III dCi 75 ECO2 Dynamique Tomtom Euro 5",
@@ -170,7 +136,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 4,
+"rank": 3,
 "photo": "data/photos/90245166.jpg"
 },
 {
@@ -215,7 +181,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 5,
+"rank": 4,
 "photo": "data/photos/90266866.jpg"
 },
 {
@@ -272,149 +238,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 6,
+"rank": 5,
 "photo": "data/photos/90208639.jpg"
-},
-{
-"id": 90208183,
-"tier": 3000,
-"title": "Citroen Nemo HDi 70 Eco",
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208183.html",
-"city": "Alcopa Auction Marseille, Vitrolles",
-"saleAt": "2026-12-04T10:00:00.000Z",
-"score": 7.0,
-"sub": {
-"reve": 7,
-"marge": 7.6,
-"ct": 5,
-"meca": 7.5
-},
-"total": 1874,
-"cote": 3500,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citro%C3%ABn%20nemo%20hdi&regdate=2010-2012&mileage=155691-215691",
-"coteN": 23,
-"marge": 1326,
-"notes": "2011, 185 691 km. Estimation catalogue 500 €, prix probable au marteau 1 575 €. Cote = médiane des prix demandés sur LeBonCoin (23 annonces « citroën nemo hdi », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 1750,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.144,
-"feeFixed": 72,
-"rank": 7,
-"photo": "data/photos/90208183.jpg"
-},
-{
-"id": 90245393,
-"tier": 3000,
-"title": "Fiat Punto 1.2 69 ch Steel",
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245393.html",
-"city": "Alcopa Auction Tours, Esvres",
-"saleAt": "2026-12-04T09:30:00.000Z",
-"score": 7.0,
-"sub": {
-"reve": 8,
-"marge": 7.6,
-"ct": 5,
-"meca": 7.5
-},
-"total": 1874,
-"cote": 3500,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20punto&regdate=2014-2016&mileage=143990-203990",
-"coteN": 35,
-"marge": 1326,
-"notes": "2015, 173 990 km. Estimation catalogue 1 500 €, prix probable au marteau 1 575 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « fiat punto », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 1750,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.144,
-"feeFixed": 72,
-"rank": 8,
-"photo": "data/photos/90245393.jpg"
-},
-{
-"id": 90208166,
-"tier": 3000,
-"title": "Opel Agila 1.0 68 ch Enjoy",
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html",
-"city": "Alcopa Auction Marseille, Vitrolles",
-"saleAt": "2026-12-04T10:00:00.000Z",
-"score": 7.0,
-"sub": {
-"reve": 7,
-"marge": 7.2,
-"ct": 5,
-"meca": 7.5
-},
-"total": 1616,
-"cote": 3000,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20agila&regdate=2010-2012&mileage=135171-195171",
-"coteN": 25,
-"marge": 1084,
-"notes": "2011, 165 171 km. Estimation catalogue 500 €, prix probable au marteau 1 350 €. Cote = médiane des prix demandés sur LeBonCoin (25 annonces « opel agila », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 2 700 € ; ne dépasse pas 1 500 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 1500,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.144,
-"feeFixed": 72,
-"rank": 9,
-"photo": "data/photos/90208166.jpg"
-},
-{
-"id": 90258534,
-"tier": 3000,
-"title": "Peugeot 3008 1.6 Hdi 16V 112ch Fap Allure",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90258534.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 6.5,
-"sub": {
-"reve": 8,
-"marge": 6.7,
-"ct": 5,
-"meca": 6.0
-},
-"total": 2965,
-"cote": 5590,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%203008%201.6%20hdi&regdate=2011-2013&mileage=157160-217160",
-"coteN": 35,
-"marge": 1875,
-"notes": "2012, 187 160 km. Estimation catalogue 2 100 €, prix probable au marteau 2 516 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 3008 1.6 hdi », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 5 100 € ; ne dépasse pas 2 500 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 2500,
-"repairLevel": 3,
-"defects": [
-{
-"label": "FAP à contrôler",
-"level": 3
-}
-],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 10,
-"photo": "data/photos/90258534.jpg"
 },
 {
 "id": 90267548,
@@ -466,7 +291,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 11,
+"rank": 6,
 "photo": "data/photos/90267548.jpg"
 },
 {
@@ -523,7 +348,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 12,
+"rank": 7,
 "photo": "data/photos/90266800.jpg"
 },
 {
@@ -576,42 +401,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 13,
+"rank": 8,
 "photo": "data/photos/90245162.jpg"
-},
-{
-"id": 90245430,
-"tier": 3000,
-"title": "Opel Corsa 1.3 Cdti 75 ch START/STOP Business Connect",
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html",
-"city": "Alcopa Auction Tours, Esvres",
-"saleAt": "2026-12-04T09:30:00.000Z",
-"score": 6.5,
-"sub": {
-"reve": 6,
-"marge": 7.5,
-"ct": 5,
-"meca": 6.5
-},
-"total": 2131,
-"cote": 3890,
-"decote": 45,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20corsa%20cdti&regdate=2014-2016&mileage=204830-264830",
-"coteN": 24,
-"marge": 1459,
-"notes": "2015, 234 830 km. Estimation catalogue 1 800 €, prix probable au marteau 1 800 €. Cote = médiane des prix demandés sur LeBonCoin (24 annonces « opel corsa cdti », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 500 € ; ne dépasse pas 2 000 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 2000,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.144,
-"feeFixed": 72,
-"rank": 14,
-"photo": "data/photos/90245430.jpg"
 },
 {
 "id": 90245455,
@@ -623,33 +414,37 @@
 "score": 6.5,
 "sub": {
 "reve": 7,
-"marge": 7.4,
-"ct": 5,
-"meca": 6.5
+"marge": 5.9,
+"ct": 7.7,
+"meca": 5
 },
 "total": 1873,
 "cote": 3499,
 "decote": 46,
 "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio%20dci&regdate=2009-2011&mileage=182970-242970",
 "coteN": 35,
-"marge": 1286,
-"notes": "2010, 212 970 km. Estimation catalogue 800 €, prix probable au marteau 1 575 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault clio dci », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
+"marge": 1026,
+"notes": "2010, 212 970 km. Estimation catalogue 800 €, prix probable au marteau 1 575 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault clio dci », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 30/11/2026 (PDF) : une majeure, opacité hors limite (2,57 pour 1,50 max). Mineures : antibrouillard G, antipollution OBD, code P0670 (bougies de préchauffage). Châssis et carrosserie RAS.",
+"advice": "Le point à chiffrer : l'opacité. Change d'abord les bougies de préchauffage (P0670), puis décrassage et filtre à air ; si ça ne passe pas, garage. Ne dépasse pas 1 750 € au marteau.",
 "flags": [
-"Sans CT lu"
+"Opacité"
 ],
 "maxBid": 1750,
-"repairLevel": 1,
+"repairLevel": 3,
 "defects": [
 {
-"label": "Impacts carrosserie (annonce)",
-"level": 1
+"label": "Opacité hors limite (2,57)",
+"level": 3
+},
+{
+"label": "Bougies de préchauffage (code P0670)",
+"level": 2
 }
 ],
-"ctRead": false,
+"ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 15,
+"rank": 9,
 "photo": "data/photos/90245455.jpg"
 },
 {
@@ -714,7 +509,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 16,
+"rank": 10,
 "photo": "data/photos/90208753.jpg"
 },
 {
@@ -763,7 +558,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 17,
+"rank": 11,
 "photo": "data/photos/90245370.jpg"
 },
 {
@@ -808,8 +603,55 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 18,
+"rank": 12,
 "photo": "data/photos/90266853.jpg"
+},
+{
+"id": 90245430,
+"tier": 3000,
+"title": "Opel Corsa 1.3 Cdti 75 ch START/STOP Business Connect",
+"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html",
+"city": "Alcopa Auction Tours, Esvres",
+"saleAt": "2026-12-04T09:30:00.000Z",
+"score": 6.0,
+"sub": {
+"reve": 6,
+"marge": 5.8,
+"ct": 7.2,
+"meca": 5
+},
+"total": 2131,
+"cote": 3890,
+"decote": 45,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20corsa%20cdti&regdate=2014-2016&mileage=204830-264830",
+"coteN": 24,
+"marge": 1119,
+"notes": "2015, 234 830 km. Estimation catalogue 1 800 €, prix probable au marteau 1 800 €. Cote = médiane des prix demandés sur LeBonCoin (24 annonces « opel corsa cdti », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 25/11/2026 (PDF) : majeures : réglage des feux, enrouleur de ceinture AVG, opacité impossible à mesurer. Mineure : disques AV. Châssis et carrosserie RAS.",
+"advice": "CT propre sauf l'opacité : un nettoyage EGR/FAP suffit souvent, sinon garage (environ 450 €). Feux et ceinture pour toi. Ne dépasse pas 2 000 € au marteau.",
+"flags": [
+"Opacité"
+],
+"maxBid": 2000,
+"repairLevel": 3,
+"defects": [
+{
+"label": "Opacité non mesurable",
+"level": 3
+},
+{
+"label": "Enrouleur de ceinture AVG",
+"level": 2
+},
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
+],
+"ctRead": true,
+"feeRate": 0.144,
+"feeFixed": 72,
+"rank": 13,
+"photo": "data/photos/90245430.jpg"
 },
 {
 "id": 90208993,
@@ -876,7 +718,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 19,
+"rank": 14,
 "photo": "data/photos/90208993.jpg"
 },
 {
@@ -941,47 +783,63 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 20,
+"rank": 15,
 "photo": "data/photos/90208178.jpg"
 },
 {
-"id": 90208808,
+"id": 90208166,
 "tier": 3000,
-"title": "Opel Corsa 1.3 Cdti 75 ch Fap Color Edition",
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208808.html",
+"title": "Opel Agila 1.0 68 ch Enjoy",
+"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html",
 "city": "Alcopa Auction Marseille, Vitrolles",
 "saleAt": "2026-12-04T10:00:00.000Z",
 "score": 6.0,
 "sub": {
-"reve": 8,
-"marge": 4.7,
-"ct": 5,
-"meca": 6.0
+"reve": 7,
+"marge": 4.2,
+"ct": 6,
+"meca": 7.5
 },
-"total": 1771,
-"cote": 3300,
+"total": 1616,
+"cote": 3000,
 "decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20corsa%20cdti&regdate=2011-2013&mileage=165521-225521",
-"coteN": 35,
-"marge": 779,
-"notes": "2012, 195 521 km. Estimation catalogue 800 €, prix probable au marteau 1 485 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel corsa cdti », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 000 € ; ne dépasse pas 1 650 € au marteau.",
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20agila&regdate=2010-2012&mileage=135171-195171",
+"coteN": 25,
+"marge": 634,
+"notes": "2011, 165 171 km. Estimation catalogue 500 €, prix probable au marteau 1 350 €. Cote = médiane des prix demandés sur LeBonCoin (25 annonces « opel agila », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 24/11/2026 (PDF) : majeures : frein à main, disques AV, liquide de frein, bras de suspension AV, soufflets de rotules AV. Mineures : déformation mineure du berceau, fuite d'échappement, carrosserie AVG/ARD.",
+"advice": "Tout est dans tes cordes (freins et train avant), mais ça fait 5 postes : compte environ 750 € de pièces, la marge devient faible. Vérifie le berceau (déformation mineure notée). Ne dépasse pas 1 500 € au marteau.",
 "flags": [
-"Sans CT lu"
+"Freins et train AV"
 ],
-"maxBid": 1650,
-"repairLevel": 3,
+"maxBid": 1500,
+"repairLevel": 2,
 "defects": [
 {
-"label": "FAP à contrôler",
-"level": 3
+"label": "Bras de suspension AV mal attachés",
+"level": 2
+},
+{
+"label": "Soufflets de rotules AV",
+"level": 2
+},
+{
+"label": "Disques AV usés",
+"level": 2
+},
+{
+"label": "Liquide de frein contaminé",
+"level": 2
+},
+{
+"label": "Levier de frein à main usé",
+"level": 2
 }
 ],
-"ctRead": false,
+"ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 21,
-"photo": "data/photos/90208808.jpg"
+"rank": 16,
+"photo": "data/photos/90208166.jpg"
 },
 {
 "id": 90266788,
@@ -1033,47 +891,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 22,
+"rank": 17,
 "photo": "data/photos/90266788.jpg"
-},
-{
-"id": 90245414,
-"tier": 3000,
-"title": "Opel Meriva 1.7 Cdti 110 Fap Cosmo",
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html",
-"city": "Alcopa Auction Tours, Esvres",
-"saleAt": "2026-12-04T09:30:00.000Z",
-"score": 5.5,
-"sub": {
-"reve": 7,
-"marge": 4.8,
-"ct": 5,
-"meca": 5.0
-},
-"total": 1797,
-"cote": 3350,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20meriva%20cdti&regdate=2010-2012&mileage=187725-247725",
-"coteN": 32,
-"marge": 803,
-"notes": "2011, 217 725 km. Estimation catalogue 1 000 €, prix probable au marteau 1 508 €. Cote = médiane des prix demandés sur LeBonCoin (32 annonces « opel meriva cdti », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 000 € ; ne dépasse pas 1 700 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 1700,
-"repairLevel": 3,
-"defects": [
-{
-"label": "FAP à contrôler",
-"level": 3
-}
-],
-"ctRead": false,
-"feeRate": 0.144,
-"feeFixed": 72,
-"rank": 23,
-"photo": "data/photos/90245414.jpg"
 },
 {
 "id": 90208127,
@@ -1125,47 +944,52 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 24,
+"rank": 18,
 "photo": "data/photos/90208127.jpg"
 },
 {
-"id": 90245135,
+"id": 90245414,
 "tier": 3000,
-"title": "Peugeot 206+ 1.4 HDi 70CH Fap Blue Lion Trendy",
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245135.html",
+"title": "Opel Meriva 1.7 Cdti 110 Fap Cosmo",
+"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html",
 "city": "Alcopa Auction Tours, Esvres",
 "saleAt": "2026-12-04T09:30:00.000Z",
 "score": 5.5,
 "sub": {
 "reve": 7,
-"marge": 4.2,
-"ct": 5,
-"meca": 5.0
+"marge": 3.9,
+"ct": 7,
+"meca": 3.5
 },
-"total": 1606,
-"cote": 2980,
+"total": 1797,
+"cote": 3350,
 "decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20206%20hdi&regdate=2010-2012&mileage=208099-268099",
-"coteN": 35,
-"marge": 624,
-"notes": "2011, 238 099 km. Estimation catalogue 500 €, prix probable au marteau 1 341 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 206 hdi », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 1.4 HDi : moteur simple et costaud, l'un des plus faciles à revendre. Revente visée autour de 2 700 € ; ne dépasse pas 1 500 € au marteau.",
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20meriva%20cdti&regdate=2010-2012&mileage=187725-247725",
+"coteN": 32,
+"marge": 653,
+"notes": "2011, 217 725 km. Estimation catalogue 1 000 €, prix probable au marteau 1 508 €. Cote = médiane des prix demandés sur LeBonCoin (32 annonces « opel meriva cdti », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 25/11/2026 (PDF) : majeures : opacité impossible à mesurer, fuite de liquide à l'AV. Mineures : disques usés, pneus, phare G, carrosserie ARD, échappement.",
+"advice": "Deux points garage : la fuite à l'avant et l'opacité (souvent EGR/FAP sur le 1.7 CDTI), compte environ 900 €. Marge faible à 218 000 km. Ne dépasse pas 1 700 € au marteau.",
 "flags": [
-"Sans CT lu"
+"Fuite AV",
+"Opacité"
 ],
-"maxBid": 1500,
+"maxBid": 1700,
 "repairLevel": 3,
 "defects": [
 {
-"label": "FAP à contrôler",
+"label": "Opacité non mesurable",
+"level": 3
+},
+{
+"label": "Fuite de liquide excessive à l'AV",
 "level": 3
 }
 ],
-"ctRead": false,
+"ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 25,
-"photo": "data/photos/90245135.jpg"
+"rank": 19,
+"photo": "data/photos/90245414.jpg"
 },
 {
 "id": 90208897,
@@ -1229,7 +1053,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 26,
+"rank": 20,
 "photo": "data/photos/90208897.jpg"
 },
 {
@@ -1297,7 +1121,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 27,
+"rank": 21,
 "photo": "data/photos/90208264.jpg"
 },
 {
@@ -1333,6 +1157,44 @@
 "photo": "data/photos/90208780.jpg"
 },
 {
+"id": 90302272,
+"tier": 5000,
+"title": "Ford Focus diesel (4 CV)",
+"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302272.html",
+"city": "Ovv Chayette & Cheval, Paris",
+"saleAt": "2026-12-09T12:30:00.000Z",
+"score": 9.0,
+"sub": {
+"reve": 9,
+"marge": 9.1,
+"ct": 9.5,
+"meca": 7.5
+},
+"total": 4957,
+"cote": 9199,
+"decote": 46,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=focus&regdate=2018-2020&mileage=153500-213500&fuel=2",
+"coteN": 34,
+"marge": 4202,
+"notes": "2019, 183 500 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 4 140 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « focus diesel », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/10/2026 (photo du PV dans la galerie) : une seule majeure, réglage des feux de croisement. Mineures : disques AV un peu usés, usure anormale des pneus AV. Km au CT précédent : 153 054 (03/2025).",
+"advice": "CT très propre : juste les feux à régler (c'est pour toi) et un parallélisme à vérifier vu l'usure des pneus AV. TDCi : regarde fumées et ralenti à froid. Lot de flotte (Chayette & Cheval, Paris), kilométrage non garanti mais cohérent avec les CT. Revente visée autour de 8 400 € ; ne dépasse pas 4 150 € au marteau.",
+"flags": [],
+"maxBid": 4150,
+"repairLevel": 1,
+"defects": [
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
+],
+"ctRead": true,
+"feeRate": 0.18,
+"feeFixed": 72,
+"photo": "data/photos/90302272.jpg",
+"new": "12h37",
+"rank": 2
+},
+{
 "id": 90209001,
 "tier": 5000,
 "title": "Opel Karl 1.0 73 ch Edition",
@@ -1366,7 +1228,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 2,
+"rank": 3,
 "photo": "data/photos/90209001.jpg"
 },
 {
@@ -1407,7 +1269,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 3,
+"rank": 4,
 "photo": "data/photos/90245203.jpg"
 },
 {
@@ -1444,8 +1306,46 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 4,
+"rank": 5,
 "photo": "data/photos/90245132.jpg"
+},
+{
+"id": 90302257,
+"tier": 5000,
+"title": "Peugeot 208 diesel (4 CV)",
+"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302257.html",
+"city": "Ovv Chayette & Cheval, Paris",
+"saleAt": "2026-12-09T12:30:00.000Z",
+"score": 9.0,
+"sub": {
+"reve": 10,
+"marge": 9.1,
+"ct": 9.5,
+"meca": 8
+},
+"total": 3784,
+"cote": 6990,
+"decote": 46,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=120357-180357&fuel=2",
+"coteN": 34,
+"marge": 3166,
+"notes": "2017, 150 357 km (non garantis). Estimation catalogue 2 000 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 13/10/2026 (photo du PV dans la galerie) : une seule majeure, réglage des feux de croisement. Mineures : disques AV un peu usés, panneau ARG abîmé. Km : 147 634 au CT du 06/01/2026.",
+"advice": "CT très propre : seulement les feux à régler, c'est pour toi. Prévois des disques et plaquettes AV bientôt. Diesel 4 CV (1.6 BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP. Revente visée autour de 6 400 € ; ne dépasse pas 3 500 € au marteau.",
+"flags": [],
+"maxBid": 3500,
+"repairLevel": 1,
+"defects": [
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
+],
+"ctRead": true,
+"feeRate": 0.18,
+"feeFixed": 72,
+"photo": "data/photos/90302257.jpg",
+"new": "12h37",
+"rank": 6
 },
 {
 "id": 90302190,
@@ -1503,7 +1403,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90302190.jpg",
 "new": "12h37",
-"rank": 5
+"rank": 7
 },
 {
 "id": 90245157,
@@ -1547,7 +1447,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 6,
+"rank": 8,
 "photo": "data/photos/90245157.jpg"
 },
 {
@@ -1596,7 +1496,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 7,
+"rank": 9,
 "photo": "data/photos/90208602.jpg"
 },
 {
@@ -1641,111 +1541,54 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 8,
+"rank": 10,
 "photo": "data/photos/90267250.jpg"
 },
 {
-"id": 90302272,
+"id": 90302264,
 "tier": 5000,
-"title": "Ford Focus diesel (4 CV)",
-"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302272.html",
+"title": "Citroën C3 diesel (4 CV)",
+"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302264.html",
 "city": "Ovv Chayette & Cheval, Paris",
 "saleAt": "2026-12-09T12:30:00.000Z",
-"score": 8.0,
+"score": 8.5,
 "sub": {
 "reve": 9,
-"marge": 8.6,
-"ct": 5,
-"meca": 7.5
+"marge": 8.1,
+"ct": 7.9,
+"meca": 8
 },
-"total": 4957,
-"cote": 9199,
+"total": 3524,
+"cote": 6500,
 "decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=focus&regdate=2018-2020&mileage=153500-213500&fuel=2",
-"coteN": 34,
-"marge": 3942,
-"notes": "2019, 183 500 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 4 140 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « focus diesel », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Regarde la galerie photo de l'annonce, le PV y est parfois. TDCi : regarde fumées et ralenti, un nettoyage EGR/FAP règle souvent l'opacité. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 8 400 € ; ne dépasse pas 4 150 € au marteau.",
-"flags": [
-"Sans CT lu"
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=c3&regdate=2013-2015&mileage=76000-136000&fuel=2",
+"coteN": 33,
+"marge": 2636,
+"notes": "2014, 106 000 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 2 925 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « c3 diesel », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 30/11/2026 (photo du PV dans la galerie) : majeures : 4 pneus, amortisseur ARD, réglage des feux. Mineures : antibrouillards, échappement abîmé sans fuite, portière ARD, panneau D, garde-boue AVG. Km : 105 552 au CT de 02/2026.",
+"advice": "CT à ta portée : 4 pneus, un amortisseur AR et le réglage des feux, compte environ 350 € de pièces. Fais aussi le parallélisme (ripage −6,8 m/km). Diesel 4 CV : moteur simple et costaud. Revente visée autour de 6 000 € ; ne dépasse pas 3 250 € au marteau.",
+"flags": [],
+"maxBid": 3250,
+"repairLevel": 2,
+"defects": [
+{
+"label": "4 pneus gravement endommagés",
+"level": 2
+},
+{
+"label": "Amortisseur ARD",
+"level": 2
+},
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
 ],
-"maxBid": 4150,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
+"ctRead": true,
 "feeRate": 0.18,
 "feeFixed": 72,
-"photo": "data/photos/90302272.jpg",
+"photo": "data/photos/90302264.jpg",
 "new": "12h37",
-"rank": 9
-},
-{
-"id": 90258032,
-"tier": 5000,
-"title": "Opel Corsa 1.4 90 Ch Edition",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90258032.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 10,
-"marge": 8.8,
-"ct": 5,
-"meca": 8.0
-},
-"total": 4466,
-"cote": 8490,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20corsa%201.4&regdate=2017-2019&mileage=59379-119379",
-"coteN": 33,
-"marge": 3724,
-"notes": "2018, 89 379 km. Estimation catalogue 3 800 €, prix probable au marteau 3 820 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « opel corsa 1.4 », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 7 800 € ; ne dépasse pas 4 250 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 4250,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 10,
-"photo": "data/photos/90258032.jpg"
-},
-{
-"id": 90256972,
-"tier": 5000,
-"title": "Opel Mokka X 1.6 Cdti 136 Ch 4x2 Innovation",
-"url": "https://www.interencheres.com/vehicules/x-695640/lot-90256972.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-07T09:00:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 9,
-"marge": 8.7,
-"ct": 5,
-"meca": 7.5
-},
-"total": 4207,
-"cote": 7990,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20mokka%20cdti&regdate=2016-2018&mileage=130078-190078",
-"coteN": 35,
-"marge": 3483,
-"notes": "2017, 160 078 km. Estimation catalogue 3 300 €, prix probable au marteau 3 596 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel mokka cdti », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 7 300 € ; ne dépasse pas 4 100 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 4100,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 11,
-"photo": "data/photos/90256972.jpg"
+"rank": 11
 },
 {
 "id": 90208330,
@@ -1805,40 +1648,6 @@
 "photo": "data/photos/90208330.jpg"
 },
 {
-"id": 90257851,
-"tier": 5000,
-"title": "Renault Twingo III 1.0 Sce 70 Bc Life",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90257851.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 10,
-"marge": 8.7,
-"ct": 5,
-"meca": 8.0
-},
-"total": 3948,
-"cote": 7490,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20twingo%20sce&regdate=2016-2018&mileage=37153-97153",
-"coteN": 35,
-"marge": 3242,
-"notes": "2017, 67 153 km. Estimation catalogue 2 900 €, prix probable au marteau 3 370 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault twingo sce », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 6 800 € ; ne dépasse pas 3 850 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 3850,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 13,
-"photo": "data/photos/90257851.jpg"
-},
-{
 "id": 90266775,
 "tier": 5000,
 "title": "Opel Astra 1.6 Cdti 136 ch START/STOP Innovation",
@@ -1880,113 +1689,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 14,
+"rank": 13,
 "photo": "data/photos/90266775.jpg"
-},
-{
-"id": 90302257,
-"tier": 5000,
-"title": "Peugeot 208 diesel (4 CV)",
-"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302257.html",
-"city": "Ovv Chayette & Cheval, Paris",
-"saleAt": "2026-12-09T12:30:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 10,
-"marge": 8.3,
-"ct": 5,
-"meca": 8
-},
-"total": 3784,
-"cote": 6990,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=120357-180357&fuel=2",
-"coteN": 34,
-"marge": 2906,
-"notes": "2017, 150 357 km (non garantis). Estimation catalogue 2 000 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Regarde la galerie photo de l'annonce, le PV y est parfois. Diesel 4 CV (1.6 HDi/BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 6 400 € ; ne dépasse pas 3 500 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 3500,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.18,
-"feeFixed": 72,
-"photo": "data/photos/90302257.jpg",
-"new": "12h37",
-"rank": 15
-},
-{
-"id": 90302288,
-"tier": 5000,
-"title": "Peugeot 208 diesel (4 CV)",
-"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302288.html",
-"city": "Ovv Chayette & Cheval, Paris",
-"saleAt": "2026-12-09T12:30:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 10,
-"marge": 8.3,
-"ct": 5,
-"meca": 8
-},
-"total": 3784,
-"cote": 6990,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=110310-170310&fuel=2",
-"coteN": 34,
-"marge": 2906,
-"notes": "2017, 140 310 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Regarde la galerie photo de l'annonce, le PV y est parfois. Diesel 4 CV (1.6 HDi/BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 6 400 € ; ne dépasse pas 3 500 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 3500,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.18,
-"feeFixed": 72,
-"photo": "data/photos/90302288.jpg",
-"new": "12h37",
-"rank": 16
-},
-{
-"id": 90302264,
-"tier": 5000,
-"title": "Citroën C3 diesel (4 CV)",
-"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302264.html",
-"city": "Ovv Chayette & Cheval, Paris",
-"saleAt": "2026-12-09T12:30:00.000Z",
-"score": 8.0,
-"sub": {
-"reve": 9,
-"marge": 8.2,
-"ct": 5,
-"meca": 8
-},
-"total": 3524,
-"cote": 6500,
-"decote": 46,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=c3&regdate=2013-2015&mileage=76000-136000&fuel=2",
-"coteN": 33,
-"marge": 2676,
-"notes": "2014, 106 000 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 2 925 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « c3 diesel », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Regarde la galerie photo de l'annonce, le PV y est parfois. Diesel 4 CV (1.6 HDi/BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 5 900 € ; ne dépasse pas 3 250 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 3250,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.18,
-"feeFixed": 72,
-"photo": "data/photos/90302264.jpg",
-"new": "12h37",
-"rank": 17
 },
 {
 "id": 90246452,
@@ -2008,7 +1712,7 @@
 "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=smart%20fortwo&regdate=2015-2017&mileage=60526-120526",
 "coteN": 35,
 "marge": 3844,
-"notes": "2016, 90 526 km. Estimation catalogue 3 500 €, prix probable au marteau 4 046 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « smart fortwo », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente).",
+"notes": "2016, 90 526 km. Estimation catalogue 3 500 €, prix probable au marteau 4 046 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « smart fortwo », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de PV : ni PDF, ni photo de PV dans la galerie (6 photos vérifiées).",
 "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 8 200 € ; ne dépasse pas 4 150 € au marteau.",
 "flags": [
 "Sans CT lu"
@@ -2019,7 +1723,7 @@
 "ctRead": false,
 "feeRate": 0.18,
 "feeFixed": 72,
-"rank": 18,
+"rank": 14,
 "photo": "data/photos/90246452.jpg"
 },
 {
@@ -2076,7 +1780,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 19,
+"rank": 15,
 "photo": "data/photos/90209015.jpg"
 },
 {
@@ -2129,7 +1833,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 20,
+"rank": 16,
 "photo": "data/photos/90208771.jpg"
 },
 {
@@ -2186,7 +1890,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 21,
+"rank": 17,
 "photo": "data/photos/90208269.jpg"
 },
 {
@@ -2199,30 +1903,43 @@
 "score": 7.5,
 "sub": {
 "reve": 9,
-"marge": 7.4,
-"ct": 5,
-"meca": 8
+"marge": 6.3,
+"ct": 7.2,
+"meca": 6.5
 },
 "total": 3612,
 "cote": 6200,
 "decote": 42,
 "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiesta&regdate=2014-2016&mileage=102195-162195&fuel=2",
 "coteN": 34,
-"marge": 2288,
-"notes": "2015, 132 195 km (non garantis). Estimation catalogue 3 000 €, prix probable au marteau 3 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « fiesta diesel », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Regarde la galerie photo de l'annonce, le PV y est parfois. TDCi : regarde fumées et ralenti, un nettoyage EGR/FAP règle souvent l'opacité. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 5 700 € ; ne dépasse pas 3 100 € au marteau.",
+"marge": 1948,
+"notes": "2015, 132 195 km (non garantis). Estimation catalogue 3 000 €, prix probable au marteau 3 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « fiesta diesel », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 06/11/2026 (photo du PV dans la galerie) : majeures : fuite de liquide à l'AV, pare-chocs AR mal fixé, réglage des feux. Mineure : antibrouillards. Km : 129 832 au CT du 04/08/2026.",
+"advice": "Le point à chiffrer avant d'enchérir : la fuite à l'avant (huile, liquide de refroidissement ou boîte ?), compte environ 450 € au garage. Le pare-chocs et les feux sont pour toi. TDCi : regarde fumées et ralenti. Revente visée autour de 5 700 € ; ne dépasse pas 3 100 € au marteau.",
 "flags": [
-"Sans CT lu"
+"Fuite AV"
 ],
 "maxBid": 3100,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
+"repairLevel": 3,
+"defects": [
+{
+"label": "Fuite de liquide excessive à l'AV",
+"level": 3
+},
+{
+"label": "Pare-chocs AR mal fixé",
+"level": 2
+},
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
+],
+"ctRead": true,
 "feeRate": 0.18,
 "feeFixed": 72,
 "photo": "data/photos/90302196.jpg",
 "new": "12h37",
-"rank": 22
+"rank": 18
 },
 {
 "id": 90209098,
@@ -2282,47 +1999,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 23,
+"rank": 19,
 "photo": "data/photos/90209098.jpg"
-},
-{
-"id": 90257910,
-"tier": 5000,
-"title": "Opel Mokka 1.7 Cdti 130 Ch Fap 4x2 Ecoflex Start&Stop Cosm…",
-"url": "https://www.interencheres.com/vehicules/x-695640/lot-90257910.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-07T09:00:00.000Z",
-"score": 7.0,
-"sub": {
-"reve": 9,
-"marge": 7.3,
-"ct": 5,
-"meca": 6.5
-},
-"total": 3689,
-"cote": 6990,
-"decote": 47,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20mokka%201%20cdti&regdate=2012-2014&mileage=125261-185261",
-"coteN": 35,
-"marge": 2551,
-"notes": "2013, 155 261 km. Estimation catalogue 2 800 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel mokka 1 cdti », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 3600,
-"repairLevel": 3,
-"defects": [
-{
-"label": "FAP à contrôler",
-"level": 3
-}
-],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 24,
-"photo": "data/photos/90257910.jpg"
 },
 {
 "id": 90245195,
@@ -2370,7 +2048,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 25,
+"rank": 20,
 "photo": "data/photos/90245195.jpg"
 },
 {
@@ -2427,7 +2105,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 26,
+"rank": 21,
 "photo": "data/photos/90245168.jpg"
 },
 {
@@ -2472,7 +2150,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 27,
+"rank": 22,
 "photo": "data/photos/90245420.jpg"
 },
 {
@@ -2517,8 +2195,69 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 28,
+"rank": 23,
 "photo": "data/photos/90245421.jpg"
+},
+{
+"id": 90302288,
+"tier": 5000,
+"title": "Peugeot 208 diesel (4 CV)",
+"url": "https://www.interencheres.com/vehicules/x-695314/lot-90302288.html",
+"city": "Ovv Chayette & Cheval, Paris",
+"saleAt": "2026-12-09T12:30:00.000Z",
+"score": 7.0,
+"sub": {
+"reve": 10,
+"marge": 6.4,
+"ct": 5.1,
+"meca": 6.5
+},
+"total": 3784,
+"cote": 6990,
+"decote": 46,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=110310-170310&fuel=2",
+"coteN": 34,
+"marge": 2226,
+"notes": "2017, 140 310 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/06/2026 (photo du PV dans la galerie, il date de plus de 5 mois) : majeures : fuite de liquide à l'AV, amortisseurs AR, pare-brise fissuré, pare-chocs AR, essuie-glaces, ampoules de phares. Mineures : freinage AR déséquilibré, disques AV, lave-glace, éclairage de plaque, garde-boue AVD.",
+"advice": "Le point à chiffrer avant d'enchérir : la fuite à l'avant (compte environ 450 € au garage). Pour toi : amortisseurs AR, essuie-glaces, ampoules, pare-chocs. Le pare-brise passe souvent par l'assurance bris de glace. Le CT de juin sera trop vieux pour revendre, refais-en un. Ne dépasse pas 3 000 € au marteau.",
+"flags": [
+"Fuite AV",
+"CT de juin"
+],
+"maxBid": 3500,
+"repairLevel": 3,
+"defects": [
+{
+"label": "Fuite de liquide excessive à l'AV",
+"level": 3
+},
+{
+"label": "Amortisseurs AR (ARD, ARG)",
+"level": 2
+},
+{
+"label": "Pare-brise fissuré",
+"level": 2
+},
+{
+"label": "Pare-chocs AR mal fixé",
+"level": 2
+},
+{
+"label": "Balais d'essuie-glace",
+"level": 1
+},
+{
+"label": "Ampoules de phares",
+"level": 1
+}
+],
+"ctRead": true,
+"feeRate": 0.18,
+"feeFixed": 72,
+"photo": "data/photos/90302288.jpg",
+"new": "12h37",
+"rank": 24
 },
 {
 "id": 90320607,
@@ -2574,7 +2313,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90320607.jpg",
 "new": "19h45",
-"rank": 29
+"rank": 25
 },
 {
 "id": 90208696,
@@ -2633,7 +2372,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 30,
+"rank": 26,
 "photo": "data/photos/90208696.jpg"
 },
 {
@@ -2701,7 +2440,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 31,
+"rank": 27,
 "photo": "data/photos/90266863.jpg"
 },
 {
@@ -2988,40 +2727,6 @@
 "photo": "data/photos/90245239.jpg"
 },
 {
-"id": 90256763,
-"tier": 7000,
-"title": "Opel Grandland 1.5 Diesel 130 Ch BVA8 Ultimate",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90256763.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 8.5,
-"sub": {
-"reve": 10,
-"marge": 9.1,
-"ct": 5,
-"meca": 8.0
-},
-"total": 6903,
-"cote": 13200,
-"decote": 48,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20grandland&regdate=2021-2023&mileage=107769-167769",
-"coteN": 35,
-"marge": 5997,
-"notes": "2022, 137 769 km. Estimation catalogue 4 400 €, prix probable au marteau 5 940 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel grandland », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 12 100 € ; ne dépasse pas 6 000 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 6000,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 8,
-"photo": "data/photos/90256763.jpg"
-},
-{
 "id": 90267424,
 "tier": 7000,
 "title": "Renault Kadjar dCi 130 Energy Intens",
@@ -3075,7 +2780,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90267424.jpg",
 "new": "19h45",
-"rank": 9
+"rank": 8
 },
 {
 "id": 90208123,
@@ -3127,7 +2832,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 10,
+"rank": 9,
 "photo": "data/photos/90208123.jpg"
 },
 {
@@ -3176,42 +2881,8 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 11,
+"rank": 10,
 "photo": "data/photos/90208936.jpg"
-},
-{
-"id": 90257370,
-"tier": 7000,
-"title": "Peugeot 308 SW Bluehdi 100ch S&S BVM6 Active",
-"url": "https://www.interencheres.com/vehicules/x-695639/lot-90257370.html",
-"city": "Vpauto Lorient, Caudan",
-"saleAt": "2026-12-04T08:00:00.000Z",
-"score": 8.5,
-"sub": {
-"reve": 10,
-"marge": 9.0,
-"ct": 5,
-"meca": 8.0
-},
-"total": 5713,
-"cote": 10900,
-"decote": 48,
-"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20308%20sw%20bluehdi&regdate=2018-2020&mileage=77245-137245",
-"coteN": 35,
-"marge": 4887,
-"notes": "2019, 107 245 km. Estimation catalogue 4 700 €, prix probable au marteau 4 905 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 308 sw bluehdi », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente).",
-"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 10 000 € ; ne dépasse pas 5 600 € au marteau.",
-"flags": [
-"Sans CT lu"
-],
-"maxBid": 5600,
-"repairLevel": 1,
-"defects": [],
-"ctRead": false,
-"feeRate": 0.15,
-"feeFixed": 72,
-"rank": 12,
-"photo": "data/photos/90257370.jpg"
 },
 {
 "id": 90245229,
@@ -3255,7 +2926,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 13,
+"rank": 11,
 "photo": "data/photos/90245229.jpg"
 },
 {
@@ -3308,7 +2979,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 14,
+"rank": 12,
 "photo": "data/photos/90209062.jpg"
 },
 {
@@ -3353,7 +3024,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 15,
+"rank": 13,
 "photo": "data/photos/90208731.jpg"
 },
 {
@@ -3398,7 +3069,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 16,
+"rank": 14,
 "photo": "data/photos/90208769.jpg"
 },
 {
@@ -3443,7 +3114,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 17,
+"rank": 15,
 "photo": "data/photos/90209014.jpg"
 },
 {
@@ -3498,7 +3169,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 18,
+"rank": 16,
 "photo": "data/photos/90266900.jpg"
 },
 {
@@ -3543,7 +3214,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 19,
+"rank": 17,
 "photo": "data/photos/90245147.jpg"
 },
 {
@@ -3591,7 +3262,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 20,
+"rank": 18,
 "photo": "data/photos/90208489.jpg"
 },
 {
@@ -3613,7 +3284,7 @@
 "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=rav4&regdate=2011-2013&mileage=125878-185878&fuel=2",
 "coteN": 34,
 "marge": 4508,
-"notes": "2012, 155 878 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « rav4 diesel », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de CT publié sur l'annonce.",
+"notes": "2012, 155 878 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « rav4 diesel », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de CT publié sur l'annonce. Pas de PV : ni PDF, ni photo de PV dans la galerie (1 seule photo).",
 "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 2.2 D-4D : écoute le moteur à froid et regarde s'il y a de la fumée blanche ou une perte de liquide de refroidissement (joint de culasse sur ce moteur). Le RAV4 se revend vite et cher. Ne dépasse pas 5 500 € au marteau.",
 "flags": [
 "Sans CT lu"
@@ -3627,7 +3298,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90316007.jpg",
 "new": "19h45",
-"rank": 21
+"rank": 19
 },
 {
 "id": 90267050,
@@ -3681,7 +3352,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90267050.jpg",
 "new": "19h45",
-"rank": 22
+"rank": 20
 },
 {
 "id": 90266942,
@@ -3734,7 +3405,7 @@
 "feeFixed": 72,
 "photo": "data/photos/90266942.jpg",
 "new": "19h45",
-"rank": 23
+"rank": 21
 },
 {
 "id": 90208976,
@@ -3794,7 +3465,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 24,
+"rank": 22,
 "photo": "data/photos/90208976.jpg"
 },
 {
@@ -3851,7 +3522,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 25,
+"rank": 23,
 "photo": "data/photos/90245206.jpg"
 },
 {
@@ -3908,7 +3579,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 26,
+"rank": 24,
 "photo": "data/photos/90266818.jpg"
 },
 {
@@ -3953,7 +3624,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 27,
+"rank": 25,
 "photo": "data/photos/90266774.jpg"
 },
 {
@@ -4021,7 +3692,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 28,
+"rank": 26,
 "photo": "data/photos/90208598.jpg"
 },
 {
@@ -4078,7 +3749,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 29,
+"rank": 27,
 "photo": "data/photos/90208528.jpg"
 }
 ]
