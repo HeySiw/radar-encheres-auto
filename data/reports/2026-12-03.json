@@ -1,7 +1,7 @@
 {
 "date": "2026-12-03",
 "scanned": 841,
-"kept": 82,
+"kept": 87,
 "note": "841 lots scannés sur toutes les ventes des 7 prochains jours. 27 voitures à 3 000 € max, 24 à 5 000 €, 25 à 7 000 €. Cote = médiane des prix demandés sur LeBonCoin (même modèle, année ±1, ±30 000 km) : le lien sous chaque cote ouvre la recherche exacte. Ce sont des prix d'annonce, pas des prix de vente. Total = prix probable (estimation basse ou 45 % de la cote, + frais, + TVA pour les utilitaires de pro). 59 CT lus. Rien n'a été enchéri.",
 "cars": [
 {
@@ -2521,6 +2521,62 @@
 "photo": "data/photos/90245421.jpg"
 },
 {
+"id": 90320607,
+"tier": 5000,
+"title": "Citroën Grand C4 Picasso BlueHDi 120 Feel",
+"url": "https://www.interencheres.com/vehicules/x-692534/lot-90320607.html",
+"city": "Alcopa Auction Marseille, Vitrolles",
+"saleAt": "2026-12-04T10:00:00.000Z",
+"score": 7.0,
+"sub": {
+"reve": 9,
+"marge": 5.9,
+"ct": 5.4,
+"meca": 6
+},
+"total": 4419,
+"cote": 7500,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=picasso&regdate=2016-2018&mileage=146073-206073&fuel=2",
+"coteN": 34,
+"marge": 2211,
+"notes": "2017, 176 073 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « picasso diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 16/11/2026 : défavorable, majeures : fuite de liquide à l'AV, plaquettes AR, 2 pneus AV, rétroviseur G, feux ; aucune critique. Mineures : soufflets de transmission AV très abîmés, support moteur, silentblocs AV. Déformation mineure longeron D.",
+"advice": "Le point à chiffrer avant d'enchérir : la fuite à l'avant (huile, liquide de refroidissement ou boîte ?), compte environ 450 € au garage. Le reste est pour toi : plaquettes AR, 2 pneus, rétroviseur, soufflets. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP. Vente demain 11 h. Ne dépasse pas 3 850 € au marteau.",
+"flags": [
+"Fuite AV"
+],
+"maxBid": 3850,
+"repairLevel": 3,
+"defects": [
+{
+"label": "Fuite de liquide excessive à l'AV",
+"level": 3
+},
+{
+"label": "Pneus AVG et AVD",
+"level": 2
+},
+{
+"label": "Plaquettes AR",
+"level": 2
+},
+{
+"label": "Soufflets de transmission AV",
+"level": 2
+},
+{
+"label": "Rétroviseur G",
+"level": 1
+}
+],
+"ctRead": true,
+"decote": 41,
+"feeRate": 0.144,
+"feeFixed": 72,
+"photo": "data/photos/90320607.jpg",
+"new": "19h45",
+"rank": 29
+},
+{
 "id": 90208696,
 "tier": 5000,
 "title": "Renault Zoe R90 Zen",
@@ -2577,7 +2633,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 29,
+"rank": 30,
 "photo": "data/photos/90208696.jpg"
 },
 {
@@ -2645,7 +2701,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 30,
+"rank": 31,
 "photo": "data/photos/90266863.jpg"
 },
 {
@@ -2966,6 +3022,62 @@
 "photo": "data/photos/90256763.jpg"
 },
 {
+"id": 90267424,
+"tier": 7000,
+"title": "Renault Kadjar dCi 130 Energy Intens",
+"url": "https://www.interencheres.com/vehicules/x-687788/lot-90267424.html",
+"city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+"saleAt": "2026-12-07T09:00:00.000Z",
+"score": 8.5,
+"sub": {
+"reve": 10,
+"marge": 8.8,
+"ct": 6.6,
+"meca": 8
+},
+"total": 6604,
+"cote": 12690,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=kadjar&regdate=2017-2019&mileage=82864-142864&fuel=2",
+"coteN": 33,
+"marge": 5556,
+"notes": "2018, 112 864 km. Estimation catalogue 5 100 €, prix probable au marteau 5 710 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « kadjar diesel », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/11/2026 : défavorable, 3 majeures légères (feu de croisement AVG, éclairage de plaque, pneu ARG), aucune critique, châssis RAS. Mineures : silentblocs aux 4 roues, amortisseurs AV déséquilibrés, code P0380 (bougies de préchauffage). Carrosserie marquée presque tout autour (porte AVG enfoncée sur la photo).",
+"advice": "CT léger côté mécanique : ampoules, plaque et un pneu, c'est pour toi. Les bougies de préchauffage (P0380) se font au garage, environ 1 h. Le vrai coût, c'est la carrosserie : panneaux abîmés tout autour, donc revente plutôt à 11 000 € qu'à la cote si tu ne refais pas la porte. dCi 130 : moteur solide, vérifie que la vidange est à jour. Ne dépasse pas 6 050 € au marteau.",
+"flags": [
+"Carrosserie à reprendre"
+],
+"maxBid": 6050,
+"repairLevel": 2,
+"defects": [
+{
+"label": "Bougies de préchauffage (code P0380)",
+"level": 2
+},
+{
+"label": "Pneu ARG gravement endommagé",
+"level": 2
+},
+{
+"label": "Carrosserie abîmée sur plusieurs panneaux",
+"level": 2
+},
+{
+"label": "Réglage feu de croisement AVG",
+"level": 1
+},
+{
+"label": "Éclairage plaque AR",
+"level": 1
+}
+],
+"ctRead": true,
+"decote": 48,
+"feeRate": 0.144,
+"feeFixed": 72,
+"photo": "data/photos/90267424.jpg",
+"new": "19h45",
+"rank": 9
+},
+{
 "id": 90208123,
 "tier": 7000,
 "title": "Renault Grand Scenic dCi 130 Energy Limited",
@@ -3015,7 +3127,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 9,
+"rank": 10,
 "photo": "data/photos/90208123.jpg"
 },
 {
@@ -3064,7 +3176,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 10,
+"rank": 11,
 "photo": "data/photos/90208936.jpg"
 },
 {
@@ -3098,7 +3210,7 @@
 "ctRead": false,
 "feeRate": 0.15,
 "feeFixed": 72,
-"rank": 11,
+"rank": 12,
 "photo": "data/photos/90257370.jpg"
 },
 {
@@ -3143,7 +3255,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 12,
+"rank": 13,
 "photo": "data/photos/90245229.jpg"
 },
 {
@@ -3196,7 +3308,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 13,
+"rank": 14,
 "photo": "data/photos/90209062.jpg"
 },
 {
@@ -3241,7 +3353,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 14,
+"rank": 15,
 "photo": "data/photos/90208731.jpg"
 },
 {
@@ -3286,7 +3398,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 15,
+"rank": 16,
 "photo": "data/photos/90208769.jpg"
 },
 {
@@ -3331,7 +3443,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 16,
+"rank": 17,
 "photo": "data/photos/90209014.jpg"
 },
 {
@@ -3386,7 +3498,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 17,
+"rank": 18,
 "photo": "data/photos/90266900.jpg"
 },
 {
@@ -3431,7 +3543,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 18,
+"rank": 19,
 "photo": "data/photos/90245147.jpg"
 },
 {
@@ -3479,8 +3591,150 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 19,
+"rank": 20,
 "photo": "data/photos/90208489.jpg"
+},
+{
+"id": 90316007,
+"tier": 7000,
+"title": "Toyota RAV4 2.2 D-4D 150 2WD Limited Edition",
+"url": "https://www.interencheres.com/vehicules/x-687788/lot-90316007.html",
+"city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+"saleAt": "2026-12-07T09:00:00.000Z",
+"score": 8.0,
+"sub": {
+"reve": 9,
+"marge": 8.5,
+"ct": 5,
+"meca": 8
+},
+"total": 5792,
+"cote": 10600,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=rav4&regdate=2011-2013&mileage=125878-185878&fuel=2",
+"coteN": 34,
+"marge": 4508,
+"notes": "2012, 155 878 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « rav4 diesel », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de CT publié sur l'annonce.",
+"advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 2.2 D-4D : écoute le moteur à froid et regarde s'il y a de la fumée blanche ou une perte de liquide de refroidissement (joint de culasse sur ce moteur). Le RAV4 se revend vite et cher. Ne dépasse pas 5 500 € au marteau.",
+"flags": [
+"Sans CT lu"
+],
+"maxBid": 5500,
+"repairLevel": 1,
+"defects": [],
+"ctRead": false,
+"decote": 45,
+"feeRate": 0.144,
+"feeFixed": 72,
+"photo": "data/photos/90316007.jpg",
+"new": "19h45",
+"rank": 21
+},
+{
+"id": 90267050,
+"tier": 7000,
+"title": "Renault Clio IV TCe 75 Business",
+"url": "https://www.interencheres.com/vehicules/x-687788/lot-90267050.html",
+"city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+"saleAt": "2026-12-07T09:00:00.000Z",
+"score": 8.0,
+"sub": {
+"reve": 9,
+"marge": 8.1,
+"ct": 7.4,
+"meca": 8
+},
+"total": 5563,
+"cote": 9990,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=clio&regdate=2018-2019&mileage=66764-126764&fuel=1",
+"coteN": 28,
+"marge": 4047,
+"notes": "2019, 96 764 km. Estimation catalogue 4 800 €, prix probable au marteau 4 800 €. Cote = médiane des prix demandés sur LeBonCoin (28 annonces « clio essence » 2018 à 2019, ± 30 000 km, Clio V écartées ; prix d'annonce, pas prix de vente). CT du 19/11/2026 : défavorable, majeures : rétroviseur D, réglage des 2 feux, 4 pneus, boucle de ceinture ; aucune critique, châssis RAS, pas de code défaut. Mineures : plaquettes AV très usées, disques AV un peu usés, lave-glace. Carrosserie marquée sur le côté G et l'arrière.",
+"advice": "CT à ta portée : 4 pneus, plaquettes AV, rétroviseur, réglage des feux et une boucle de ceinture. Compte environ 400 € de pièces. Carrosserie marquée à l'arrière et côté G, à retoucher pour bien vendre. TCe 75 : 3 cylindres simple, surveille juste l'huile. Ne dépasse pas 5 200 € au marteau.",
+"flags": [],
+"maxBid": 5200,
+"repairLevel": 2,
+"defects": [
+{
+"label": "4 pneus gravement endommagés",
+"level": 2
+},
+{
+"label": "Boucle de ceinture endommagée",
+"level": 2
+},
+{
+"label": "Plaquettes AV très usées",
+"level": 2
+},
+{
+"label": "Rétroviseur D",
+"level": 1
+},
+{
+"label": "Réglage des feux de croisement",
+"level": 1
+}
+],
+"ctRead": true,
+"decote": 44,
+"feeRate": 0.144,
+"feeFixed": 72,
+"photo": "data/photos/90267050.jpg",
+"new": "19h45",
+"rank": 22
+},
+{
+"id": 90266942,
+"tier": 7000,
+"title": "Renault Clio V TCe 140 Intens",
+"url": "https://www.interencheres.com/vehicules/x-687788/lot-90266942.html",
+"city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+"saleAt": "2026-12-07T09:00:00.000Z",
+"score": 8.0,
+"sub": {
+"reve": 10,
+"marge": 7.2,
+"ct": 7,
+"meca": 8
+},
+"total": 6135,
+"cote": 10990,
+"coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=clio&regdate=2021-2023&mileage=90975-150975&fuel=1",
+"coteN": 34,
+"marge": 3955,
+"notes": "2022, 120 975 km. Estimation catalogue 5 300 €, prix probable au marteau 5 300 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « clio essence », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 13/11/2026 : défavorable, majeures antipollution (système antipollution défectueux, OBD code P0071, émissions non mesurables), aucune critique. Mineures : parallélisme (ripage −10,4 m/km), usure pneu ARD. Déformation mineure longeron/traverse G et D, porte AVD et ouvrants détériorés.",
+"advice": "Le point à chiffrer avant d'enchérir : l'antipollution. P0071 vise souvent le capteur de température d'air extérieur ou d'admission, pièce peu chère, mais compte jusqu'à 900 € au garage si c'est plus. Fais le parallélisme. La déformation mineure de longeron est notée au CT : à faire regarder, elle peut gêner la revente. Ne dépasse pas 5 700 € au marteau.",
+"flags": [
+"Antipollution",
+"Déformation mineure châssis"
+],
+"maxBid": 5700,
+"repairLevel": 3,
+"defects": [
+{
+"label": "Antipollution défectueux, OBD P0071",
+"level": 3
+},
+{
+"label": "Émissions non mesurables",
+"level": 3
+},
+{
+"label": "Parallélisme (ripage)",
+"level": 2
+},
+{
+"label": "Déformation mineure longeron/traverse",
+"level": 2
+}
+],
+"ctRead": true,
+"decote": 44,
+"feeRate": 0.144,
+"feeFixed": 72,
+"photo": "data/photos/90266942.jpg",
+"new": "19h45",
+"rank": 23
 },
 {
 "id": 90208976,
@@ -3540,7 +3794,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 20,
+"rank": 24,
 "photo": "data/photos/90208976.jpg"
 },
 {
@@ -3597,7 +3851,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 21,
+"rank": 25,
 "photo": "data/photos/90245206.jpg"
 },
 {
@@ -3654,7 +3908,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 22,
+"rank": 26,
 "photo": "data/photos/90266818.jpg"
 },
 {
@@ -3699,7 +3953,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 23,
+"rank": 27,
 "photo": "data/photos/90266774.jpg"
 },
 {
@@ -3767,7 +4021,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 24,
+"rank": 28,
 "photo": "data/photos/90208598.jpg"
 },
 {
@@ -3824,7 +4078,7 @@
 "ctRead": true,
 "feeRate": 0.144,
 "feeFixed": 72,
-"rank": 25,
+"rank": 29,
 "photo": "data/photos/90208528.jpg"
 }
 ]
