@@ -1,5 +1,5 @@
 // Coque de l'app en cache ; rapports et photos : réseau d'abord, cache en secours (hors ligne).
-const CACHE = "radar-v5";
+const CACHE = "radar-v6";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
@@ -20,7 +20,7 @@ self.addEventListener("fetch", e => {
 // Alertes : notification poussée quand une nouvelle bonne affaire apparaît.
 self.addEventListener("push", e => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data && e.data.text() }; }
-  e.waitUntil(self.registration.showNotification(d.title || "Radar Enchères Auto", {
+  e.waitUntil(self.registration.showNotification(d.title || "Radar", {
     body: d.body || "Nouvelle annonce intéressante", icon: "icons/icon-192.png", badge: "icons/icon-192.png",
     data: { url: d.url || "./" }, tag: d.tag || undefined
   }));
