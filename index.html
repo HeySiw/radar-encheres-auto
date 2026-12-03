@@ -233,6 +233,16 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
 .sort,.rfilter{white-space:nowrap;max-width:100%}
 .sort{overflow-x:auto;scrollbar-width:none}
 </style>
+<style>
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--panel);border-radius:16px;padding:4px}
+.tiers button{border:0;border-radius:12px;padding:10px 6px;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;cursor:pointer;line-height:1.25}
+.tiers button b{display:block;font-size:1rem;color:var(--fg)}
+.tiers button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.tiers button[aria-pressed="true"] b{color:#fff}
+.advice{border-left:3px solid var(--accent);padding:8px 12px;border-radius:8px;background:rgba(62,106,225,.10)}
+.advice b{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.advice p{margin:0;font-size:.9rem;line-height:1.45}
+</style>
 </head><body>
 
 <div class="wrap">
@@ -241,7 +251,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
       <div class="radar" aria-hidden="true"></div>
       <div>
         <h1>Radar Enchères Auto</h1>
-        <div class="sub" id="subline">Top 10 Interenchères · mise à jour chaque matin</div>
+        <div class="sub" id="subline">3 budgets · 20 annonces ou plus chacun · chaque matin</div>
       </div>
     </div>
     <nav class="days" id="days" aria-label="Rapports par jour"></nav>
@@ -249,9 +259,15 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
 
   <section class="stats" aria-label="Résumé du jour">
     <div class="stat"><b id="sScan">–</b><span>lots scannés</span></div>
-    <div class="stat"><b id="sKeep">–</b><span>après filtres</span></div>
+    <div class="stat"><b id="sKeep">–</b><span>dans ce budget</span></div>
     <div class="stat"><b id="sBest">–</b><span>meilleure marge</span></div>
   </section>
+
+  <nav class="tiers" id="tiers" aria-label="Budget">
+    <button type="button" data-tier="3000" aria-pressed="true"><b>≤ 3 000 €</b><span class="tn">–</span></button>
+    <button type="button" data-tier="5000" aria-pressed="false"><b>≤ 5 000 €</b><span class="tn">–</span></button>
+    <button type="button" data-tier="7000" aria-pressed="false"><b>≤ 7 000 €</b><span class="tn">–</span></button>
+  </nav>
 
   <div class="sort" role="group" aria-label="Trier">
     Trier :
@@ -303,6 +319,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
   const $=id=>document.getElementById(id);
   const eur=n=>(n==null||isNaN(n))?"–":Math.round(n).toLocaleString("fr-FR")+" €";
   const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let tier=3000; try{ const t=+localStorage.getItem("radarTier"); if([3000,5000,7000].includes(t)) tier=t; }catch(e){}
+  const tierOf=c=>{ const t=+c.tier; return [3000,5000,7000].includes(t)?t:(c.total>5000?7000:c.total>3000?5000:3000); };
   let reports=[],current=null,sortKey="score",favOnly=false,view="list",lvlMax=0;
   let favs=new Set(); try{ favs=new Set(JSON.parse(localStorage.getItem("radarFavs")||"[]")); }catch(e){}
   try{ view=localStorage.getItem("radarView2")||"list"; }catch(e){}
@@ -365,6 +383,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
       <div class="body">
         ${defectsList(c)}
         ${bars(c.sub)}
+        ${c.advice?`<div class="advice"><b>Conseil d'expert</b><p>${esc(c.advice)}</p></div>`:""}
         ${c.notes?`<p class="notes">${esc(c.notes)}</p>`:""}
         ${Array.isArray(c.flags)&&c.flags.length?`<div class="flags">${c.flags.map(f=>`<span class="flag">${esc(f)}</span>`).join("")}</div>`:""}
         ${sim(c)}
@@ -382,7 +401,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     if(!c.total||!c.cote) return c.maxBid?`<p class="notes">Enchère max conseillée : <b>${eur(c.maxBid)}</b></p>`:"";
     const p=simParams(c);
     const max=Math.max(p.hammer*1.6,(c.maxBid||0)*1.2,500);
-    return `<div class="sim" data-cote="${c.cote}" data-rate="${p.rate}" data-fixed="${p.fixed}" data-rep="${p.repairs}" data-max="${c.maxBid||0}">
+    return `<div class="sim" data-budget="${tierOf(c)}" data-cote="${c.cote}" data-rate="${p.rate}" data-fixed="${p.fixed}" data-rep="${p.repairs}" data-max="${c.maxBid||0}">
       <div class="simh"><span>Et si l'enchère montait à…</span><b class="sv">${eur(p.hammer)}</b></div>
       <input type="range" min="${Math.round(p.hammer*0.4/50)*50}" max="${Math.round(max/50)*50}" step="50" value="${p.hammer}" aria-label="Montant de l'enchère simulée">
       <div class="simr"><div><span>Total frais inclus</span><b class="st">${eur(c.total)}</b></div><div><span>Marge</span><b class="sm">${eur(c.marge)}</b></div><div><span>Décote</span><b class="sd">${esc(c.decote)} %</b></div></div>
@@ -393,7 +412,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     const total=v*(1+rate)+fixed, marge=cote-total-rep, dec=Math.round((1-total/cote)*100);
     el.querySelector(".sv").textContent=eur(v); el.querySelector(".st").textContent=eur(total); el.querySelector(".sm").textContent=eur(marge); el.querySelector(".sd").textContent=dec+" %";
     const msg=el.querySelector(".simv");
-    if(total>3000){ msg.className="simv ko"; msg.textContent="Hors budget : plus de 3 000 € frais compris."; }
+    const bud=+el.dataset.budget||3000;
+    if(total>bud){ msg.className="simv ko"; msg.textContent="Hors budget : plus de "+eur(bud)+" frais compris."; }
     else if(dec<40||marge<800){ msg.className="simv mid"; msg.textContent="Ça passe, mais la marge devient serrée."; }
     else { msg.className="simv ok"; msg.textContent=maxB&&v>maxB?"Au-dessus de l'enchère max conseillée, mais encore rentable.":"Bonne affaire à ce prix."; }
   }
@@ -404,7 +424,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
   function defectsList(c){
     const d=Array.isArray(c.defects)?c.defects.slice().sort((a,b)=>(+a.level||1)-(+b.level||1)):[];
     if(!d.length) return "";
-    return `<p class="dh">Défaillances, de la plus facile à la plus difficile${c.ctRead===false?" (CT pas encore lu)":""}</p><ul class="defects">${d.map(x=>{const [t,col]=LV[+x.level]||LV[1]; return `<li><i class="lvl" style="--c:${col}"></i>${esc(x.label)}<small>${t}</small></li>`;}).join("")}</ul>`;
+    return `<p class="dh">Défaillances majeures et difficulté de réparation${c.ctRead===false?" (CT pas encore lu)":""}</p><ul class="defects">${d.map(x=>{const [t,col]=LV[+x.level]||LV[1]; return `<li><i class="lvl" style="--c:${col}"></i>${esc(x.label)}<small>${t}</small></li>`;}).join("")}</ul>`;
   }
   function renderDays(){
     $("days").innerHTML=reports.map(r=>{
@@ -418,8 +438,10 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     const r=reports.find(x=>x.id===current);
     if(!r){ $("list").innerHTML=`<div class="empty">Aucun rapport publié pour l'instant. Le top 10 arrive chaque matin avant 9 h.</div>`; return; }
     $("sScan").textContent=r.scanned??"–";
-    $("sKeep").textContent=r.kept??"–";
-    const cars=Array.isArray(r.cars)?[...r.cars]:[];
+    const all=Array.isArray(r.cars)?r.cars:[];
+    document.querySelectorAll("#tiers button").forEach(b=>{ const t=+b.dataset.tier; b.setAttribute("aria-pressed",String(t===tier)); b.querySelector(".tn").textContent=all.filter(c=>tierOf(c)===t).length+" annonces"; });
+    const cars=all.filter(c=>tierOf(c)===tier);
+    $("sKeep").textContent=cars.length;
     $("sBest").textContent=cars.length?eur(Math.max(...cars.map(c=>c.marge||0))):"–";
     if(r.note) $("subline").textContent=r.note;
     cars.sort((a,b)=>sortKey==="repair"?(lvlOf(a)-lvlOf(b))||((b.score||0)-(a.score||0)):sortKey==="saleAt"?String(a.saleAt).localeCompare(String(b.saleAt)):(b[sortKey]||0)-(a[sortKey]||0));
@@ -443,6 +465,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     b.setAttribute("aria-pressed",String(favs.has(k))); b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); buzz();
     if(favOnly&&!favs.has(k)) render();
   });
+  $("tiers").addEventListener("click",e=>{ const b=e.target.closest("button[data-tier]"); if(!b) return; tier=+b.dataset.tier; try{ localStorage.setItem("radarTier",String(tier)); }catch(e){} buzz(); render(); });
   $("days").addEventListener("click",e=>{const b=e.target.closest(".day"); if(b){current=b.dataset.id; render();}});
   document.querySelector(".sort").addEventListener("click",e=>{
     const b=e.target.closest("button[data-sort]"); if(!b) return;

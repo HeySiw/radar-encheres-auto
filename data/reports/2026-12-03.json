@@ -1,32 +1,1508 @@
 {
  "date": "2026-12-03",
- "scanned": 305,
- "kept": 98,
- "note": "305 lots scannés, 98 dans le budget, 9 nouveaux CT lus. Les 3 voitures de Lyon sont parties en vente ce matin. Autres pistes : Mégane société 2015 à Tours (CT presque parfait, seulement un feu stop) et 208 société 2016 vendue aujourd'hui à 14 h près de Rennes (sans CT).",
+ "scanned": 841,
+ "kept": 166,
+ "note": "841 lots scannés sur toutes les ventes (voitures, électriques, utilitaires, minibus) des 7 prochains jours ; 166 à plus de 40 % sous la cote LeBonCoin au prix probable. 27 voitures à 3 000 € max, 25 à 5 000 €, 25 à 7 000 €. Le total affiché est un prix probable (estimation basse ou 45 % de la cote, + frais, + TVA pour les utilitaires de pro). 59 CT lus. Lecture seule : rien n'a été enchéri.",
  "cars": [
   {
-   "rank": 1,
-   "title": "Dacia Sandero 1.5 dCi 90 · 2013 · 104 744 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267250.html",
-   "city": "Alcopa Paris Sud, Sainte-Geneviève-des-Bois (91)",
-   "saleAt": "2026-12-07T09:00:00Z",
-   "score": 9.5,
+   "id": 90245444,
+   "tier": 3000,
+   "title": "Fiat Punto 1.2 69 ch",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 8.5,
    "sub": {
-    "reve": 3,
-    "marge": 3,
-    "ct": 2,
-    "meca": 1.5
+    "reve": 9,
+    "marge": 8.8,
+    "ct": 8.7,
+    "meca": 8.0
    },
-   "total": 2589,
-   "cote": 6990,
-   "decote": 63,
-   "marge": 4151,
-   "notes": "CT propre : seulement un feu, un clignotant et le pare-chocs arrière. Diesel fiable, très demandé, vendu en Île-de-France. Estimation 2 200 €.",
+   "total": 2898,
+   "cote": 5490,
+   "decote": 0.47,
+   "marge": 2402,
+   "notes": "2017, 120 145 km. Estimation catalogue 1 500 €, prix probable au marteau 2 470 €. Cote LeBonCoin sur 20 annonces. CT : Garde-boue AVG, éclairage de plaque. Émissions correctes",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 5 000 € ; ne dépasse pas 2 550 € au marteau.",
    "flags": [],
    "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Soufflets de direction AVG/AVD",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
    "feeRate": 0.144,
    "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90245444.jpg"
+  },
+  {
+   "id": 90266896,
+   "tier": 3000,
+   "title": "Renault Twingo II 1.2 Lev 16V 75 ECO2 Walkman Limited EDIT…",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266896.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.3,
+    "ct": 7.7,
+    "meca": 8.0
+   },
+   "total": 2932,
+   "cote": 5490,
+   "decote": 0.47,
+   "marge": 2288,
+   "notes": "2013, 93 881 km. Estimation catalogue 2 500 €, prix probable au marteau 2 500 €. Cote LeBonCoin sur 35 annonces. CT : Déformation mineure longeron/traverse G, corrosion châssis AV, AVG, AVD, corrosion berceau AVG+AVD. Panneaux des 4 coins. Disques AV légèrement usés. Émissions mesurées et conformes.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 5 000 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 2,
    "defects": [
+    {
+     "label": "Ressort/stabilisateur AVG+AVD endommagé",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement AVD mal orienté",
+     "level": 1
+    },
+    {
+     "label": "Feux de position AVG+AVD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 2,
+   "photo": "data/photos/90266896.jpg"
+  },
+  {
+   "id": 90258560,
+   "tier": 3000,
+   "title": "Dacia Duster 1.5 Dci 110 4x2 Prestige",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90258560.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 8,
+    "marge": 8.3,
+    "ct": 5,
+    "meca": 7.5
+   },
+   "total": 2913,
+   "cote": 5490,
+   "decote": 0.47,
+   "marge": 2277,
+   "notes": "2011, 198 204 km. Estimation catalogue 2 200 €, prix probable au marteau 2 470 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 5 000 € ; ne dépasse pas 2 500 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 2500,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90258560.jpg"
+  },
+  {
+   "id": 90245166,
+   "tier": 3000,
+   "title": "Renault Clio III dCi 75 ECO2 Dynamique Tomtom Euro 5",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245166.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 6.8,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 2641,
+   "cote": 4990,
+   "decote": 0.47,
+   "marge": 1709,
+   "notes": "2011, 149 110 km. Estimation catalogue 500 €, prix probable au marteau 2 246 €. Cote LeBonCoin sur 35 annonces. CT : Panneau AR. Disques AV légèrement usés, silentblocs AV+AR. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité hors limite (2,72 et 3,08 pour 1,50) (compte environ 450 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité hors limite (2,72 et 3,08 pour 1,50)",
+     "level": 3
+    },
+    {
+     "label": "Support moteur gravement endommagé",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AV usées",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90245166.jpg"
+  },
+  {
+   "id": 90266866,
+   "tier": 3000,
+   "title": "Toyota Verso 126 D-4D 5PL Fap Skyview",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266866.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 6,
+    "marge": 8.1,
+    "ct": 7.9,
+    "meca": 6.5
+   },
+   "total": 2697,
+   "cote": 5100,
+   "decote": 0.47,
+   "marge": 2063,
+   "notes": "2012, 242 006 km. Estimation catalogue 1 000 €, prix probable au marteau 2 295 €. Cote LeBonCoin sur 26 annonces. CT : Panneaux G, D, ARD, portes AVD, ARD, AVG. Silentblocs et protections d'amortisseurs AV, usure anormale pneus AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Revente visée autour de 4 600 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Ressort/stabilisateur AVD endommagé",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 5,
+   "photo": "data/photos/90266866.jpg"
+  },
+  {
+   "id": 90208639,
+   "tier": 3000,
+   "title": "Citroen Berlingo 20 L1 HDi 75 Fap Court 625 Kg Club",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208639.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 7,
+    "marge": 7.1,
+    "ct": 6.1,
+    "meca": 6.5
+   },
+   "total": 2641,
+   "cote": 4990,
+   "decote": 0.47,
+   "marge": 1779,
+   "notes": "2012, 239 678 km. Estimation catalogue 1 000 €, prix probable au marteau 2 246 €. Cote LeBonCoin sur 35 annonces. CT : Corrosion châssis AV+C, corrosion berceau AV. Panneaux AVG, AVD, C, D, ARD, ouvrant AR, siège conducteur. Jeu de direction, garnitures AR usure importante, échappement endommagé sans fuite. Opacité conforme.",
+   "advice": "Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Cylindre/étrier ARD",
+     "level": 2
+    },
+    {
+     "label": "Pneus AVG+AVD gravement endommagés",
+     "level": 2
+    },
+    {
+     "label": "Ouvrant AV pouvant blesser",
+     "level": 2
+    },
+    {
+     "label": "Feu de croisement D",
+     "level": 1
+    },
+    {
+     "label": "Feu de position ARD",
+     "level": 1
+    },
+    {
+     "label": "Feu stop ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90208639.jpg"
+  },
+  {
+   "id": 90208183,
+   "tier": 3000,
+   "title": "Citroen Nemo HDi 70 Eco",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208183.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 7,
+    "marge": 7.6,
+    "ct": 5,
+    "meca": 7.5
+   },
+   "total": 1874,
+   "cote": 3500,
+   "decote": 0.46,
+   "marge": 1326,
+   "notes": "2011, 185 691 km. Estimation catalogue 500 €, prix probable au marteau 1 575 €. Cote LeBonCoin sur 23 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1750,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
+   "photo": "data/photos/90208183.jpg"
+  },
+  {
+   "id": 90245393,
+   "tier": 3000,
+   "title": "Fiat Punto 1.2 69 ch Steel",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245393.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 8,
+    "marge": 7.6,
+    "ct": 5,
+    "meca": 7.5
+   },
+   "total": 1874,
+   "cote": 3500,
+   "decote": 0.46,
+   "marge": 1326,
+   "notes": "2015, 173 990 km. Estimation catalogue 1 500 €, prix probable au marteau 1 575 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1750,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 8,
+   "photo": "data/photos/90245393.jpg"
+  },
+  {
+   "id": 90208166,
+   "tier": 3000,
+   "title": "Opel Agila 1.0 68 ch Enjoy",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 7,
+    "marge": 7.2,
+    "ct": 5,
+    "meca": 7.5
+   },
+   "total": 1616,
+   "cote": 3000,
+   "decote": 0.46,
+   "marge": 1084,
+   "notes": "2011, 165 171 km. Estimation catalogue 500 €, prix probable au marteau 1 350 €. Cote LeBonCoin sur 25 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 2 700 € ; ne dépasse pas 1 500 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1500,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 9,
+   "photo": "data/photos/90208166.jpg"
+  },
+  {
+   "id": 90258534,
+   "tier": 3000,
+   "title": "Peugeot 3008 1.6 Hdi 16V 112ch Fap Allure",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90258534.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 8,
+    "marge": 6.7,
+    "ct": 5,
+    "meca": 6.0
+   },
+   "total": 2965,
+   "cote": 5590,
+   "decote": 0.47,
+   "marge": 1875,
+   "notes": "2012, 187 160 km. Estimation catalogue 2 100 €, prix probable au marteau 2 516 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 5 100 € ; ne dépasse pas 2 500 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 2500,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "FAP à contrôler",
+     "level": 3
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90258534.jpg"
+  },
+  {
+   "id": 90267548,
+   "tier": 3000,
+   "title": "Nissan Micra 1.2 80 Connect Edition Cvt",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267548.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 8,
+    "marge": 6.1,
+    "ct": 5.6,
+    "meca": 6.5
+   },
+   "total": 2955,
+   "cote": 5600,
+   "decote": 0.47,
+   "marge": 1705,
+   "notes": "2011, 60 482 km. Estimation catalogue 2 000 €, prix probable au marteau 2 520 €. Cote LeBonCoin sur 22 annonces. CT : Châssis : déformation mineure longeron/traverse D, corrosion ARD, ARG, D, corrosion berceau AV. Panneaux AVG, ARG, ARD et portes AVD, ARD abîmés.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 5 100 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Fluctuation du freinage ARG+ARD",
+     "level": 2
+    },
+    {
+     "label": "Roulements de roue ARG+ARD serrés/bloqués",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR mal fixé/endommagé",
+     "level": 2
+    },
+    {
+     "label": "Plaque AV non conforme",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90267548.jpg"
+  },
+  {
+   "id": 90266800,
+   "tier": 3000,
+   "title": "Renault Clio III dCi 90 ECO2 Nightday",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266800.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 7,
+    "marge": 6.8,
+    "ct": 6.1,
+    "meca": 6.5
+   },
+   "total": 2383,
+   "cote": 4490,
+   "decote": 0.47,
+   "marge": 1537,
+   "notes": "2011, 201 439 km. Estimation catalogue 600 €, prix probable au marteau 2 020 €. Cote LeBonCoin sur 35 annonces. CT : Panneau ARD, portes ARG, AVG, AVD, rétroviseurs. Disques AV légèrement usés. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 100 € ; ne dépasse pas 2 300 € au marteau.",
+   "flags": [],
+   "maxBid": 2300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-brise fissuré/décoloré dans la zone de vision",
+     "level": 2
+    },
+    {
+     "label": "Pneus ARG+ARD au témoin d'usure",
+     "level": 2
+    },
+    {
+     "label": "Boucle de ceinture C",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AVG+AVD",
+     "level": 1
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90266800.jpg"
+  },
+  {
+   "id": 90245162,
+   "tier": 3000,
+   "title": "Renault Scenic III dCi 110 Fap ECO2 Dynamique Euro 5",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245162.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 7,
+    "marge": 6.7,
+    "ct": 6.5,
+    "meca": 6.0
+   },
+   "total": 2383,
+   "cote": 4490,
+   "decote": 0.47,
+   "marge": 1497,
+   "notes": "2010, 171 353 km. Estimation catalogue 1 700 €, prix probable au marteau 2 020 €. Cote LeBonCoin sur 27 annonces. CT : Corrosion berceau AV+AR. Panneaux AV, G. Plaquettes AV usure importante, disques AV+AR légèrement usés, silentbloc AR, soufflet de direction AV, rétroviseurs D+G.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 100 € ; ne dépasse pas 2 300 € au marteau.",
+   "flags": [],
+   "maxBid": 2300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Plaquettes/garnitures AR",
+     "level": 1
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement G",
+     "level": 1
+    },
+    {
+     "label": "Feux de position AV et ARG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 13,
+   "photo": "data/photos/90245162.jpg"
+  },
+  {
+   "id": 90245430,
+   "tier": 3000,
+   "title": "Opel Corsa 1.3 Cdti 75 ch START/STOP Business Connect",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 6,
+    "marge": 7.5,
+    "ct": 5,
+    "meca": 6.5
+   },
+   "total": 2131,
+   "cote": 3890,
+   "decote": 0.45,
+   "marge": 1459,
+   "notes": "2015, 234 830 km. Estimation catalogue 1 800 €, prix probable au marteau 1 800 €. Cote LeBonCoin sur 24 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 500 € ; ne dépasse pas 2 000 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 2000,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 14,
+   "photo": "data/photos/90245430.jpg"
+  },
+  {
+   "id": 90245455,
+   "tier": 3000,
+   "title": "Renault Clio III dCi 70 115G ECO2 Dynamique",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245455.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 7,
+    "marge": 7.4,
+    "ct": 5,
+    "meca": 6.5
+   },
+   "total": 1873,
+   "cote": 3499,
+   "decote": 0.46,
+   "marge": 1286,
+   "notes": "2010, 212 970 km. Estimation catalogue 800 €, prix probable au marteau 1 575 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 3 200 € ; ne dépasse pas 1 750 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1750,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Impacts carrosserie (annonce)",
+     "level": 1
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90245455.jpg"
+  },
+  {
+   "id": 90208753,
+   "tier": 3000,
+   "title": "Peugeot 208 1.4 HDi 68CH BVM5 Active",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208753.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 7,
+    "marge": 6.1,
+    "ct": 4.5,
+    "meca": 6.5
+   },
+   "total": 2744,
+   "cote": 5190,
+   "decote": 0.47,
+   "marge": 1576,
+   "notes": "2014, 204 635 km. Estimation catalogue 1 300 €, prix probable au marteau 2 336 €. Cote LeBonCoin sur 35 annonces. CT : Carrosserie : panneau ARD, garde-boue AVG+AVD. Châssis : déformation mineure longeron/traverse D (mineure). Autres mineures : déséquilibre frein AV (22 % pour 20 % max), batterie mal fixée, glace clignotant G. Opacité bo",
+   "advice": "Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. 1.4 HDi : moteur simple et costaud, l'un des plus faciles à revendre. Revente visée autour de 4 700 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Mauvaise attache triangles/bras de suspension AV G+D",
+     "level": 2
+    },
+    {
+     "label": "Rotule de suspension AVD",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV+AR",
+     "level": 2
+    },
+    {
+     "label": "Support moteur (fixations gravement endommagées)",
+     "level": 2
+    },
+    {
+     "label": "Ouvrant AV susceptible de s'ouvrir ou ne restant pas fermé",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseurs G+D",
+     "level": 1
+    },
+    {
+     "label": "Orientation feu de croisement G",
+     "level": 1
+    },
+    {
+     "label": "Glace de feu de position ARG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 16,
+   "photo": "data/photos/90208753.jpg"
+  },
+  {
+   "id": 90245370,
+   "tier": 3000,
+   "title": "Peugeot 208 1.6 BlueHDi 100CH Ss BVM5 Active",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245370.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 8,
+    "marge": 5.5,
+    "ct": 5.7,
+    "meca": 4.5
+   },
+   "total": 2903,
+   "cote": 5500,
+   "decote": 0.47,
+   "marge": 1507,
+   "notes": "2015, 194 992 km. Estimation catalogue 2 400 €, prix probable au marteau 2 475 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux G, ARD, porte ARD, plancher détérioré AR. Disques AR légèrement usés.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables et fuite excessive de liquide av (compte environ 900 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 5 000 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Soufflet de transmission AVG manquant/fêlé",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement G+D mal orientés",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 17,
+   "photo": "data/photos/90245370.jpg"
+  },
+  {
+   "id": 90266853,
+   "tier": 3000,
+   "title": "Opel Corsa 1.4 Turbo 100 ch START/STOP Active",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266853.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 9,
+    "marge": 4.5,
+    "ct": 6.2,
+    "meca": 4.5
+   },
+   "total": 2818,
+   "cote": 4990,
+   "decote": 0.44,
+   "marge": 1122,
+   "notes": "2016, 178 440 km. Estimation catalogue 2 400 €, prix probable au marteau 2 400 €. Cote LeBonCoin sur 33 annonces. CT : Panneaux ARD, ARG, porte ARD. Pression des pneus à voir aux 4 roues, usure anormale pneus AR, dissymétrie suspension AR 32 %.",
+   "advice": "Le point à chiffrer avant d'enchérir : amortisseurs ard+avg endommagés/fuite et émissions non contrôlables (compte environ 900 € au garage). Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Amortisseurs ARD+AVG endommagés/fuite",
+     "level": 3
+    },
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 18,
+   "photo": "data/photos/90266853.jpg"
+  },
+  {
+   "id": 90208993,
+   "tier": 3000,
+   "title": "Peugeot 207 SW 1.6 HDi 92CH Fap Blue Lion Urban Move",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208993.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 8,
+    "marge": 5.2,
+    "ct": 2.5,
+    "meca": 7.5
+   },
+   "total": 2229,
+   "cote": 4190,
+   "decote": 0.47,
+   "marge": 1091,
+   "notes": "2012, 177 976 km. Estimation catalogue 1 400 €, prix probable au marteau 1 886 €. Cote LeBonCoin sur 35 annonces. CT : Déformation mineure longeron/traverse D. Panneaux ARD, AVG, porte ARD. Opacité conforme.",
+   "advice": "Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 3 800 € ; ne dépasse pas 2 150 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 2150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "CRITIQUE : Plaquettes AVD (marque non visible)",
+     "level": 2
+    },
+    {
+     "label": "CRITIQUE : Disque AVD excessivement usé/fissuré/mal fixé/cassé (libellé générique)",
+     "level": 2
+    },
+    {
+     "label": "Soufflet de direction AVG",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Support moteur",
+     "level": 2
+    },
+    {
+     "label": "Phare AVG mal fixé",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    },
+    {
+     "label": "Clignotant D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 19,
+   "photo": "data/photos/90208993.jpg"
+  },
+  {
+   "id": 90208178,
+   "tier": 3000,
+   "title": "Nissan Micra 1.2 80 Acenta",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208178.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 9,
+    "marge": 4.5,
+    "ct": 3.8,
+    "meca": 6.5
+   },
+   "total": 2543,
+   "cote": 4800,
+   "decote": 0.47,
+   "marge": 1087,
+   "notes": "2011, 102 153 km. Estimation catalogue 500 €, prix probable au marteau 2 160 €. Cote LeBonCoin sur 35 annonces. CT : Corrosion berceau AV, plancher détérioré G. Panneaux AVD, ARG, ARD, portes ARG, ARD. Échappement endommagé sans fuite, soufflet de transmission AVG très abîmé, ripage excessif (-15,8), silentblocs AV. Émissions conformes",
+   "advice": "Le point à chiffrer avant d'enchérir : articulation de direction avg usée (compte environ 450 € au garage). Beaucoup de petits travaux (4 postes freins/train avant/carrosserie), prévois environ 600 € de pièces. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 4 400 € ; ne dépasse pas 2 450 € au marteau.",
+   "flags": [],
+   "maxBid": 2450,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Articulation de direction AVG usée",
+     "level": 3
+    },
+    {
+     "label": "Cylindre/étrier ARG",
+     "level": 2
+    },
+    {
+     "label": "Déséquilibre freins AR 56 %",
+     "level": 2
+    },
+    {
+     "label": "Rotule de suspension AVD",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV+AR",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feux de position AVG+AVD",
+     "level": 1
+    },
+    {
+     "label": "Antibrouillards AVG+AVD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 20,
+   "photo": "data/photos/90208178.jpg"
+  },
+  {
+   "id": 90208808,
+   "tier": 3000,
+   "title": "Opel Corsa 1.3 Cdti 75 ch Fap Color Edition",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208808.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 8,
+    "marge": 4.7,
+    "ct": 5,
+    "meca": 6.0
+   },
+   "total": 1771,
+   "cote": 3300,
+   "decote": 0.46,
+   "marge": 779,
+   "notes": "2012, 195 521 km. Estimation catalogue 800 €, prix probable au marteau 1 485 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 000 € ; ne dépasse pas 1 650 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1650,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "FAP à contrôler",
+     "level": 3
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 21,
+   "photo": "data/photos/90208808.jpg"
+  },
+  {
+   "id": 90266788,
+   "tier": 3000,
+   "title": "Citroen C4 HDi 90 Live",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266788.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 7,
+    "marge": 5.5,
+    "ct": 5.5,
+    "meca": 3.5
+   },
+   "total": 2749,
+   "cote": 5200,
+   "decote": 0.47,
+   "marge": 1431,
+   "notes": "2015, 243 372 km. Estimation catalogue 1 000 €, prix probable au marteau 2 340 €. Cote LeBonCoin sur 34 annonces. CT : Carrosserie : panneaux ARG+ARD, portes ARD+AVG, ouvrant AR détérioré. Châssis : rien signalé. Autres mineures : disques/tambours aux 4 roues, silentblocs aux 4 coins, antibrouillard AVD. Km précédents cohérents : 231 443",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle des émissions impossible et fuite excessive de liquide av (compte environ 900 € au garage). Revente visée autour de 4 700 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle des émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Plaques AV+AR (inscription manquante ou illisible)",
+     "level": 1
+    },
+    {
+     "label": "Balai d'essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Éclairage plaque AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 22,
+   "photo": "data/photos/90266788.jpg"
+  },
+  {
+   "id": 90245414,
+   "tier": 3000,
+   "title": "Opel Meriva 1.7 Cdti 110 Fap Cosmo",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 7,
+    "marge": 4.8,
+    "ct": 5,
+    "meca": 5.0
+   },
+   "total": 1797,
+   "cote": 3350,
+   "decote": 0.46,
+   "marge": 803,
+   "notes": "2011, 217 725 km. Estimation catalogue 1 000 €, prix probable au marteau 1 508 €. Cote LeBonCoin sur 32 annonces.",
+   "advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 3 000 € ; ne dépasse pas 1 700 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "FAP à contrôler",
+     "level": 3
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 23,
+   "photo": "data/photos/90245414.jpg"
+  },
+  {
+   "id": 90208127,
+   "tier": 3000,
+   "title": "Peugeot 407 1.6 HDi 16V 110CH Fap Blue Lion Pack Limited -…",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208127.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 8,
+    "marge": 3.7,
+    "ct": 5.2,
+    "meca": 4.5
+   },
+   "total": 2131,
+   "cote": 4000,
+   "decote": 0.47,
+   "marge": 739,
+   "notes": "2010, 167 966 km. Estimation catalogue 1 000 €, prix probable au marteau 1 800 €. Cote LeBonCoin sur 35 annonces. CT : Code P1351 (antipollution, anomalie mineure). Panneaux AVG, ARG, ARD. Niveau de direction assistée sous le mini, support moteur (anomalie mineure), silentblocs AV, usure anormale des 4 pneus. Opacité moyenne 0,51 pour un",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite excessive de liquide av et code défaut p1351 (compte environ 900 € au garage). 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 3 600 € ; ne dépasse pas 2 050 € au marteau.",
+   "flags": [],
+   "maxBid": 2050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Code défaut P1351",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Plaque AV manquante/mal fixée",
+     "level": 1
+    },
+    {
+     "label": "Rétroviseur AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 24,
+   "photo": "data/photos/90208127.jpg"
+  },
+  {
+   "id": 90245135,
+   "tier": 3000,
+   "title": "Peugeot 206+ 1.4 HDi 70CH Fap Blue Lion Trendy",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245135.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 7,
+    "marge": 4.2,
+    "ct": 5,
+    "meca": 5.0
+   },
+   "total": 1606,
+   "cote": 2980,
+   "decote": 0.46,
+   "marge": 624,
+   "notes": "2011, 238 099 km. Estimation catalogue 500 €, prix probable au marteau 1 341 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 1.4 HDi : moteur simple et costaud, l'un des plus faciles à revendre. Revente visée autour de 2 700 € ; ne dépasse pas 1 500 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 1500,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "FAP à contrôler",
+     "level": 3
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 25,
+   "photo": "data/photos/90245135.jpg"
+  },
+  {
+   "id": 90208897,
+   "tier": 3000,
+   "title": "Ford Fiesta 1.5 TDCi 75 Fap Edition",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208897.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 4.5,
+   "sub": {
+    "reve": 8,
+    "marge": 2.8,
+    "ct": 2.6,
+    "meca": 4.5
+   },
+   "total": 2703,
+   "cote": 4900,
+   "decote": 0.45,
+   "marge": 687,
+   "notes": "2014, 178 726 km. Estimation catalogue 2 300 €, prix probable au marteau 2 300 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux AVD, ARG, porte ARD, ceinture ARD endommagée. Jeu de direction, ripage +8,4, dissymétrie suspension AR 50 %, pression des pneus aux 4 roues.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables et fuite excessive de liquide av (compte environ 900 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 500 € ; ne dépasse pas 2 500 € au marteau.",
+   "flags": [],
+   "maxBid": 2500,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Jantes AVG+ARG gravement déformées",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur ARD",
+     "level": 2
+    },
+    {
+     "label": "Support moteur",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement D",
+     "level": 1
+    },
+    {
+     "label": "Feu stop ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 26,
+   "photo": "data/photos/90208897.jpg"
+  },
+  {
+   "id": 90208264,
+   "tier": 3000,
+   "title": "Renault Scenic III dCi 130 Fap Energy ECO2 Exception",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208264.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 4.5,
+   "sub": {
+    "reve": 7,
+    "marge": 3.0,
+    "ct": 1,
+    "meca": 6.0
+   },
+   "total": 2389,
+   "cote": 4500,
+   "decote": 0.47,
+   "marge": 681,
+   "notes": "2011, 186 873 km. Estimation catalogue 1 500 €, prix probable au marteau 2 025 €. Cote LeBonCoin sur 25 annonces. CT : Déformation mineure longeron/traverse D. Panneau ARG, vitrage AV fissuré/décoloré (mineur), échappement endommagé sans fuite.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). Beaucoup de petits travaux (7 postes freins/train avant/carrosserie), prévois environ 900 € de pièces. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 100 € ; ne dépasse pas 2 300 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 2300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "CRITIQUE : Pneu AVD corde visible",
+     "level": 2
+    },
+    {
+     "label": "Disque/tambour ARG",
+     "level": 2
+    },
+    {
+     "label": "Liquide de frein contaminé",
+     "level": 2
+    },
+    {
+     "label": "Pneus ARD+AVG",
+     "level": 2
+    },
+    {
+     "label": "Bras/triangles AVG+AVD mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Support moteur",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 27,
+   "photo": "data/photos/90208264.jpg"
+  },
+  {
+   "id": 90208780,
+   "tier": 5000,
+   "title": "Peugeot Partner Tepee 1.6",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208780.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.5,
+    "ct": 10.0,
+    "meca": 8.0
+   },
+   "total": 4700,
+   "cote": 8990,
+   "decote": 0.48,
+   "marge": 4290,
+   "notes": "2012, 97 663 km. Estimation catalogue 3 800 €, prix probable au marteau 4 046 €. Cote LeBonCoin sur 30 annonces. CT : Peugeot Partner VP (04/2012, énergie ",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90208780.jpg"
+  },
+  {
+   "id": 90209001,
+   "tier": 5000,
+   "title": "Opel Karl 1.0 73 ch Edition",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209001.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.3,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 3962,
+   "cote": 7500,
+   "decote": 0.47,
+   "marge": 3498,
+   "notes": "2019, 53 387 km. Estimation catalogue 3 400 €, prix probable au marteau 3 400 €. Cote LeBonCoin sur 17 annonces. CT : Rétroviseur D, pression des pneus à voir aux 4 roues, silentblocs AV. Émissions conformes. Ni carrosserie ni châssis notés.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 6 900 € ; ne dépasse pas 3 850 € au marteau.",
+   "flags": [],
+   "maxBid": 3850,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Balai d'essuie-glace AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 2,
+   "photo": "data/photos/90209001.jpg"
+  },
+  {
+   "id": 90245203,
+   "tier": 5000,
+   "title": "Renault Clio IV TCe 90 Sl Trend",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245203.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.5,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 4419,
+   "cote": 7990,
+   "decote": 0.45,
+   "marge": 3381,
+   "notes": "2016, 131 908 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote LeBonCoin sur 35 annonces. CT : Disques AV légèrement usés, protections d'amortisseurs AV, silentbloc AVD. Émissions conformes. Ni carrosserie ni châssis notés.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Soufflet de transmission AVG manquant/fêlé",
+     "level": 2
+    },
+    {
+     "label": "Feu de croisement G",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90245203.jpg"
+  },
+  {
+   "id": 90245132,
+   "tier": 5000,
+   "title": "Renault Captur dCi 90 Energy ECO² Intens",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245132.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 10,
+    "meca": 7.5
+   },
+   "total": 3825,
+   "cote": 7290,
+   "decote": 0.48,
+   "marge": 3315,
+   "notes": "2016, 181 933 km. Estimation catalogue 3 000 €, prix probable au marteau 3 280 €. Cote LeBonCoin sur 35 annonces. CT : Code P0380 (anomalie mineure). Panneau AVG. Jeu anormal dans la direction, disques AV légèrement usés, antibrouillards AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 6 700 € ; ne dépasse pas 3 750 € au marteau.",
+   "flags": [],
+   "maxBid": 3750,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90245132.jpg"
+  },
+  {
+   "id": 90245157,
+   "tier": 5000,
+   "title": "Citroen C4 Picasso BlueHDi 120 Ss Feel",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245157.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.7,
+    "ct": 7.9,
+    "meca": 7.5
+   },
+   "total": 4185,
+   "cote": 7990,
+   "decote": 0.48,
+   "marge": 3465,
+   "notes": "2017, 165 090 km. Estimation catalogue 3 300 €, prix probable au marteau 3 596 €. Cote LeBonCoin sur 35 annonces. CT : Panneau G. Garnitures ARD usure importante, usure anormale pneu AVG, dissymétrie suspension AV 33 %. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu AVD gravement endommagé",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur AVD",
+     "level": 2
+    },
+    {
+     "label": "Feu de position AVG (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 5,
+   "photo": "data/photos/90245157.jpg"
+  },
+  {
+   "id": 90208602,
+   "tier": 5000,
+   "title": "Peugeot 2008 1.6 BlueHDi 120CH Ss BVM6 Allure",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208602.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.0,
+    "ct": 7.1,
+    "meca": 8.0
+   },
+   "total": 4305,
+   "cote": 7990,
+   "decote": 0.46,
+   "marge": 3195,
+   "notes": "2016, 145 289 km. Estimation catalogue 3 700 €, prix probable au marteau 3 700 €. Cote LeBonCoin sur 35 annonces. CT : Garde-boue AVD, porte AVG. Disques AV légèrement usés, usure anormale pneus AV, silentblocs AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pédale de frein, course trop grande",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Siège(s) AR défectueux ou mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90208602.jpg"
+  },
+  {
+   "id": 90267250,
+   "tier": 5000,
+   "title": "Dacia Sandero 1.5 dCi 90 Fap Lauréate",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267250.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.8,
+    "ct": 8.2,
+    "meca": 8.0
+   },
+   "total": 3670,
+   "cote": 6990,
+   "decote": 0.47,
+   "marge": 3090,
+   "notes": "2013, 104 744 km. Estimation catalogue 2 200 €, prix probable au marteau 3 146 €. Cote LeBonCoin sur 35 annonces. CT : 4 panneaux, portes AVG/ARG. Opacité correcte (0,15)",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [],
+   "maxBid": 3600,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
     {
      "label": "Réglage feu de croisement AVG",
      "level": 1
@@ -34,382 +1510,1970 @@
     {
      "label": "Glace de clignotant ARD",
      "level": 1
-    },
-    {
-     "label": "Pare-chocs arrière",
-     "level": 2
     }
    ],
-   "repairLevel": 2,
    "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
    "photo": "data/photos/90267250.jpg"
   },
   {
-   "rank": 2,
-   "title": "Fiat Punto 1.2 69 ch · 2017 · 120 145 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html",
-   "city": "Alcopa Tours, Esvres (37)",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 9.0,
-   "sub": {
-    "reve": 2,
-    "marge": 3,
-    "ct": 2,
-    "meca": 2
-   },
-   "total": 1788,
-   "cote": 5490,
-   "decote": 67,
-   "marge": 3552,
-   "notes": "Moteur 1.2 Fire simple et fiable. CT : soufflets de direction et réglage des feux, à faire toi-même. Estimation 1 500 €.",
-   "flags": [],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Réglage des feux",
-     "level": 1
-    },
-    {
-     "label": "Soufflets de direction AV G et D",
-     "level": 2
-    }
-   ],
-   "repairLevel": 2,
-   "ctRead": true,
-   "photo": "data/photos/90245444.jpg"
-  },
-  {
-   "rank": 3,
-   "title": "Hyundai i10 1.0 66 · 2018 · 107 960 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
-   "city": "Alcopa Tours, Esvres (37)",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 8.5,
-   "sub": {
-    "reve": 3,
-    "marge": 3,
-    "ct": 1,
-    "meca": 1.5
-   },
-   "total": 2360,
-   "cote": 7490,
-   "decote": 68,
-   "marge": 4430,
-   "notes": "Petite citadine récente, très recherchée. CT : crémaillère de direction usée (garage, environ 600 à 800 €). Photo : capot mal aligné.",
-   "flags": [
-    "Crémaillère",
-    "Capot décalé"
-   ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Feu G",
-     "level": 1
-    },
-    {
-     "label": "Capot mal aligné (photo)",
-     "level": 2
-    },
-    {
-     "label": "Crémaillère de direction usée",
-     "level": 3
-    }
-   ],
-   "repairLevel": 3,
-   "ctRead": true,
-   "photo": "data/photos/90245420.jpg"
-  },
-  {
-   "rank": 4,
-   "title": "Opel Astra 1.6 CDTI 110 · 2016 · 174 129 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html",
-   "city": "Alcopa Tours, Esvres (37)",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 8.5,
-   "sub": {
-    "reve": 2.5,
-    "marge": 3,
-    "ct": 2,
-    "meca": 1
-   },
-   "total": 2932,
-   "cote": 6990,
-   "decote": 58,
-   "marge": 3458,
-   "notes": "CT quasi parfait (essuie-glace AR). Codes défaut vanne EGR à traiter au garage. Proche du budget max.",
-   "flags": [
-    "Vanne EGR"
-   ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Balai d'essuie-glace AR",
-     "level": 1
-    },
-    {
-     "label": "Vanne EGR (codes P0401, P042F)",
-     "level": 3
-    }
-   ],
-   "repairLevel": 3,
-   "ctRead": true,
-   "photo": "data/photos/90245421.jpg"
-  },
-  {
-   "title": "Ford Fiesta 1.5 TDCi 75 Trend · 2014 · 132 087 km",
-   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245207.html",
-   "city": "Alcopa Tours, Esvres (37)",
-   "saleAt": "2026-12-04T09:30:00Z",
-   "score": 8.5,
-   "sub": {
-    "reve": 3,
-    "marge": 2.5,
-    "ct": 1.5,
-    "meca": 1.5
-   },
-   "total": 2360,
-   "cote": 6500,
-   "decote": 64,
-   "marge": 3740,
-   "notes": "CT très propre : une seule défaillance majeure, l'opacité des fumées un peu trop haute (0,71 pour 0,54). Souvent réglé par un nettoyage FAP/EGR au garage. Kilométrage cohérent, carrosserie quasi nette (panneau ARG). Sièges avant troués. Estimation 2 000 €.",
-   "flags": [
-    "Opacité à traiter"
-   ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Opacité des fumées trop élevée (nettoyage FAP/EGR)",
-     "level": 3
-    },
-    {
-     "label": "Panneau arrière gauche abîmé",
-     "level": 2
-    },
-    {
-     "label": "Sièges avant troués",
-     "level": 1
-    }
-   ],
-   "repairLevel": 3,
-   "ctRead": true,
-   "photo": "data/photos/90245207.jpg",
-   "rank": 5
-  },
-  {
-   "rank": 6,
-   "title": "Renault Grand Scénic III dCi 130 Bose 7 pl · 2011 · 72 637 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266862.html",
-   "city": "Alcopa Paris Sud, Sainte-Geneviève-des-Bois (91)",
-   "saleAt": "2026-12-07T09:00:00Z",
+   "id": 90256891,
+   "tier": 5000,
+   "title": "Renault Kangoo 1.5 Dci 75 eco2 Authentique Euro 5",
+   "url": "https://www.interencheres.com/vehicules/x-695640/lot-90256891.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-07T09:00:00.000Z",
    "score": 8.0,
    "sub": {
-    "reve": 2.5,
-    "marge": 3,
-    "ct": 1,
-    "meca": 1.5
+    "reve": 9,
+    "marge": 8.8,
+    "ct": 5,
+    "meca": 8.0
    },
-   "total": 2360,
-   "cote": 6950,
-   "decote": 66,
-   "marge": 3990,
-   "notes": "Très faible kilométrage pour un 7 places. CT : amortisseur ARD, protection sous réservoir, pare-chocs. Émissions non contrôlées : demander pourquoi.",
+   "total": 4678,
+   "cote": 8900,
+   "decote": 0.47,
+   "marge": 3922,
+   "notes": "2012, km non communiqué. Estimation catalogue 1 600 €, prix probable au marteau 4 005 €. Cote LeBonCoin sur 30 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 8 100 € ; ne dépasse pas 4 250 € au marteau.",
    "flags": [
-    "Émissions non contrôlées"
+    "Sans CT lu",
+    "Km non communiqué"
    ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
+   "maxBid": 4250,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
    "feeFixed": 72,
+   "rank": 8,
+   "photo": null
+  },
+  {
+   "id": 90258032,
+   "tier": 5000,
+   "title": "Opel Corsa 1.4 90 Ch Edition",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90258032.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.8,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 4466,
+   "cote": 8490,
+   "decote": 0.47,
+   "marge": 3724,
+   "notes": "2018, 89 379 km. Estimation catalogue 3 800 €, prix probable au marteau 3 820 €. Cote LeBonCoin sur 33 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 7 800 € ; ne dépasse pas 4 250 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 4250,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 9,
+   "photo": "data/photos/90258032.jpg"
+  },
+  {
+   "id": 90256972,
+   "tier": 5000,
+   "title": "Opel Mokka X 1.6 Cdti 136 Ch 4x2 Innovation",
+   "url": "https://www.interencheres.com/vehicules/x-695640/lot-90256972.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.7,
+    "ct": 5,
+    "meca": 7.5
+   },
+   "total": 4207,
+   "cote": 7990,
+   "decote": 0.47,
+   "marge": 3483,
+   "notes": "2017, 160 078 km. Estimation catalogue 3 300 €, prix probable au marteau 3 596 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 7 300 € ; ne dépasse pas 4 100 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 4100,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90256972.jpg"
+  },
+  {
+   "id": 90208330,
+   "tier": 5000,
+   "title": "Renault Captur dCi 90 Energy Ss ECO² Intens",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208330.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.4,
+    "ct": 6.4,
+    "meca": 8.0
+   },
+   "total": 4190,
+   "cote": 7999,
+   "decote": 0.48,
+   "marge": 3349,
+   "notes": "2014, 144 038 km. Estimation catalogue 3 500 €, prix probable au marteau 3 600 €. Cote LeBonCoin sur 35 annonces. CT : Code P0380 (anomalie mineure). Garde-boue AV. Lave-glace, silentblocs et protections d'amortisseurs AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 2,
    "defects": [
     {
-     "label": "Pare-chocs AV et AR",
+     "label": "4 pneus gravement endommagés/montage inadapté",
      "level": 2
     },
     {
-     "label": "Amortisseur ARD endommagé",
+     "label": "Bougies de préchauffage (code P0380)",
      "level": 2
     },
     {
-     "label": "Réservoir ou carter de protection ARD",
+     "label": "Plaque AV illisible",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    },
+    {
+     "label": "Feu de position AVD",
+     "level": 1
+    },
+    {
+     "label": "Feu stop ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90208330.jpg"
+  },
+  {
+   "id": 90257851,
+   "tier": 5000,
+   "title": "Renault Twingo III 1.0 Sce 70 Bc Life",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90257851.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.7,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 3948,
+   "cote": 7490,
+   "decote": 0.47,
+   "marge": 3242,
+   "notes": "2017, 67 153 km. Estimation catalogue 2 900 €, prix probable au marteau 3 370 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 6 800 € ; ne dépasse pas 3 850 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 3850,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90257851.jpg"
+  },
+  {
+   "id": 90266775,
+   "tier": 5000,
+   "title": "Opel Astra 1.6 Cdti 136 ch START/STOP Innovation",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266775.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.4,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 4419,
+   "cote": 8000,
+   "decote": 0.45,
+   "marge": 2941,
+   "notes": "2017, 135 100 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote LeBonCoin sur 35 annonces. CT : Code P0401 (anomalie mineure). Corrosion berceau AV. Plaquettes AV usure importante, disques AV légèrement usés, protections d'amortisseurs AV. Opacité conforme. Pas de défaut carrosserie noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : code défaut p0401 (vanne egr) (compte environ 450 € au garage). Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Code défaut P0401 (vanne EGR)",
+     "level": 3
+    },
+    {
+     "label": "Frein de stationnement insuffisant (10 % pour 18 %)",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 13,
+   "photo": "data/photos/90266775.jpg"
+  },
+  {
+   "id": 90246452,
+   "tier": 5000,
+   "title": "Smart Fortwo",
+   "url": "https://www.interencheres.com/vehicules/x-695578/lot-90246452.html",
+   "city": "Sas Nouvelle Étude - Missika Thelliez, Paris",
+   "saleAt": "2026-12-09T14:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 8,
+    "marge": 8.6,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 4846,
+   "cote": 8990,
+   "decote": 0.46,
+   "marge": 3844,
+   "notes": "2016, 90 526 km. Estimation catalogue 3 500 €, prix probable au marteau 4 046 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 8 200 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "rank": 14,
+   "photo": "data/photos/90246452.jpg"
+  },
+  {
+   "id": 90209015,
+   "tier": 5000,
+   "title": "Renault Clio IV 1.2 16V 75 Limited",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209015.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.2,
+    "ct": 6.1,
+    "meca": 8.0
+   },
+   "total": 4877,
+   "cote": 8499,
+   "decote": 0.43,
+   "marge": 3052,
+   "notes": "2014, 71 702 km. Estimation catalogue 4 200 €, prix probable au marteau 4 200 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux ARG, ARD, garde-boue AVD, ARG, ouvrant AV, portes AVG, ARG, ARD. Ripage excessif (-14,5). Émissions conformes. Pas de défaut châssis noté.",
+   "advice": "Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 7 800 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "4 pneus gravement endommagés/montage inadapté",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "CARROSSERIE : panneau AVG mal fixé/endommagé pouvant blesser",
+     "level": 2
+    },
+    {
+     "label": "Lave-glace inopérant",
+     "level": 1
+    },
+    {
+     "label": "Feux de position AVG+ARG",
+     "level": 1
+    },
+    {
+     "label": "Feu stop ARG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90209015.jpg"
+  },
+  {
+   "id": 90208771,
+   "tier": 5000,
+   "title": "Nissan Juke 1.6E 117 Acenta",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208771.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.2,
+    "ct": 5.6,
+    "meca": 6.5
+   },
+   "total": 4185,
+   "cote": 7990,
+   "decote": 0.48,
+   "marge": 2865,
+   "notes": "2011, 74 122 km. Estimation catalogue 3 500 €, prix probable au marteau 3 596 €. Cote LeBonCoin sur 35 annonces. CT : Corrosion berceau AV. Porte ARD, ceinture ARG endommagée. Déséquilibre freins AV 22 % (mineur), silentblocs AV. Émissions conformes. Seulement 9 km depuis le CT du 20/08/2026 (74 113 km).",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite excessive de liquide av (compte environ 450 € au garage). Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Disques AVG+AVD usés",
+     "level": 2
+    },
+    {
+     "label": "Jante AVD gravement déformée",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AVG+AVD mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Plaques AV+AR non conformes",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 16,
+   "photo": "data/photos/90208771.jpg"
+  },
+  {
+   "id": 90208269,
+   "tier": 5000,
+   "title": "Peugeot 2008 1.6 e-HDi 115CH Fap BVM6 Féline Cuivre",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208269.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.6,
+    "ct": 5.8,
+    "meca": 8.0
+   },
+   "total": 3676,
+   "cote": 7000,
+   "decote": 0.47,
+   "marge": 2644,
+   "notes": "2013, 130 031 km. Estimation catalogue 3 000 €, prix probable au marteau 3 150 €. Cote LeBonCoin sur 35 annonces. CT : Garde-boue AVD. Jeu de direction, échappement endommagé sans fuite, usure anormale pneu AVD, silentbloc AVG, ripage à la limite (+7,8). Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "Beaucoup de petits travaux (4 postes freins/train avant/carrosserie), prévois environ 600 € de pièces. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [],
+   "maxBid": 3600,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu AVG",
+     "level": 2
+    },
+    {
+     "label": "Bras/triangle AVD endommagé ou très corrodé",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Support moteur",
+     "level": 2
+    },
+    {
+     "label": "Plaque AR non conforme",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 17,
+   "photo": "data/photos/90208269.jpg"
+  },
+  {
+   "id": 90209098,
+   "tier": 5000,
+   "title": "Dacia Sandero SCe 75 Ambiance",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 10,
+    "marge": 6.7,
+    "ct": 4.3,
+    "meca": 6.5
+   },
+   "total": 4188,
+   "cote": 7995,
+   "decote": 0.48,
+   "marge": 2677,
+   "notes": "2018, 51 517 km. Estimation catalogue 2 400 €, prix probable au marteau 3 598 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux ARD/ARG, portes AVG/ARD/ARG : choc possible à l'avant gauche, photos à regarder. Délai de contre-visite dépassé (28/11/2026)",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). Beaucoup de petits travaux (4 postes freins/train avant/carrosserie), prévois environ 600 € de pièces. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [],
+   "maxBid": 4150,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Stop ARG",
+     "level": 2
+    },
+    {
+     "label": "4 pneus",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Panneau AVG dangereux",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur AVG",
+     "level": 1
+    },
+    {
+     "label": "Glace de clignotant G",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 18,
+   "photo": "data/photos/90209098.jpg"
+  },
+  {
+   "id": 90257910,
+   "tier": 5000,
+   "title": "Opel Mokka 1.7 Cdti 130 Ch Fap 4x2 Ecoflex Start&Stop Cosm…",
+   "url": "https://www.interencheres.com/vehicules/x-695640/lot-90257910.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 7.3,
+    "ct": 5,
+    "meca": 6.5
+   },
+   "total": 3689,
+   "cote": 6990,
+   "decote": 0.47,
+   "marge": 2551,
+   "notes": "2013, 155 261 km. Estimation catalogue 2 800 €, prix probable au marteau 3 146 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Le point à chiffrer avant d'enchérir : fap à contrôler (compte environ 450 € au garage). Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 3600,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "FAP à contrôler",
+     "level": 3
+    }
+   ],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 19,
+   "photo": "data/photos/90257910.jpg"
+  },
+  {
+   "id": 90245195,
+   "tier": 5000,
+   "title": "Citroen C3 Picasso e-HDi 90 Airdream Exclusive BMP6",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245195.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 7.2,
+    "ct": 6.4,
+    "meca": 5.0
+   },
+   "total": 3670,
+   "cote": 6990,
+   "decote": 0.47,
+   "marge": 2530,
+   "notes": "2012, 104 873 km. Estimation catalogue 1 500 €, prix probable au marteau 3 146 €. Cote LeBonCoin sur 35 annonces. CT : Déformation mineure longeron/traverse AR. Ripage excessif (-14,0), disques AV légèrement usés, silentblocs AV.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [],
+   "maxBid": 3600,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Amortisseurs AVD+AVG",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AV inopérant/manquant/non conforme",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 20,
+   "photo": "data/photos/90245195.jpg"
+  },
+  {
+   "id": 90245168,
+   "tier": 5000,
+   "title": "Citroen Grand C4 Picasso BlueHDi 120 Ss EAT6 Feel 7PL",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245168.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 6.5,
+    "ct": 5.7,
+    "meca": 6.0
+   },
+   "total": 4419,
+   "cote": 7699,
+   "decote": 0.43,
+   "marge": 2520,
+   "notes": "2016, 179 467 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote LeBonCoin sur 34 annonces. CT : Panneaux G, ARG, ARD. Disques AV+AR légèrement usés, usure anormale et pression des pneus AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : articulation de direction d usée (compte environ 450 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 7 000 € ; ne dépasse pas 3 950 € au marteau.",
+   "flags": [],
+   "maxBid": 3950,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Articulation de direction D usée",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AV+AVD",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Phare AVD mal fixé",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement D",
+     "level": 1
+    },
+    {
+     "label": "Clignotant G (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 21,
+   "photo": "data/photos/90245168.jpg"
+  },
+  {
+   "id": 90245420,
+   "tier": 5000,
+   "title": "Hyundai I10 1.0 66 BVM5 Initia",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 6.9,
+    "ct": 6.5,
+    "meca": 3.5
+   },
+   "total": 3779,
+   "cote": 7200,
+   "decote": 0.48,
+   "marge": 2481,
+   "notes": "2018, 107 960 km. Estimation catalogue 2 000 €, prix probable au marteau 3 240 €. Cote LeBonCoin sur 19 annonces. CT : Rétroviseur AVG, garde-boue AV, déséquilibre de freinage AR (22 %, mineure)",
+   "advice": "Le point à chiffrer avant d'enchérir : crémaillère de direction usée et émissions non contrôlables (compte environ 900 € au garage). Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 6 600 € ; ne dépasse pas 3 700 € au marteau.",
+   "flags": [],
+   "maxBid": 3700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Crémaillère de direction usée",
      "level": 3
     },
     {
      "label": "Émissions non contrôlables",
      "level": 3
+    },
+    {
+     "label": "Feu G",
+     "level": 1
     }
    ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 22,
+   "photo": "data/photos/90245420.jpg"
+  },
+  {
+   "id": 90245421,
+   "tier": 5000,
+   "title": "Opel Astra 1.6 Cdti 110 ch Ecoflex START/STOP Business CON…",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 6.8,
+    "ct": 6.5,
+    "meca": 4.5
+   },
+   "total": 3619,
+   "cote": 6890,
+   "decote": 0.47,
+   "marge": 2331,
+   "notes": "2016, 174 129 km. Estimation catalogue 2 500 €, prix probable au marteau 3 100 €. Cote LeBonCoin sur 35 annonces. CT : Codes P0401 et P042F (vanne EGR), panneaux AVD/ARG, portes AVD/ARD. Opacité correcte",
+   "advice": "Le point à chiffrer avant d'enchérir : code défaut p0401 (vanne egr) et code défaut p042f (vanne egr) (compte environ 900 € au garage). Revente visée autour de 6 300 € ; ne dépasse pas 3 550 € au marteau.",
+   "flags": [],
+   "maxBid": 3550,
    "repairLevel": 3,
-   "ctRead": true,
-   "photo": "data/photos/90266862.jpg"
-  },
-  {
-   "rank": 7,
-   "title": "Dacia Sandero SCe 75 · 2018 · 51 517 km",
-   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html",
-   "city": "Alcopa Marseille, Vitrolles (13)",
-   "saleAt": "2026-12-04T10:00:00Z",
-   "score": 8.0,
-   "sub": {
-    "reve": 3,
-    "marge": 3,
-    "ct": 0.5,
-    "meca": 1.5
-   },
-   "total": 2818,
-   "cote": 7990,
-   "decote": 65,
-   "marge": 3972,
-   "notes": "Très faible kilométrage. Choc avant gauche (panneau dangereux au CT), 4 pneus, contre-visite dépassée. Carrosserie à ta portée.",
-   "flags": [
-    "Choc AV G",
-    "Contre-visite dépassée"
-   ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
    "defects": [
     {
-     "label": "4 pneus, rétroviseur, feux",
-     "level": 1
+     "label": "Code défaut P0401 (vanne EGR)",
+     "level": 3
     },
     {
-     "label": "Panneau AVG dangereux, choc avant gauche",
-     "level": 2
-    }
-   ],
-   "repairLevel": 2,
-   "ctRead": true,
-   "photo": "data/photos/90209098.jpg"
-  },
-  {
-   "rank": 8,
-   "title": "Peugeot 208 1.4 HDi 68 · 2014 · 145 079 km",
-   "url": "https://www.interencheres.com/vehicules/x-693852/lot-89931136.html",
-   "city": "Jakobowicz & Associés, Vaux-le-Pénil (77)",
-   "saleAt": "2026-12-05T10:00:00Z",
-   "score": 8.0,
-   "sub": {
-    "reve": 3,
-    "marge": 3,
-    "ct": 1,
-    "meca": 1
-   },
-   "total": 1344,
-   "cote": 6299,
-   "decote": 79,
-   "marge": 4055,
-   "notes": "En Île-de-France. Carrosserie abîmée côté droit (portes, bas de caisse) et panneau gauche : à ta portée. Pas de CT publié, mécanique inconnue. Estimation 700 à 1 500 €, frais 15,6 %.",
-   "flags": [
-    "Pas de CT",
-    "Carrosserie"
-   ],
-   "maxBid": 2500,
-   "feeRate": 0.156,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Enfoncements portes D, bas de caisse, panneau G",
-     "level": 2
-    }
-   ],
-   "repairLevel": 2,
-   "ctRead": false,
-   "photo": "data/photos/89931136.jpg"
-  },
-  {
-   "title": "Renault Clio III 1.5 dCi 75 · 2012 · 136 730 km",
-   "url": "https://www.interencheres.com/vehicules/x-693852/lot-89931153.html",
-   "city": "Jakobowicz & Associés, Vaux-le-Pénil (77)",
-   "saleAt": "2026-12-05T10:00:00Z",
-   "score": 7.5,
-   "sub": {
-    "reve": 2.5,
-    "marge": 3,
-    "ct": 0.5,
-    "meca": 1.5
-   },
-   "total": 1228,
-   "cote": 5490,
-   "decote": 78,
-   "marge": 3762,
-   "notes": "En Île-de-France. Annonce : rayures et impacts d'usage, coque de rétroviseur cassée, à ta portée. Peinture terne et ancien marquage de société sur la photo. Pas de CT publié, mécanique inconnue. Estimation 1 000 à 2 000 €, frais 15,6 %.",
-   "flags": [
-    "Sans CT"
-   ],
-   "maxBid": 2500,
-   "feeRate": 0.156,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Coque de rétroviseur cassée",
-     "level": 2
-    },
-    {
-     "label": "Rayures et impacts d'usage",
-     "level": 1
-    }
-   ],
-   "repairLevel": 2,
-   "ctRead": false,
-   "photo": "data/photos/89931153.jpg",
-   "rank": 9
-  },
-  {
-   "title": "Citroën C4 HDi 90 Live · 2015 · 243 372 km",
-   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266788.html",
-   "city": "Alcopa Paris Sud, Sainte-Geneviève-des-Bois (91)",
-   "saleAt": "2026-12-07T09:00:00Z",
-   "score": 7.5,
-   "sub": {
-    "reve": 2,
-    "marge": 2.5,
-    "ct": 1.5,
-    "meca": 1.5
-   },
-   "total": 1216,
-   "cote": 5200,
-   "decote": 77,
-   "marge": 3484,
-   "notes": "Kilométrage élevé mais prix très bas. CT : plaques, essuie-glace AR, éclairage de plaque (faciles). Fuite de liquide à l'avant à identifier et émissions non contrôlées : à demander. Vendu en Île-de-France. Estimation 1 000 €.",
-   "flags": [
-    "Kilométrage élevé"
-   ],
-   "maxBid": 2550,
-   "feeRate": 0.144,
-   "feeFixed": 72,
-   "defects": [
-    {
-     "label": "Plaques AV et AR illisibles",
-     "level": 1
+     "label": "Code défaut P042F (vanne EGR)",
+     "level": 3
     },
     {
      "label": "Balai d'essuie-glace AR",
      "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 23,
+   "photo": "data/photos/90245421.jpg"
+  },
+  {
+   "id": 90208696,
+   "tier": 5000,
+   "title": "Renault Zoe R90 Zen",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208696.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 9,
+    "marge": 6.6,
+    "ct": 3.5,
+    "meca": 6.5
+   },
+   "total": 4648,
+   "cote": 8712,
+   "decote": 0.47,
+   "marge": 2864,
+   "notes": "2018, 100 861 km. Estimation catalogue 4 000 €, prix probable au marteau 4 000 €. Cote LeBonCoin sur 25 annonces. CT : Coffre à batterie de traction : détérioration (mineure). Câble de charge : essai non réalisé. Garde-boue AV, dissymétrie suspension AV 63 %, pression des pneus aux 4 roues. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : crémaillère/boîtier de direction, mouvement excessif de l'axe (compte environ 450 € au garage). Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. Électrique : fais-toi confirmer que la batterie est achetée (pas en location) et demande l'état de santé (SOH) avant d'enchérir. Revente visée autour de 8 000 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Crémaillère/boîtier de direction, mouvement excessif de l'axe",
+     "level": 3
     },
     {
-     "label": "Éclairage de plaque AR",
+     "label": "CRITIQUE : Pneus AVG+AVD corde visible",
+     "level": 2
+    },
+    {
+     "label": "Fluctuation du freinage AVG+AVD",
+     "level": 2
+    },
+    {
+     "label": "Pneus AR non conformes (taille/charge/vitesse) et gravement endommagés",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur AVD",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 24,
+   "photo": "data/photos/90208696.jpg"
+  },
+  {
+   "id": 90266863,
+   "tier": 5000,
+   "title": "Dacia Sandero TCe 90 E6 Stepway Prestige EASY-R",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266863.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 10,
+    "marge": 5.6,
+    "ct": 1.1,
+    "meca": 5.0
+   },
+   "total": 4648,
+   "cote": 8490,
+   "decote": 0.45,
+   "marge": 2372,
+   "notes": "2016, 85 680 km. Estimation catalogue 4 000 €, prix probable au marteau 4 000 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux des 4 coins, portes AVD, ARD. Disques AV légèrement usés. Émissions conformes. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : jeu dans la timonerie de direction av, avd, avg et une commande de conduite ne fonctionne pas correctement (compte environ 900 € au garage). TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 7 800 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Jeu dans la timonerie de direction AV, AVD, AVG",
+     "level": 3
+    },
+    {
+     "label": "Une commande de conduite ne fonctionne pas correctement",
+     "level": 3
+    },
+    {
+     "label": "CRITIQUE : Rotule de suspension AVG",
+     "level": 2
+    },
+    {
+     "label": "CRITIQUE : Risque de détachement",
+     "level": 2
+    },
+    {
+     "label": "Amortisseurs AVG+AVD mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
      "level": 1
     },
     {
-     "label": "Fuite de liquide à l'avant à identifier",
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    },
+    {
+     "label": "Feu de recul s'allume sans marche arrière",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 25,
+   "photo": "data/photos/90266863.jpg"
+  },
+  {
+   "id": 90267158,
+   "tier": 7000,
+   "title": "Renault Clio Blue dCi 85 Business",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267158.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.9,
+    "ct": 9.2,
+    "meca": 8.0
+   },
+   "total": 6250,
+   "cote": 11490,
+   "decote": 0.46,
+   "marge": 5090,
+   "notes": "2020, 91 560 km. Estimation catalogue 5 400 €, prix probable au marteau 5 400 €. Cote LeBonCoin sur 35 annonces. CT : Genre VASP et non VP : carte grise à vérifier. Usure anormale pneus AR, antibrouillards AV. Opacité conforme. Ni carrosserie ni châssis notés.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société/VASP : vérifie la carte grise, une VP se revend bien mieux. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [],
+   "maxBid": 5950,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu ARG gravement endommagé",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90267158.jpg"
+  },
+  {
+   "id": 90245463,
+   "tier": 7000,
+   "title": "Renault Kangoo Blue dCi 95 Trend",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245463.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.7,
+    "ct": 7.9,
+    "meca": 8.0
+   },
+   "total": 6135,
+   "cote": 11490,
+   "decote": 0.47,
+   "marge": 5015,
+   "notes": "2020, 135 557 km. Estimation catalogue 5 300 €, prix probable au marteau 5 300 €. Cote LeBonCoin sur 35 annonces. CT : Disques des 4 roues légèrement usés, pression des pneus AV. Opacité conforme. Ni carrosserie ni châssis notés. Environ 83 600 km en 2 ans (51 942 km au 16/12/2024).",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [],
+   "maxBid": 5950,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu AVG gravement endommagé",
+     "level": 2
+    },
+    {
+     "label": "Pneu AVD au témoin d'usure",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes/garnitures ARG+ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 2,
+   "photo": null
+  },
+  {
+   "id": 90208735,
+   "tier": 7000,
+   "title": "Nissan Juke 1.6E 117 Xtronic N-CONNECTA",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208735.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.2,
+    "ct": 8.5,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11990,
+   "decote": 0.42,
+   "marge": 4934,
+   "notes": "2019, 83 147 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote LeBonCoin sur 35 annonces. CT : Corrosion berceau AR. Porte ARD. Disques AV légèrement usés. CO accéléré 0,20 % pour une limite de 0,20 %.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement D",
+     "level": 1
+    },
+    {
+     "label": "Feu de position ARD (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90208735.jpg"
+  },
+  {
+   "id": 90267228,
+   "tier": 7000,
+   "title": "Renault Mégane IV Berline Blue dCi 95 Zen",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267228.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.2,
+    "ct": 9.2,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11990,
+   "decote": 0.42,
+   "marge": 4904,
+   "notes": "2020, 129 018 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote LeBonCoin sur 35 annonces. CT : Ouvrant AV détérioré. Disques AR légèrement usés, lave-glace, pression des pneus aux 4 roues. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AVG+AVD gravement endommagés",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90267228.jpg"
+  },
+  {
+   "id": 90245270,
+   "tier": 7000,
+   "title": "Renault Mégane IV Estate dCi 90 Energy Business",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245270.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.1,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11990,
+   "decote": 0.42,
+   "marge": 4864,
+   "notes": "2019, 119 097 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote LeBonCoin sur 35 annonces. CT : Panneau D. Lave-glace, usure anormale pneus AV, phares AV légèrement défectueux. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bras/triangle AV mal attaché",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AV+AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 5,
+   "photo": "data/photos/90245270.jpg"
+  },
+  {
+   "id": 90208700,
+   "tier": 7000,
+   "title": "Dacia Duster dCi 110 4X2 Lauréate Plus 2017",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208700.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.3,
+    "ct": 9.2,
+    "meca": 7.5
+   },
+   "total": 5169,
+   "cote": 9900,
+   "decote": 0.48,
+   "marge": 4581,
+   "notes": "2018, 184 306 km. Estimation catalogue 4 000 €, prix probable au marteau 4 455 €. Cote LeBonCoin sur 35 annonces. CT : Panneaux AVD, ARG, ARD, garde-boue AVG, portes AVG, AVD, ARG, ceinture AVG endommagée. Usure anormale pneus AR, protections d'amortisseurs AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 9 100 € ; ne dépasse pas 5 150 € au marteau.",
+   "flags": [],
+   "maxBid": 5150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Rétracteur de ceinture AVG",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90208700.jpg"
+  },
+  {
+   "id": 90245239,
+   "tier": 7000,
+   "title": "Renault Zoe Life Gamme 2017",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245239.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.0,
+    "ct": 8.4,
+    "meca": 8.0
+   },
+   "total": 5169,
+   "cote": 9900,
+   "decote": 0.48,
+   "marge": 4431,
+   "notes": "2018, 55 054 km. Estimation catalogue 3 700 €, prix probable au marteau 4 455 €. Cote LeBonCoin sur 30 annonces. CT : ATTENTION : délai de contre-visite expiré le 08/11/2026, un nouveau contrôle complet est nécessaire. Corrosion châssis AV. Panneau AR. Usure anormale pneus AR, silentbloc et protection d'amortisseur AV. Le PV ne dit rien",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Électrique : fais-toi confirmer que la batterie est achetée (pas en location) et demande l'état de santé (SOH) avant d'enchérir. Contre-visite expirée : un CT complet est à refaire avant de revendre. Revente visée autour de 9 100 € ; ne dépasse pas 5 150 € au marteau.",
+   "flags": [],
+   "maxBid": 5150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AV au témoin d'usure",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AV mal attachés",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
+   "photo": "data/photos/90245239.jpg"
+  },
+  {
+   "id": 90256763,
+   "tier": 7000,
+   "title": "Opel Grandland 1.5 Diesel 130 Ch BVA8 Ultimate",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90256763.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.1,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 6903,
+   "cote": 13200,
+   "decote": 0.48,
+   "marge": 5997,
+   "notes": "2022, 137 769 km. Estimation catalogue 4 400 €, prix probable au marteau 5 940 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 12 100 € ; ne dépasse pas 6 000 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 6000,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 8,
+   "photo": "data/photos/90256763.jpg"
+  },
+  {
+   "id": 90208123,
+   "tier": 7000,
+   "title": "Renault Grand Scenic dCi 130 Energy Limited",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208123.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.6,
+    "ct": 6.9,
+    "meca": 8.0
+   },
+   "total": 6707,
+   "cote": 12490,
+   "decote": 0.46,
+   "marge": 5363,
+   "notes": "2018, 123 685 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote LeBonCoin sur 15 annonces. CT : Code P0380 (anomalie mineure). Portes G, siège AR (pièce auxiliaire). Déséquilibre freins AV 20 % (mineur), pression des 4 pneus, usure anormale pneus AR. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 400 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bras/triangles AVD+AVG mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Phare AVD",
+     "level": 1
+    },
+    {
+     "label": "Feu de position ARG (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 9,
+   "photo": "data/photos/90208123.jpg"
+  },
+  {
+   "id": 90208936,
+   "tier": 7000,
+   "title": "Ford Fiesta 1.1 75 ch BVM5 Cool Connect",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208936.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.7,
+    "ct": 7.1,
+    "meca": 8.0
+   },
+   "total": 5884,
+   "cote": 11290,
+   "decote": 0.48,
+   "marge": 4916,
+   "notes": "2021, 95 655 km. Estimation catalogue 4 400 €, prix probable au marteau 5 080 €. Cote LeBonCoin sur 33 annonces. CT : Garde-boue G, lave-glace, dissymétrie suspension AV 35 %. Émissions conformes. Aucun relevé kilométrique antérieur. Pas de défaut châssis noté.",
+   "advice": "Revente visée autour de 10 300 € ; ne dépasse pas 5 850 € au marteau.",
+   "flags": [],
+   "maxBid": 5850,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Jante AVD gravement déformée",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur AVG",
+     "level": 2
+    },
+    {
+     "label": "Boucle de ceinture ARD",
+     "level": 2
+    },
+    {
+     "label": "Feu de position ARG (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90208936.jpg"
+  },
+  {
+   "id": 90257370,
+   "tier": 7000,
+   "title": "Peugeot 308 SW Bluehdi 100ch S&S BVM6 Active",
+   "url": "https://www.interencheres.com/vehicules/x-695639/lot-90257370.html",
+   "city": "Vpauto Lorient, Caudan",
+   "saleAt": "2026-12-04T08:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.0,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 5713,
+   "cote": 10900,
+   "decote": 0.48,
+   "marge": 4887,
+   "notes": "2019, 107 245 km. Estimation catalogue 4 700 €, prix probable au marteau 4 905 €. Cote LeBonCoin sur 35 annonces.",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 10 000 € ; ne dépasse pas 5 600 € au marteau.",
+   "flags": [
+    "Sans CT lu"
+   ],
+   "maxBid": 5600,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.15,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90257370.jpg"
+  },
+  {
+   "id": 90245229,
+   "tier": 7000,
+   "title": "Renault Scenic dCi 110 Energy Business",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245229.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.4,
+    "ct": 7.9,
+    "meca": 8.0
+   },
+   "total": 5792,
+   "cote": 10614,
+   "decote": 0.45,
+   "marge": 4482,
+   "notes": "2017, 146 090 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote LeBonCoin sur 22 annonces. CT : Code P0380 (anomalie mineure). Panneau ARG, portes ARG, ARD. Disques des 4 roues légèrement usés, usure anormale de 3 pneus, silentblocs AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 9 700 € ; ne dépasse pas 5 500 € au marteau.",
+   "flags": [],
+   "maxBid": 5500,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Capuchon de rotule de suspension AVG manquant/fêlé",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes/garnitures ARG+ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90245229.jpg"
+  },
+  {
+   "id": 90209062,
+   "tier": 7000,
+   "title": "Renault Mégane IV Estate dCi 130 Energy Intens",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209062.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 6.3,
+    "meca": 8.0
+   },
+   "total": 5421,
+   "cote": 10390,
+   "decote": 0.48,
+   "marge": 4329,
+   "notes": "2016, 148 251 km. Estimation catalogue 4 300 €, prix probable au marteau 4 676 €. Cote LeBonCoin sur 35 annonces. CT : Code P0380 (anomalie mineure). Déformation mineure longeron/traverse D. Panneau ARD. Ripage excessif (-13,9), support moteur (anomalie mineure), silentblocs AV. Opacité conforme. Environ 71 400 km entre 04/2022 et 04/202",
+   "advice": "Beaucoup de petits travaux (4 postes freins/train avant/carrosserie), prévois environ 600 € de pièces. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 9 500 € ; ne dépasse pas 5 400 € au marteau.",
+   "flags": [],
+   "maxBid": 5400,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu ARD gravement endommagé",
+     "level": 2
+    },
+    {
+     "label": "Rotule de suspension AVD",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Feu de position AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 13,
+   "photo": "data/photos/90209062.jpg"
+  },
+  {
+   "id": 90208731,
+   "tier": 7000,
+   "title": "Renault Zoe R110 Achat Intégral Life",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208731.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.9,
+    "ct": 8.2,
+    "meca": 8.0
+   },
+   "total": 6364,
+   "cote": 10885,
+   "decote": 0.42,
+   "marge": 4291,
+   "notes": "2020, 117 829 km. Estimation catalogue 5 500 €, prix probable au marteau 5 500 €. Cote LeBonCoin sur 25 annonces. CT : Déformation mineure longeron/traverse D. Panneaux ARG, ARD, ouvrant AR, portes AVD, ARD. Câble de charge : essai non réalisé. Silentblocs et protections d'amortisseurs AV, pression des pneus aux 4 roues.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Électrique : fais-toi confirmer que la batterie est achetée (pas en location) et demande l'état de santé (SOH) avant d'enchérir. Revente visée autour de 10 000 € ; ne dépasse pas 5 650 € au marteau.",
+   "flags": [],
+   "maxBid": 5650,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    },
+    {
+     "label": "Catadioptre ARG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 14,
+   "photo": "data/photos/90208731.jpg"
+  },
+  {
+   "id": 90208769,
+   "tier": 7000,
+   "title": "Dacia Sandero TCe 90 Lauréate",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208769.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.2,
+    "ct": 7.9,
+    "meca": 8.0
+   },
+   "total": 5449,
+   "cote": 9790,
+   "decote": 0.44,
+   "marge": 4001,
+   "notes": "2018, 66 032 km. Estimation catalogue 4 700 €, prix probable au marteau 4 700 €. Cote LeBonCoin sur 35 annonces. CT : Panneau D. Protections d'amortisseurs AV, phare AVG légèrement défectueux. Émissions conformes. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 9 000 € ; ne dépasse pas 5 050 € au marteau.",
+   "flags": [],
+   "maxBid": 5050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Déséquilibre freins AV 31 %",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV+AR",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90208769.jpg"
+  },
+  {
+   "id": 90209014,
+   "tier": 7000,
+   "title": "Dacia Sandero TCe 90 Stepway",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209014.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.9,
+    "ct": 8.2,
+    "meca": 8.0
+   },
+   "total": 5678,
+   "cote": 9790,
+   "decote": 0.42,
+   "marge": 3882,
+   "notes": "2019, 79 232 km. Estimation catalogue 4 900 €, prix probable au marteau 4 900 €. Cote LeBonCoin sur 35 annonces. CT : Portes AVG, ARG détériorées. Ripage -7,0 (dans la limite de 8). Émissions conformes. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 9 000 € ; ne dépasse pas 5 050 € au marteau.",
+   "flags": [],
+   "maxBid": 5050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Porte AVG (portière, charnière ou serrure manquante/mal fixée)",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur G",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement G",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 16,
+   "photo": "data/photos/90209014.jpg"
+  },
+  {
+   "id": 90266900,
+   "tier": 7000,
+   "title": "Peugeot 208 BlueHDi 100 Ss BVM6 Allure Auto Ecole",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266900.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 5.9,
+    "meca": 6.5
+   },
+   "total": 6759,
+   "cote": 12990,
+   "decote": 0.48,
+   "marge": 5401,
+   "notes": "2023, 79 900 km. Estimation catalogue 5 800 €, prix probable au marteau 5 846 €. Cote LeBonCoin sur 35 annonces. CT : Déformation mineure longeron/traverse D et déformation mineure du berceau AV. Panneaux des 4 coins. Vitrages AR, ARG, ARD non conformes, pression des pneus aux 4 roues, disques AV légèrement usés. Usage auto-école, panne",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite excessive de liquide av (compte environ 450 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Ex-auto-école : embrayage souvent fatigué, à tester. Revente visée autour de 11 900 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Vente pro"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite excessive de liquide AV",
      "level": 3
     },
     {
-     "label": "Émissions non contrôlées",
+     "label": "Pare-chocs AVG",
+     "level": 2
+    },
+    {
+     "label": "Garde-boue AV, risque de blessure/chute",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AVG+AVD",
+     "level": 1
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 17,
+   "photo": "data/photos/90266900.jpg"
+  },
+  {
+   "id": 90245147,
+   "tier": 7000,
+   "title": "Nissan Qashqai 1.5 dCi 115 Dct Business Edition",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245147.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.2,
+    "ct": 7.9,
+    "meca": 7.5
+   },
+   "total": 6707,
+   "cote": 11990,
+   "decote": 0.44,
+   "marge": 4943,
+   "notes": "2020, 171 299 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote LeBonCoin sur 35 annonces. CT : Code P0380 (anomalie mineure). Ouvrant AR. Usure anormale des 4 pneus. Opacité conforme. Pas de défaut châssis noté. Environ 56 650 km en 22 mois (114 647 km au 24/01/2025).",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bras/triangle AVD mal attaché",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Phare D mal fixé",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 18,
+   "photo": "data/photos/90245147.jpg"
+  },
+  {
+   "id": 90208489,
+   "tier": 7000,
+   "title": "Nissan Leaf Electrique 40KWH N-CONNECTA",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208489.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.1,
+    "ct": 6.9,
+    "meca": 8.0
+   },
+   "total": 6364,
+   "cote": 11299,
+   "decote": 0.44,
+   "marge": 4595,
+   "notes": "2019, 142 216 km. Estimation catalogue 5 500 €, prix probable au marteau 5 500 €. Cote LeBonCoin sur 16 annonces. CT : Corrosion berceau AV. Panneaux ARG, ARD, garde-boue AV, ouvrant AR, portes AVG, ARD. Déséquilibre freins AV 27 % (mineur), plaquettes AV usure importante. Le PV ne dit rien de l'état de la batterie.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Électrique : fais-toi confirmer que la batterie est achetée (pas en location) et demande l'état de santé (SOH) avant d'enchérir. Revente visée autour de 10 300 € ; ne dépasse pas 5 850 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 5850,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "CRITIQUE : Pneu AVG corde visible",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Feu de croisement D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 19,
+   "photo": "data/photos/90208489.jpg"
+  },
+  {
+   "id": 90208976,
+   "tier": 7000,
+   "title": "Citroen C3 BlueHDi 100 Ss BVM6 Feel Business R",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208976.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.7,
+    "ct": 4.6,
+    "meca": 6.5
+   },
+   "total": 5683,
+   "cote": 10900,
+   "decote": 0.48,
+   "marge": 4197,
+   "notes": "2022, 59 483 km. Estimation catalogue 4 700 €, prix probable au marteau 4 905 €. Cote LeBonCoin sur 35 annonces. CT : Genre VASP (véhicule spécialisé) et non VP : carte grise à vérifier. Document présenté : fiche d'identification établie par l'État, pas une copie de carte grise. Opacité conforme. Aucun relevé kilométrique antérieur. Ni ",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite excessive de liquide av (compte environ 450 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société/VASP : vérifie la carte grise, une VP se revend bien mieux. Revente visée autour de 10 000 € ; ne dépasse pas 5 650 € au marteau.",
+   "flags": [],
+   "maxBid": 5650,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Roulement AVD, jeu ou bruit excessif",
+     "level": 2
+    },
+    {
+     "label": "Pneu ARD",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV",
+     "level": 2
+    },
+    {
+     "label": "Phare AVG mal fixé",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    },
+    {
+     "label": "Clignotant D (glace)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 20,
+   "photo": "data/photos/90208976.jpg"
+  },
+  {
+   "id": 90245206,
+   "tier": 7000,
+   "title": "Nissan X-TRAIL 1.6 dCi 130 7PL Tekna",
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245206.html",
+   "city": "Alcopa Auction Tours, Esvres",
+   "saleAt": "2026-12-04T09:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.3,
+    "ct": 5.1,
+    "meca": 6.5
+   },
+   "total": 6021,
+   "cote": 10990,
+   "decote": 0.45,
+   "marge": 3989,
+   "notes": "2016, 146 930 km. Estimation catalogue 5 200 €, prix probable au marteau 5 200 €. Cote LeBonCoin sur 35 annonces. CT : Code P0380 (anomalie mineure). Plaquettes/garnitures usure importante aux 4 roues, disques AR légèrement usés, efficacité de freinage 59 % pour 58 %. Ni carrosserie ni châssis notés.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [],
+   "maxBid": 5700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Pneu ARD",
+     "level": 2
+    },
+    {
+     "label": "Rotules de suspension AVG+AVD",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement G+D",
+     "level": 1
+    },
+    {
+     "label": "Clignotant G",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 21,
+   "photo": "data/photos/90245206.jpg"
+  },
+  {
+   "id": 90266818,
+   "tier": 7000,
+   "title": "Renault Grand Scenic dCi 110 Energy Edc Intens",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266818.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 6.8,
+    "ct": 5.5,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11690,
+   "decote": 0.41,
+   "marge": 3964,
+   "notes": "2018, 147 827 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote LeBonCoin sur 20 annonces. CT : Code P0380 (anomalie mineure). Usure anormale des 3 autres pneus. Opacité conforme. Ni carrosserie ni châssis notés.",
+   "advice": "Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 700 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu ARD",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AVD+AVG mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Bras/triangles AVD+AVG mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Rotule de suspension AVG",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur AVD manquant/non conforme",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 22,
+   "photo": "data/photos/90266818.jpg"
+  },
+  {
+   "id": 90266774,
+   "tier": 7000,
+   "title": "Citroen C4 Cactus BlueHDi 100 Ss BVM6 Shine Business",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266774.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 10,
+    "marge": 5.6,
+    "ct": 5.5,
+    "meca": 3.5
+   },
+   "total": 6707,
+   "cote": 11190,
+   "decote": 0.4,
+   "marge": 3133,
+   "notes": "2020, 79 871 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote LeBonCoin sur 35 annonces. CT : Code P16EA. Aucune mineure. Opacité moyenne 0,47 pour une limite de 0,51 (une mesure à 0,52). Ni carrosserie ni châssis notés.",
+   "advice": "Le point à chiffrer avant d'enchérir : obd et dysfonctionnement antipollution important (compte environ 1350 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 10 200 € ; ne dépasse pas 5 800 € au marteau.",
+   "flags": [],
+   "maxBid": 5800,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "OBD",
+     "level": 3
+    },
+    {
+     "label": "Dysfonctionnement antipollution important",
+     "level": 3
+    },
+    {
+     "label": "Code défaut P16EA",
      "level": 3
     }
    ],
-   "repairLevel": 3,
    "ctRead": true,
-   "photo": "data/photos/90266788.jpg",
-   "rank": 10
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 23,
+   "photo": "data/photos/90266774.jpg"
+  },
+  {
+   "id": 90208598,
+   "tier": 7000,
+   "title": "Citroen C3 BlueHDi 100 BVM6 You",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208598.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 10,
+    "marge": 5.6,
+    "ct": 1,
+    "meca": 6.5
+   },
+   "total": 5792,
+   "cote": 9999,
+   "decote": 0.42,
+   "marge": 2777,
+   "notes": "2024, 102 765 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote LeBonCoin sur 35 annonces. CT : ATTENTION : ce PV volontaire ne vaut pas contrôle technique obligatoire, y compris pour une cession (c'est écrit dessus). Les points 12.x (rétroviseur complémentaire, panneau absent) laissent penser à un ancien véhicule ",
+   "advice": "Le point à chiffrer avant d'enchérir : rétroviseur intérieur complémentaire absent (compte environ 450 € au garage). Beaucoup de petits travaux (7 postes freins/train avant/carrosserie), prévois environ 900 € de pièces. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Ex-auto-école : embrayage souvent fatigué, à tester. Le PV est volontaire, il ne vaut pas CT pour la revente. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Rétroviseur intérieur complémentaire absent",
+     "level": 3
+    },
+    {
+     "label": "CRITIQUE : Plaquettes AVG+AVD (marque non visible)",
+     "level": 2
+    },
+    {
+     "label": "CRITIQUE : Disque AVD excessivement usé/fissuré/mal fixé/cassé (libellé générique)",
+     "level": 2
+    },
+    {
+     "label": "Jante AVD gravement déformée",
+     "level": 2
+    },
+    {
+     "label": "Pneus ARG+ARD",
+     "level": 2
+    },
+    {
+     "label": "Bras/triangles AVG+AVD mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Support moteur",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 24,
+   "photo": "data/photos/90208598.jpg"
+  },
+  {
+   "id": 90208528,
+   "tier": 7000,
+   "title": "Dacia Sandero TCe 90 22 Stepway Essentiel",
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208528.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-04T10:00:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 10,
+    "marge": 5.5,
+    "ct": 2.4,
+    "meca": 2.0
+   },
+   "total": 6478,
+   "cote": 11799,
+   "decote": 0.45,
+   "marge": 3221,
+   "notes": "2022, 99 083 km. Estimation catalogue 5 600 €, prix probable au marteau 5 600 €. Cote LeBonCoin sur 35 annonces. CT : Code P2452. Portes AVD, ARD, pare-brise/vitrage AV fissuré ou décoloré (mineur). Jeu de direction, silentblocs et protections d'amortisseurs AV. Mesure CO conforme. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : une commande de conduite ne fonctionne pas correctement et esp en défaillance (compte environ 1800 € au garage). TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 10 800 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Une commande de conduite ne fonctionne pas correctement",
+     "level": 3
+    },
+    {
+     "label": "ESP en défaillance",
+     "level": 3
+    },
+    {
+     "label": "OBD : dysfonctionnement antipollution important",
+     "level": 3
+    },
+    {
+     "label": "Code défaut P2452",
+     "level": 3
+    },
+    {
+     "label": "Frein de stationnement, course trop longue",
+     "level": 2
+    },
+    {
+     "label": "Pneus ARG+ARD",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 25,
+   "photo": "data/photos/90208528.jpg"
   }
  ]
 }
