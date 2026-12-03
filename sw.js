@@ -1,5 +1,5 @@
 // Coque de l'app en cache ; rapports et photos : réseau d'abord, cache en secours (hors ligne).
-const CACHE = "radar-v4";
+const CACHE = "radar-v5";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

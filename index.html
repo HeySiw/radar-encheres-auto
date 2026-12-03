@@ -247,6 +247,25 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
 .alert button{font:inherit;font-weight:600;padding:9px 12px;border-radius:10px;border:0;background:var(--accent);color:#04121a;cursor:pointer}
 .alert .ah{font-size:12px;color:var(--muted);margin:6px 0 0}
 .alert textarea{width:100%;box-sizing:border-box;margin:6px 0;font:11px monospace;background:transparent;color:var(--fg);border:1px solid var(--muted);border-radius:8px}
+
+/* Compact top (v4): static header, short summary, folded details */
+header{position:static}
+.how,.filters{margin:8px 0 4px;font-size:.8rem;color:var(--muted)}
+.how summary,.filters summary,#alertCode summary{cursor:pointer;color:var(--muted);font-size:.78rem;list-style:none}
+.how summary::before,.filters summary::before,#alertCode summary::before{content:"▸ ";}
+.how[open] summary::before,.filters[open] summary::before,#alertCode[open] summary::before{content:"▾ ";}
+.how p{margin:6px 0 0;line-height:1.45}
+.filters[open]{padding-bottom:4px}
+.stats{padding-bottom:10px}
+.stat b{font-size:1.25rem}
+.stat span{font-size:.66rem}
+.alert{margin:8px 0 10px;padding:8px 10px;border-radius:12px}
+.alert .arow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.alert .arow .ah{margin:0}
+.alert button{padding:6px 10px;font-size:.82rem}
+.alert.on{border-color:var(--line)}
+.alert.on #alertBtn{background:none;color:var(--fg);padding:0;font-weight:500;cursor:default}
+#alertCode{margin-top:6px}
 </style>
 </head><body>
 
@@ -256,11 +275,12 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
       <div class="radar" aria-hidden="true"></div>
       <div>
         <h1>Radar Enchères Auto</h1>
-        <div class="sub" id="subline">3 budgets · 20 annonces ou plus chacun · chaque matin</div>
+        <div class="sub" id="subline">3 budgets · chaque matin · rien n'est enchéri</div>
       </div>
     </div>
     <nav class="days" id="days" aria-label="Rapports par jour"></nav>
   </header>
+  <details class="how" id="how" hidden><summary>Comment c'est calculé</summary><p id="howTxt"></p></details>
 
   <section class="stats" aria-label="Résumé du jour">
     <div class="stat"><b id="sScan">–</b><span>lots scannés</span></div>
@@ -269,10 +289,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
   </section>
 
   <section class="alert" id="alertBox">
-    <button type="button" id="alertBtn">🔔 Activer les alertes sur ce téléphone</button>
-    <p class="ah" id="alertMsg">Une notification quand une nouvelle bonne affaire apparaît.</p>
-    <div id="alertCode" hidden><p class="ah">Dernière étape : copie ce code et colle-le dans le fil avec Claude.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button> <button type="button" id="alertReset">Réinitialiser</button></div>
-    <p class="ah">Version des alertes : 3</p>
+    <div class="arow"><button type="button" id="alertBtn">🔔 Activer les alertes</button><span class="ah" id="alertMsg">Une notification quand une bonne affaire apparaît.</span></div>
+    <details id="alertCode" hidden><summary>Code d'alerte du téléphone</summary><p class="ah">À copier et coller dans le fil avec Claude, seulement si on te le demande.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button> <button type="button" id="alertReset">Réinitialiser</button><p class="ah">Version des alertes : 4</p></details>
   </section>
 
   <nav class="tiers" id="tiers" aria-label="Budget">
@@ -281,6 +299,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     <button type="button" data-tier="7000" aria-pressed="false"><b>≤ 7 000 €</b><span class="tn">–</span></button>
   </nav>
 
+  <details class="filters"><summary>Trier et filtrer</summary>
   <div class="sort" role="group" aria-label="Trier">
     Trier :
     <button type="button" data-sort="score" aria-pressed="true">Note</button>
@@ -296,6 +315,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     <button type="button" data-lvl="2" aria-pressed="false"><i class="lvl" style="--c:#d9a441"></i>Moyen</button>
     <button type="button" data-lvl="3" aria-pressed="false"><i class="lvl" style="--c:#e5484d"></i>Garage</button>
   </div>
+
+  </details>
 
   <div class="tools">
     <div class="seg" role="group" aria-label="Affichage"><button type="button" data-view="list" aria-pressed="true">Liste</button><button type="button" data-view="swipe" aria-pressed="false">Carrousel</button></div>
@@ -455,7 +476,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     const cars=all.filter(c=>tierOf(c)===tier);
     $("sKeep").textContent=cars.length;
     $("sBest").textContent=cars.length?eur(Math.max(...cars.map(c=>c.marge||0))):"–";
-    if(r.note) $("subline").textContent=r.note;
+    $("subline").textContent=`${r.scanned??"–"} lots scannés · ${(r.cars||[]).length} retenus · rien n'est enchéri`;
+    if(r.note){ $("howTxt").textContent=r.note; $("how").hidden=false; } else $("how").hidden=true;
     cars.sort((a,b)=>sortKey==="repair"?(lvlOf(a)-lvlOf(b))||((b.score||0)-(a.score||0)):sortKey==="saleAt"?String(a.saleAt).localeCompare(String(b.saleAt)):(b[sortKey]||0)-(a[sortKey]||0));
     const shown=cars.filter(c=>(!favOnly||favs.has(c.url||c.title))&&(!lvlMax||(lvlMax===3?lvlOf(c)>=3:lvlOf(c)===lvlMax)));
     $("list").innerHTML=shown.length?shown.map(card).join(""):`<div class="empty">${favOnly?"Aucun favori ce jour-là. Touche l'étoile d'une voiture pour l'ajouter.":"Aucune voiture ne correspond à ces filtres."}</div>`;
@@ -590,16 +612,16 @@ Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'invent
   (async()=>{ try{ if(!("PushManager" in window)){ const ios=/iphone|ipad/i.test(navigator.userAgent); $("alertMsg").textContent=ios?"Sur iPhone : ouvre l'app depuis l'icône de l'écran d'accueil (iOS 16.4 ou plus) pour activer les alertes.":"Ce navigateur ne gère pas les notifications."; $("alertBtn").hidden=true; return; }
     const reg=await navigator.serviceWorker.ready; let sub=await reg.pushManager.getSubscription();
     if(sub&&!sameKey(sub)){ await sub.unsubscribe(); sub=null; }
-    if(sub){ $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="Tu recevras une notification pour chaque nouvelle bonne affaire."; showCode(sub); }
+    if(sub){ $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent=""; $("alertBox").classList.add("on"); showCode(sub); }
   }catch(e){} })();
   $("alertBtn").addEventListener("click",async()=>{ try{
     const p=await Notification.requestPermission(); if(p!=="granted"){ $("alertMsg").textContent="Notifications refusées. Autorise-les dans les réglages du téléphone pour cette app."; return; }
     const reg=await navigator.serviceWorker.ready;
     let cur=await reg.pushManager.getSubscription(); if(cur&&!sameKey(cur)){ await cur.unsubscribe(); cur=null; }
     const sub=cur||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}));
-    $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="C'est activé sur ce téléphone."; showCode(sub);
+    $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="Copie le code ci-dessous et colle-le à Claude."; $("alertBox").classList.add("on"); showCode(sub); $("alertCode").open=true;
   }catch(e){ $("alertMsg").textContent="Impossible d'activer : "+e.message; } });
-  $("alertReset").addEventListener("click",async()=>{ try{ const reg=await navigator.serviceWorker.ready; const c=await reg.pushManager.getSubscription(); if(c) await c.unsubscribe(); const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}); showCode(sub); $("alertMsg").textContent="Nouveau code créé : copie-le et colle-le à Claude."; }catch(e){ $("alertMsg").textContent="Erreur : "+e.message; } });
+  $("alertReset").addEventListener("click",async()=>{ try{ const reg=await navigator.serviceWorker.ready; const c=await reg.pushManager.getSubscription(); if(c) await c.unsubscribe(); const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}); showCode(sub); $("alertCode").open=true; $("alertMsg").textContent="Nouveau code créé : copie-le et colle-le à Claude."; }catch(e){ $("alertMsg").textContent="Erreur : "+e.message; } });
   $("alertCopy").addEventListener("click",async()=>{ const t=$("alertTxt"); t.select(); try{ await navigator.clipboard.writeText(t.value); $("alertCopy").textContent="Copié ✓"; }catch(e){ document.execCommand&&document.execCommand("copy"); $("alertCopy").textContent="Copié ✓"; } });
 })();
 </script>
