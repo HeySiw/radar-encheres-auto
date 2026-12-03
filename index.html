@@ -271,7 +271,8 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
   <section class="alert" id="alertBox">
     <button type="button" id="alertBtn">🔔 Activer les alertes sur ce téléphone</button>
     <p class="ah" id="alertMsg">Une notification quand une nouvelle bonne affaire apparaît.</p>
-    <div id="alertCode" hidden><p class="ah">Dernière étape : copie ce code et colle-le dans le fil avec Claude.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button></div>
+    <div id="alertCode" hidden><p class="ah">Dernière étape : copie ce code et colle-le dans le fil avec Claude.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button> <button type="button" id="alertReset">Réinitialiser</button></div>
+    <p class="ah">Version des alertes : 3</p>
   </section>
 
   <nav class="tiers" id="tiers" aria-label="Budget">
@@ -598,6 +599,7 @@ Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'invent
     const sub=cur||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}));
     $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="C'est activé sur ce téléphone."; showCode(sub);
   }catch(e){ $("alertMsg").textContent="Impossible d'activer : "+e.message; } });
+  $("alertReset").addEventListener("click",async()=>{ try{ const reg=await navigator.serviceWorker.ready; const c=await reg.pushManager.getSubscription(); if(c) await c.unsubscribe(); const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}); showCode(sub); $("alertMsg").textContent="Nouveau code créé : copie-le et colle-le à Claude."; }catch(e){ $("alertMsg").textContent="Erreur : "+e.message; } });
   $("alertCopy").addEventListener("click",async()=>{ const t=$("alertTxt"); t.select(); try{ await navigator.clipboard.writeText(t.value); $("alertCopy").textContent="Copié ✓"; }catch(e){ document.execCommand&&document.execCommand("copy"); $("alertCopy").textContent="Copié ✓"; } });
 })();
 </script>
