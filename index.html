@@ -243,6 +243,10 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
 .advice b{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
 .advice p{margin:0;font-size:.9rem;line-height:1.45}
 .src{display:block;font-size:11px;margin-top:2px;color:var(--accent,#3ef0d0);text-decoration:underline;font-weight:500}
+.alert{margin:10px 0 14px;padding:12px;border:1px solid rgba(62,240,208,.35);border-radius:14px}
+.alert button{font:inherit;font-weight:600;padding:9px 12px;border-radius:10px;border:0;background:var(--accent);color:#04121a;cursor:pointer}
+.alert .ah{font-size:12px;color:var(--muted);margin:6px 0 0}
+.alert textarea{width:100%;box-sizing:border-box;margin:6px 0;font:11px monospace;background:transparent;color:var(--fg);border:1px solid var(--muted);border-radius:8px}
 </style>
 </head><body>
 
@@ -262,6 +266,12 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
     <div class="stat"><b id="sScan">–</b><span>lots scannés</span></div>
     <div class="stat"><b id="sKeep">–</b><span>dans ce budget</span></div>
     <div class="stat"><b id="sBest">–</b><span>meilleure marge</span></div>
+  </section>
+
+  <section class="alert" id="alertBox">
+    <button type="button" id="alertBtn">🔔 Activer les alertes sur ce téléphone</button>
+    <p class="ah" id="alertMsg">Une notification quand une nouvelle bonne affaire apparaît.</p>
+    <div id="alertCode" hidden><p class="ah">Dernière étape : copie ce code et colle-le dans le fil avec Claude.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button></div>
   </section>
 
   <nav class="tiers" id="tiers" aria-label="Budget">
@@ -572,6 +582,20 @@ Si une donnée manque (CT pas lu, photos limitées), dis-le plutôt que d'invent
   $("list").addEventListener("click",e=>{ const b=e.target.closest(".askcar"); if(b){ e.preventDefault(); openSheet(b.dataset.rank); } });
   $("fab").hidden=false;
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+  const VAPID="BKXdb_b9XECDt5dar5w3_0FYL52NrCHb6ZvggZMH_DbO74mMwGWDr-AisVMn-tddMDqkQ7frmI1c1UcAZVBnXKM";
+  const b64=s=>{s=s.replace(/-/g,"+").replace(/_/g,"/");s+="=".repeat((4-s.length%4)%4);return Uint8Array.from(atob(s),c=>c.charCodeAt(0));};
+  const showCode=sub=>{ $("alertTxt").value=JSON.stringify(sub); $("alertCode").hidden=false; };
+  (async()=>{ try{ if(!("PushManager" in window)){ const ios=/iphone|ipad/i.test(navigator.userAgent); $("alertMsg").textContent=ios?"Sur iPhone : ouvre l'app depuis l'icône de l'écran d'accueil (iOS 16.4 ou plus) pour activer les alertes.":"Ce navigateur ne gère pas les notifications."; $("alertBtn").hidden=true; return; }
+    const reg=await navigator.serviceWorker.ready; const sub=await reg.pushManager.getSubscription();
+    if(sub){ $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="Tu recevras une notification pour chaque nouvelle bonne affaire."; showCode(sub); }
+  }catch(e){} })();
+  $("alertBtn").addEventListener("click",async()=>{ try{
+    const p=await Notification.requestPermission(); if(p!=="granted"){ $("alertMsg").textContent="Notifications refusées. Autorise-les dans les réglages du téléphone pour cette app."; return; }
+    const reg=await navigator.serviceWorker.ready;
+    const sub=(await reg.pushManager.getSubscription())||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)}));
+    $("alertBtn").textContent="🔔 Alertes activées"; $("alertMsg").textContent="C'est activé sur ce téléphone."; showCode(sub);
+  }catch(e){ $("alertMsg").textContent="Impossible d'activer : "+e.message; } });
+  $("alertCopy").addEventListener("click",async()=>{ const t=$("alertTxt"); t.select(); try{ await navigator.clipboard.writeText(t.value); $("alertCopy").textContent="Copié ✓"; }catch(e){ document.execCommand&&document.execCommand("copy"); $("alertCopy").textContent="Copié ✓"; } });
 })();
 </script>
 </body></html>
