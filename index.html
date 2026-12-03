@@ -176,6 +176,7 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
 .notes p{font-size:14px;margin:8px 0 0}
 .dfoot{position:fixed;z-index:41;left:0;right:0;bottom:0;padding:12px max(18px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));background:rgba(255,255,255,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 -8px 30px rgba(11,14,20,.06)}
 .dfoot[hidden]{display:none}
+body.fiche .tabs{display:none}
 .dfoot>div{max-width:560px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .dfoot small{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}
 .dfoot strong{display:block;font-family:var(--head);font-weight:700;font-size:21px;font-variant-numeric:tabular-nums}
@@ -217,6 +218,46 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
 .splash b{font-family:var(--head);font-weight:800;font-size:38px;letter-spacing:.32em;padding-left:.32em;animation:rise 1.3s .2s cubic-bezier(.2,.8,.2,1) both}
 .splash span{font-size:15px;color:var(--muted);animation:rise 1.3s .45s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;letter-spacing:.6em;transform:translateY(8px)}}
+
+/* Onglets */
+.tabs{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));width:min(560px,calc(100% - 36px));height:64px;border-radius:999px;background:rgba(255,255,255,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 10px 30px rgba(11,14,20,.12);display:grid;grid-template-columns:1fr 1fr;padding:6px;gap:6px}
+.tabs button{border:0;border-radius:999px;background:none;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.fab{bottom:calc(92px + env(safe-area-inset-bottom,0px))!important;padding:12px 16px!important}
+/* Coups de marteau */
+.rhero{border-radius:28px;padding:22px;color:#fff;background:radial-gradient(circle at 85% 10%,#A98BFF 0%,#7B3FF2 38%,#3B1A8F 100%);box-shadow:0 18px 40px rgba(123,63,242,.35);position:relative;overflow:hidden}
+.rhero::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);box-shadow:0 0 0 28px rgba(255,255,255,.06),0 0 0 56px rgba(255,255,255,.04)}
+.rhero h1{color:#fff}
+.rhero p{margin:6px 0 0;font-size:14px;color:rgba(255,255,255,.8);max-width:420px}
+.rstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;position:relative;z-index:1}
+.rstats div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:12px;min-width:0}
+.rstats b{display:block;font-family:var(--head);font-weight:800;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rstats span{display:block;font-size:11px;line-height:1.3;color:rgba(255,255,255,.85)}
+.rday{font-family:var(--head);font-weight:700;font-size:20px;margin:6px 0 -4px;text-transform:capitalize}
+.res{background:var(--card);border-radius:26px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(11,14,20,.06)}
+.rtop{display:flex;gap:12px;align-items:center}
+.rtop img,.rtop .nop{width:64px;height:64px;border-radius:16px;object-fit:cover;flex:none;background:var(--soft)}
+.rtop div{min-width:0;flex:1}
+.rtop h3{margin:0;font-family:var(--head);font-weight:700;font-size:17px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rtop p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.rprice{text-align:right;flex:none}
+.rprice b{display:block;font-family:var(--head);font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
+.rprice span{font-size:11px;color:var(--muted)}
+.rbars{display:flex;flex-direction:column;gap:7px;font-size:12px}
+.rbar{display:grid;grid-template-columns:58px 1fr 64px;align-items:center;gap:8px}
+.rbar i{display:block;height:8px;border-radius:4px;background:#E4E8EF;position:relative;overflow:hidden}
+.rbar i em{position:absolute;inset:0 auto 0 0;border-radius:4px;background:#B8BFCC;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.rbar.sold i em{background:linear-gradient(90deg,#A98BFF,#7B3FF2)}
+@keyframes grow{from{width:0!important}}
+.rbar span{color:var(--muted)}
+.rbar b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.rtags{display:flex;gap:6px;flex-wrap:wrap}
+.rtag{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--soft);color:#2A303C}
+.rtag.good{background:var(--g-soft);color:var(--g-ink)}.rtag.mid{background:var(--a-soft);color:var(--a-ink)}.rtag.bad{background:var(--r-soft);color:var(--r-ink)}.rtag.v{background:var(--v-soft);color:var(--v-ink)}
+.res a{font-size:13px}
+.rwait{background:var(--card);border-radius:26px;padding:30px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.rwait b{font-family:var(--head);font-size:20px}
+.rwait p{margin:0;color:var(--muted);font-size:14px;max-width:340px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head><body>
@@ -245,6 +286,7 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
     <details id="alertCode" hidden><summary>Code d'alerte du téléphone</summary><p class="ah">À copier et coller dans le fil avec Claude, seulement si on te le demande.</p><textarea id="alertTxt" readonly rows="3"></textarea><button type="button" id="alertCopy">Copier le code</button><button type="button" id="alertReset">Réinitialiser</button><p class="ah">Version des alertes : 4</p></details>
   </section>
 
+  <div id="viewDeals" style="display:flex;flex-direction:column;gap:16px">
   <div>
     <h1 id="headline">Radar</h1>
     <div class="sub" id="subline">Connexion au radar…</div>
@@ -280,7 +322,23 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
 
   <details class="how" id="how" hidden><summary>Comment c'est calculé</summary><p id="howTxt"></p></details>
   <p class="foot">Lecture seule : aucune enchère n'est placée. Cote = médiane des prix demandés sur LeBonCoin. Tout compris = adjudication estimée + frais.</p>
+  </div>
+
+  <div id="viewResults" hidden style="flex-direction:column;gap:16px">
+    <section class="rhero">
+      <h1>Coups de marteau</h1>
+      <p>Le vrai prix de chaque voiture repérée, relevé après la vente, comparé à notre estimation. De quoi affûter le radar.</p>
+      <div class="rstats"><div><b id="rN">–</b><span>voitures vendues</span></div><div><b id="rGap">–</b><span>écart moyen vs estimation</span></div><div><b id="rIn">–</b><span>sous notre plafond</span></div></div>
+    </section>
+    <div id="rlist" style="display:flex;flex-direction:column;gap:14px"></div>
+    <p class="foot">Prix au marteau relevés sur Interenchères, hors frais. Tout compris = marteau + frais de la maison de vente.</p>
+  </div>
 </div>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button type="button" role="tab" id="tabDeals" aria-selected="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 18 6"/></svg>Annonces</button>
+  <button type="button" role="tab" id="tabResults" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 4 6 6-3 3-6-6Z"/><path d="m11 7-7 7 3 3 7-7"/><path d="M4 21h9"/></svg>Coups de marteau</button>
+</nav>
 
 <section class="detail" id="detail" hidden aria-label="Fiche voiture"></section>
 <div class="dfoot" id="dfoot" hidden></div>
@@ -414,12 +472,12 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
     openKey=keyOf(c);
     $("detail").innerHTML=detailHtml(c); $("dfoot").innerHTML=footHtml(c);
     $("detail").hidden=false; $("dfoot").hidden=false; $("fab").hidden=true; $("detail").scrollTop=0;
-    document.body.style.overflow="hidden";
+    document.body.style.overflow="hidden"; document.body.classList.add("fiche");
     $("detail").querySelectorAll(".sim").forEach(updSim);
     if(push!==false){ try{ history.pushState({fiche:1},""); }catch(e){} }
     buzz();
   }
-  function closeDetail(){ $("detail").hidden=true; $("dfoot").hidden=true; $("fab").hidden=!!$("sheet").hidden?false:true; document.body.style.overflow=""; openKey=null; }
+  function closeDetail(){ $("detail").hidden=true; $("dfoot").hidden=true; $("fab").hidden=!!$("sheet").hidden?false:true; document.body.style.overflow=""; document.body.classList.remove("fiche"); openKey=null; }
   window.addEventListener("popstate",()=>{ if(!$("detail").hidden) closeDetail(); });
   $("detail").addEventListener("click",e=>{
     if(e.target.closest("#dBack")){ if(history.state&&history.state.fiche) history.back(); else closeDetail(); return; }
@@ -481,6 +539,73 @@ input[type=range]{width:100%;accent-color:var(--v);height:28px;margin:0}
     }catch(e){ $("list").innerHTML=`<div class="empty">Impossible de charger les annonces. Vérifie ta connexion puis rouvre l'app.</div>`; }
   }
   load();
+
+  // ---- Coups de marteau : prix de vente réels ----
+  let results=null, view="deals";
+  function findCar(id){ for(const r of reports){ const c=(r.cars||[]).find(x=>String(x.id)===String(id)); if(c) return c; } return null; }
+  const estHammer=c=>{ const m=/prix probable au marteau\s*([\d\s  ]+)\s*€/i.exec(c.notes||""); if(m) return +m[1].replace(/\D/g,""); return c.total?Math.round((c.total-(c.feeFixed??72))/(1+(c.feeRate??0.144))):null; };
+  async function loadResults(){
+    try{
+      const idx=await (await fetch("data/results/index.json",{cache:"no-cache"})).json();
+      const ids=(idx.results||[]).slice().sort().reverse().slice(0,30);
+      results=(await Promise.all(ids.map(id=>fetch("data/results/"+id+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+    }catch(e){ results=[]; }
+    renderResults();
+  }
+  function resCard(it){
+    const c=findCar(it.id)||{}; const title=c.title||it.title||("Lot "+it.id); const p=safePhoto(c);
+    const est=c.title?estHammer(c):null, cap=c.maxBid||null, h=+it.hammer||null;
+    const url=(typeof it.url==="string"&&it.url.startsWith("https://"))?it.url:safeUrl(c);
+    const src=(typeof it.source==="string"&&it.source.startsWith("https://"))?it.source:null;
+    if(it.status!=="vendu"||!h){
+      return `<article class="res"><div class="rtop">${p?`<img src="${esc(p)}" alt="">`:`<span class="nop"></span>`}<div><h3>${esc(title)}</h3><p>${esc(String(c.city||"").split(",").pop().trim())}</p></div><div class="rprice"><b style="font-size:17px">${it.status==="retiré"?"Retiré":"Invendu"}</b></div></div></article>`;
+    }
+    const total=Math.round(h*(1+(c.feeRate??0.144))+(c.feeFixed??72));
+    const mx=Math.max(h,est||0,cap||0)*1.08;
+    const w=v=>Math.max(4,Math.round(v/mx*100));
+    const gap=est?Math.round((h-est)/est*100):null;
+    const margin=(c.cote&&c.total!=null&&c.marge!=null)?Math.round(c.cote-total-Math.max(0,c.cote-c.total-c.marge)):null;
+    const tags=[];
+    if(gap!=null) tags.push(`<span class="rtag ${gap<=0?"good":gap<=15?"mid":"bad"}">${gap<=0?"":"+"}${gap} % vs estimation</span>`);
+    if(cap) tags.push(h<=cap?`<span class="rtag good">Sous le plafond</span>`:`<span class="rtag bad">Au-dessus du plafond</span>`);
+    if(margin!=null) tags.push(`<span class="rtag v">Marge à ce prix : ${eur(margin)}</span>`);
+    return `<article class="res">
+      <div class="rtop">${p?`<img src="${esc(p)}" alt="">`:`<span class="nop"></span>`}<div><h3>${esc(title)}</h3><p>${esc(String(c.city||"").split(",").pop().trim())}${c.saleAt?" · "+esc(saleLabel(c.saleAt)):""}</p></div>
+        <div class="rprice"><b>${eur(h)}</b><span>au marteau</span></div></div>
+      <div class="rbars">
+        ${est?`<div class="rbar"><span>Estimé</span><i><em style="width:${w(est)}%"></em></i><b>${eur(est)}</b></div>`:""}
+        ${cap?`<div class="rbar"><span>Plafond</span><i><em style="width:${w(cap)}%"></em></i><b>${eur(cap)}</b></div>`:""}
+        <div class="rbar sold"><span>Vendu</span><i><em style="width:${w(h)}%"></em></i><b>${eur(h)}</b></div>
+      </div>
+      <div class="rtags">${tags.join("")}<span class="rtag">${eur(total)} tout compris</span></div>
+      ${src||url?`<a href="${esc(src||url)}" target="_blank" rel="noopener">Voir le résultat ↗</a>`:""}
+    </article>`;
+  }
+  function renderResults(){
+    const L=$("rlist");
+    if(results==null){ L.innerHTML=`<div class="rwait"><b>Chargement…</b></div>`; return; }
+    const sold=[]; results.forEach(r=>(r.items||[]).forEach(it=>{ if(it.status==="vendu"&&+it.hammer) sold.push(it); }));
+    const gaps=sold.map(it=>{ const c=findCar(it.id); const e=c?estHammer(c):null; return e?(it.hammer-e)/e*100:null; }).filter(x=>x!=null);
+    const under=sold.filter(it=>{ const c=findCar(it.id); return c&&c.maxBid&&it.hammer<=c.maxBid; }).length;
+    $("rN").textContent=sold.length;
+    $("rGap").textContent=gaps.length?((x=>(x>0?"+":"")+x)(Math.round(gaps.reduce((a,b)=>a+b,0)/gaps.length)))+" %":"–";
+    $("rIn").textContent=sold.length?under+" / "+sold.length:"–";
+    if(!results.length||!results.some(r=>(r.items||[]).length)){
+      L.innerHTML=`<div class="rwait"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#7B3FF2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 4 6 6-3 3-6-6Z"/><path d="m11 7-7 7 3 3 7-7"/><path d="M4 21h9"/></svg><b>Le marteau n'est pas encore tombé</b><p>Les premiers résultats arrivent après les ventes de demain. Chaque prix final sera relevé sur Interenchères et comparé à notre estimation.</p></div>`;
+      return;
+    }
+    L.innerHTML=results.map(r=>{ const d=new Date(r.date+"T12:00:00"); const lab=isNaN(d)?r.date:d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
+      return `<h2 class="rday">${esc(lab)}</h2>`+(r.items||[]).slice().sort((a,b)=>(b.status==="vendu")-(a.status==="vendu")).map(resCard).join(""); }).join("");
+  }
+  function setView(v){
+    view=v; const deals=v==="deals";
+    $("viewDeals").style.display=deals?"flex":"none"; $("viewResults").hidden=deals; $("viewResults").style.display=deals?"none":"flex";
+    $("tabDeals").setAttribute("aria-selected",String(deals)); $("tabResults").setAttribute("aria-selected",String(!deals));
+    $("fab").hidden=!deals; window.scrollTo(0,0); buzz();
+    if(!deals&&results==null) loadResults(); else if(!deals) renderResults();
+  }
+  $("tabDeals").addEventListener("click",()=>setView("deals"));
+  $("tabResults").addEventListener("click",()=>setView("results"));
   document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible"&&$("detail").hidden) load(); });
   setInterval(tick,30000);
 
