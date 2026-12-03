@@ -242,6 +242,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
 .advice{border-left:3px solid var(--accent);padding:8px 12px;border-radius:8px;background:rgba(62,106,225,.10)}
 .advice b{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
 .advice p{margin:0;font-size:.9rem;line-height:1.45}
+.src{display:block;font-size:11px;margin-top:2px;color:var(--accent,#3ef0d0);text-decoration:underline;font-weight:500}
 </style>
 </head><body>
 
@@ -376,7 +377,7 @@ h1{font-weight:500;font-size:1.05rem;letter-spacing:.32em;text-transform:upperca
       </div>
       <div class="nums">
         <div><span>Total</span><b>${eur(c.total)}</b></div>
-        <div><span>Cote</span><b>${eur(c.cote)}</b></div>
+        <div><span>Cote</span><b>${eur(c.cote)}</b>${(typeof c.coteUrl==="string"&&c.coteUrl.startsWith("https://www.leboncoin.fr/"))?`<a class="src" href="${esc(c.coteUrl)}" target="_blank" rel="noopener">${c.coteN?esc(c.coteN)+" annonces ":"Preuve "}LeBonCoin ↗</a>`:""}</div>
         <div><span>Décote</span><b class="pos">${c.decote!=null?esc(c.decote)+" %":"–"}</b></div>
         <div><span>Marge</span><b class="pos">${eur(c.marge)}</b></div>
       </div></summary>
