@@ -1,8 +1,8 @@
 {
  "date": "2026-12-04",
  "scanned": 822,
- "kept": 67,
- "note": "822 lots scannés sur toutes les ventes des 7 prochains jours (42 nouvelles voitures retenues + 25 d'hier pas encore vendues). 17 voitures à 3 000 € max, 27 à 5 000 €, 23 à 7 000 €. Cote = médiane des prix demandés sur LeBonCoin (même modèle, année ±1, ±30 000 km) : le lien sous chaque cote ouvre la recherche exacte. Ce sont des prix d'annonce, pas des prix de vente. Total = prix probable (estimation basse ou 45 % de la cote, + frais). 49 CT lus aujourd'hui (PV complets). Calibration sur 31 ventes d'hier : le marteau tombe en moyenne à ton enchère max + 2 €. Rien n'a été enchéri.",
+ "kept": 107,
+ "note": "822 lots scannés sur toutes les ventes des 7 prochains jours (42 nouvelles voitures retenues + 25 d'hier pas encore vendues). 17 voitures à 3 000 € max, 27 à 5 000 €, 23 à 7 000 €. Cote = médiane des prix demandés sur LeBonCoin (même modèle, année ±1, ±30 000 km) : le lien sous chaque cote ouvre la recherche exacte. Ce sont des prix d'annonce, pas des prix de vente. Total = prix probable (estimation basse ou 45 % de la cote, + frais). 49 CT lus aujourd'hui (PV complets). Calibration sur 31 ventes d'hier : le marteau tombe en moyenne à ton enchère max + 2 €. Mise à jour 18 h 37 : 40 nouvelles voitures ajoutées (ventes Alcopa Rennes 7 déc., Lyon 10 déc., Marseille 11 déc.), CT lus pour chacune. Total : 17 à 3 000 €, 40 à 5 000 €, 50 à 7 000 €. Rien n'a été enchéri.",
  "cars": [
   {
    "id": 90266896,
@@ -937,6 +937,82 @@
    "photo": "data/photos/90331946.jpg"
   },
   {
+   "id": 90352611,
+   "tier": 5000,
+   "title": "Dacia Duster Dci 110 4X2 Lauréate Plus 2017",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352611.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.2,
+    "ct": 9.2,
+    "meca": 7.5
+   },
+   "total": 4860,
+   "cote": 9300,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20duster&regdate=2017-2019&mileage=154000-214000&fuel=2",
+   "coteN": 34,
+   "marge": 4290,
+   "notes": "2018, 184 306 km. Estimation catalogue 3 800 €, prix probable au marteau 4 185 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « dacia duster », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Rétracteur ceinture AVG HS.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 8 500 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Rétracteur ceinture AVG HS",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352611.jpg"
+  },
+  {
+   "id": 90348337,
+   "tier": 5000,
+   "title": "Fiat Tipo 1.4 95 Ch Easy",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348337.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.5,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 4700,
+   "cote": 8990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20tipo&regdate=2016-2018&mileage=7000-67000&fuel=1",
+   "coteN": 17,
+   "marge": 4250,
+   "notes": "2017, 37 856 km. Estimation catalogue 3 800 €, prix probable au marteau 4 046 €. Cote = médiane des prix demandés sur LeBonCoin (17 annonces « fiat tipo », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Rétroviseur D HS.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Rétroviseur D HS",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348337.jpg"
+  },
+  {
    "id": 90302272,
    "tier": 5000,
    "title": "Ford Focus diesel (4 CV)",
@@ -975,6 +1051,48 @@
    "photo": "data/photos/90302272.jpg",
    "new": "12h37",
    "rank": 2
+  },
+  {
+   "id": 90348245,
+   "tier": 5000,
+   "title": "Opel Mokka 1.6 Cdti",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348245.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.3,
+    "ct": 9.0,
+    "meca": 8.0
+   },
+   "total": 4185,
+   "cote": 7990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20mokka&regdate=2015-2017&mileage=115000-175000&fuel=2",
+   "coteN": 35,
+   "marge": 3725,
+   "notes": "2016, 145 589 km. Estimation catalogue 3 300 €, prix probable au marteau 3 596 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel mokka », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Plaquettes AV usure excessive, Antibrouillard ARD mal fixé.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Vérifie l'historique d'entretien et fais un essai à froid. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Plaquettes AV usure excessive",
+     "level": 1
+    },
+    {
+     "label": "Antibrouillard ARD mal fixé",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348245.jpg"
   },
   {
    "id": 90331844,
@@ -1016,6 +1134,49 @@
    "feeFixed": 72,
    "rank": 3,
    "photo": "data/photos/90331844.jpg"
+  },
+  {
+   "id": 90345177,
+   "tier": 5000,
+   "title": "Peugeot 208 Affaire 1.6 Bluehdi 75 Bvm5 Premium Pack",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345177.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.3,
+    "ct": 9.0,
+    "meca": 8.0
+   },
+   "total": 3825,
+   "cote": 7290,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2016-2018&mileage=123000-183000&fuel=2",
+   "coteN": 34,
+   "marge": 3385,
+   "notes": "2017, 153 656 km. Estimation catalogue 2 000 €, prix probable au marteau 3 280 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « peugeot 208 », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Orientation feu croisement D, OBD anomalie antipollution (P2566) (mineure).",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 6 700 € ; ne dépasse pas 3 750 € au marteau.",
+   "flags": [
+    "Version société",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3750,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Orientation feu croisement D",
+     "level": 1
+    },
+    {
+     "label": "OBD anomalie antipollution (P2566) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345177.jpg"
   },
   {
    "id": 90331848,
@@ -1134,6 +1295,48 @@
    "photo": "data/photos/90331938.jpg"
   },
   {
+   "id": 90345964,
+   "tier": 5000,
+   "title": "Renault Mégane Iv Estate Dci 110 Energy Business",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345964.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 8,
+    "marge": 9.4,
+    "ct": 9.0,
+    "meca": 7.5
+   },
+   "total": 4957,
+   "cote": 9490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2017-2019&mileage=147000-207000&fuel=2",
+   "coteN": 21,
+   "marge": 4453,
+   "notes": "2018, 177 924 km. Estimation catalogue 3 800 €, prix probable au marteau 4 270 €. Cote = médiane des prix demandés sur LeBonCoin (21 annonces « renault megane », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Balai essuie-glace AR, Orientation feux croisement.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 8 700 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Balai essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Orientation feux croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345964.jpg"
+  },
+  {
    "id": 90331915,
    "tier": 5000,
    "title": "Renault Clio IV Société dCi 75",
@@ -1235,6 +1438,52 @@
    "photo": "data/photos/90302190.jpg",
    "new": "12h37",
    "rank": 8
+  },
+  {
+   "id": 90347971,
+   "tier": 5000,
+   "title": "Fiat 500X 1.4 Multiair 140 Ch Popstar",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90347971.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.9,
+    "ct": 7.6,
+    "meca": 8.0
+   },
+   "total": 4991,
+   "cote": 8999,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20500x&regdate=2016-2018&mileage=92000-152000&fuel=1",
+   "coteN": 35,
+   "marge": 3558,
+   "notes": "2017, 122 399 km. Estimation catalogue 4 300 €, prix probable au marteau 4 300 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « fiat 500x », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Disques AV usés, Capuchons timonerie direction AV, Pneus témoin d'usure atteint (x4).",
+   "advice": "Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Disques AV usés",
+     "level": 2
+    },
+    {
+     "label": "Capuchons timonerie direction AV",
+     "level": 2
+    },
+    {
+     "label": "Pneus témoin d'usure atteint (x4)",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90347971.jpg"
   },
   {
    "id": 90267250,
@@ -1512,6 +1761,95 @@
    "photo": "data/photos/90332083.jpg"
   },
   {
+   "id": 90347965,
+   "tier": 5000,
+   "title": "Peugeot 308 1.6 Bluehdi 120Ch Ss Bvm6 Active",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90347965.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.5,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 4991,
+   "cote": 8990,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20308&regdate=2015-2017&mileage=107000-167000&fuel=2",
+   "coteN": 35,
+   "marge": 3359,
+   "notes": "2016, 137 698 km. Estimation catalogue 4 300 €, prix probable au marteau 4 300 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 308 », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contrôle émissions impossible, Pneus AV endommagés, Phare AVD mal fixé.",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle émissions impossible (compte environ 450 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Pneus AV endommagés",
+     "level": 2
+    },
+    {
+     "label": "Phare AVD mal fixé",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90347965.jpg"
+  },
+  {
+   "id": 90344942,
+   "tier": 5000,
+   "title": "Peugeot 208 Affaire Bluehdi 100 Ss Bvm5 Premium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90344942.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.9,
+    "ct": 7.7,
+    "meca": 6.5
+   },
+   "total": 3933,
+   "cote": 7500,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2018-2020&mileage=116000-176000&fuel=2",
+   "coteN": 34,
+   "marge": 2967,
+   "notes": "2019, 146 918 km. Estimation catalogue 2 500 €, prix probable au marteau 3 375 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « peugeot 208 », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contrôle émissions impossible, Amortisseur ARD fuite.",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle émissions impossible (compte environ 450 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 6 900 € ; ne dépasse pas 3 850 € au marteau.",
+   "flags": [
+    "Version société",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3850,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Amortisseur ARD fuite",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90344942.jpg"
+  },
+  {
    "id": 90266775,
    "tier": 5000,
    "title": "Opel Astra 1.6 Cdti 136 ch START/STOP Innovation",
@@ -1557,6 +1895,49 @@
    "feeFixed": 72,
    "rank": 15,
    "photo": "data/photos/90266775.jpg"
+  },
+  {
+   "id": 90348048,
+   "tier": 5000,
+   "title": "Ford C-Max 1.0 Ecoboost 125 Ss Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348048.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.6,
+    "ct": 8.0,
+    "meca": 6.5
+   },
+   "total": 3847,
+   "cote": 6990,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20c-max&regdate=2016-2018&mileage=112000-172000&fuel=1",
+   "coteN": 30,
+   "marge": 2653,
+   "notes": "2017, 142 891 km. Estimation catalogue 3 300 €, prix probable au marteau 3 300 €. Cote = médiane des prix demandés sur LeBonCoin (30 annonces « ford c-max », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contrôle émissions impossible, Orientation feu croisement D.",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle émissions impossible (compte environ 450 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3600,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Orientation feu croisement D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348048.jpg"
   },
   {
    "id": 90332124,
@@ -1610,6 +1991,53 @@
    "feeFixed": 72,
    "rank": 16,
    "photo": "data/photos/90332124.jpg"
+  },
+  {
+   "id": 90345519,
+   "tier": 5000,
+   "title": "Ford Ecosport 1.0 Ecoboost 125 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345519.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.8,
+    "ct": 7.5,
+    "meca": 6.5
+   },
+   "total": 3264,
+   "cote": 6200,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20ecosport&regdate=2015-2017&mileage=106000-166000&fuel=1",
+   "coteN": 35,
+   "marge": 2406,
+   "notes": "2016, 136 423 km. Estimation catalogue 2 000 €, prix probable au marteau 2 790 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « ford ecosport », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Support moteur gravement endommagé, Balai essuie-glace AVD, OBD anomalie antipollution (P0420) (mineure).",
+   "advice": "Le point à chiffrer avant d'enchérir : support moteur gravement endommagé (compte environ 450 € au garage). 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 5 700 € ; ne dépasse pas 3 200 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3200,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Support moteur gravement endommagé",
+     "level": 3
+    },
+    {
+     "label": "Balai essuie-glace AVD",
+     "level": 1
+    },
+    {
+     "label": "OBD anomalie antipollution (P0420) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345519.jpg"
   },
   {
    "id": 90331334,
@@ -1796,6 +2224,177 @@
    "feeFixed": 72,
    "rank": 20,
    "photo": "data/photos/90332192.jpg"
+  },
+  {
+   "id": 90348136,
+   "tier": 5000,
+   "title": "Ford Fiesta 1.0 Ecoboost 100 Ch Ss Bvm6 Trend",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348136.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.0,
+    "ct": 6.5,
+    "meca": 5.0
+   },
+   "total": 3928,
+   "cote": 7490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20fiesta&regdate=2017-2019&mileage=104000-164000&fuel=1",
+   "coteN": 34,
+   "marge": 2622,
+   "notes": "2018, 134 466 km. Estimation catalogue 3 100 €, prix probable au marteau 3 370 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « ford fiesta », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Timonerie direction AVG usure articulations, Contrôle émissions impossible, OBD anomalie antipollution (P0420) (mineure).",
+   "advice": "Le point à chiffrer avant d'enchérir : timonerie direction avg usure articulations et contrôle émissions impossible (compte environ 900 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 6 800 € ; ne dépasse pas 3 850 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3850,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Timonerie direction AVG usure articulations",
+     "level": 3
+    },
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "OBD anomalie antipollution (P0420) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348136.jpg"
+  },
+  {
+   "id": 90352381,
+   "tier": 5000,
+   "title": "Fiat 500C 1.2 69 Ch Lounge",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352381.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 6.4,
+    "ct": 3.7,
+    "meca": 8.0
+   },
+   "total": 4419,
+   "cote": 7990,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20500c&regdate=2015-2017&mileage=68000-128000&fuel=1",
+   "coteN": 35,
+   "marge": 2551,
+   "notes": "2016, 98 742 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « fiat 500c », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Pneus AV endommagés, Ressorts/stabilisateurs AV mal attachés, Amortisseurs AV mal fixés, Amortisseur AVD fuite, Échappement fuite/mal fixé, Ouvrant AR mal fixé.",
+   "advice": "Beaucoup de petits travaux (6 postes), prévois environ 900 € de pièces. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AV endommagés",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AV mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Amortisseurs AV mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur AVD fuite",
+     "level": 2
+    },
+    {
+     "label": "Échappement fuite/mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Ouvrant AR mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Plaque AR illisible",
+     "level": 1
+    },
+    {
+     "label": "Feu position ARD HS",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352381.jpg"
+  },
+  {
+   "id": 90348293,
+   "tier": 5000,
+   "title": "Fiat Panda 1.2 69 Ch Lounge",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348293.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 6.8,
+    "ct": 5.4,
+    "meca": 6.5
+   },
+   "total": 3413,
+   "cote": 6490,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20panda&regdate=2016-2018&mileage=80000-140000&fuel=1",
+   "coteN": 34,
+   "marge": 2207,
+   "notes": "2017, 110 050 km. Estimation catalogue 2 800 €, prix probable au marteau 2 920 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « fiat panda », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contrôle émissions impossible, Câble frein ARG endommagé, Pneus AR endommagés, Balai essuie-glace AR, Feux position AV HS, OBD anomalie antipollution (P0805) (mineure).",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle émissions impossible (compte environ 450 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 5 900 € ; ne dépasse pas 3 350 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 3350,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Câble frein ARG endommagé",
+     "level": 2
+    },
+    {
+     "label": "Pneus AR endommagés",
+     "level": 2
+    },
+    {
+     "label": "Balai essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feux position AV HS",
+     "level": 1
+    },
+    {
+     "label": "OBD anomalie antipollution (P0805) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348293.jpg"
   },
   {
    "id": 90302196,
@@ -2304,6 +2903,110 @@
    "photo": "data/photos/90331690.jpg"
   },
   {
+   "id": 90345654,
+   "tier": 7000,
+   "title": "Peugeot 308 Sw Bluehdi 130Ch Ss Bvm6 Active Business",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345654.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.5,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 5217,
+   "cote": 9995,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20308&regdate=2017-2019&mileage=92000-152000&fuel=2",
+   "coteN": 35,
+   "marge": 4738,
+   "notes": "2018, 122 382 km. Estimation catalogue 4 000 €, prix probable au marteau 4 498 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 308 », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Orientation feu croisement AVG.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Orientation feu croisement AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345654.jpg"
+  },
+  {
+   "id": 90345594,
+   "tier": 7000,
+   "title": "Hyundai I10 1.0 67 Eco Intuitive",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345594.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.1,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 5449,
+   "cote": 10000,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=hyundai%20i10&regdate=2019-2021&mileage=12000-72000&fuel=1",
+   "coteN": 35,
+   "marge": 4551,
+   "notes": "2020, 42 287 km. Estimation catalogue 4 700 €, prix probable au marteau 4 700 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « hyundai i10 », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 9 200 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345594.jpg"
+  },
+  {
+   "id": 90345300,
+   "tier": 7000,
+   "title": "Renault Zoe R90 Zen",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345300.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.3,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 12990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20zoe&regdate=2018-2020&mileage=9000-69000&fuel=4",
+   "coteN": 27,
+   "marge": 6054,
+   "notes": "2019, 39 510 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote = médiane des prix demandés sur LeBonCoin (27 annonces « renault zoe », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. Zoé : batterie achetée (indiqué dans l'annonce), mais pas de câble de charge : compte 150 à 250 €. Revente visée autour de 11 900 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345300.jpg"
+  },
+  {
    "id": 90331316,
    "tier": 7000,
    "title": "Renault Scénic IV dCi 95 Life",
@@ -2425,6 +3128,98 @@
    "photo": "data/photos/90331850.jpg"
   },
   {
+   "id": 90345856,
+   "tier": 7000,
+   "title": "Hyundai I20 1.2 84 Initia",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345856.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.0,
+    "ct": 8.4,
+    "meca": 8.0
+   },
+   "total": 5730,
+   "cote": 10990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=hyundai%20i20&regdate=2020-2022&mileage=90000-150000&fuel=1",
+   "coteN": 30,
+   "marge": 4960,
+   "notes": "2021, 120 395 km. Estimation catalogue 4 800 €, prix probable au marteau 4 946 €. Cote = médiane des prix demandés sur LeBonCoin (30 annonces « hyundai i20 », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Frein de stationnement course trop longue, Frein de stationnement efficacité insuffisante.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Frein de stationnement course trop longue",
+     "level": 2
+    },
+    {
+     "label": "Frein de stationnement efficacité insuffisante",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345856.jpg"
+  },
+  {
+   "id": 90345832,
+   "tier": 7000,
+   "title": "Peugeot 208 Bluehdi 100 Ss Bvm6 Premium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345832.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.1,
+    "ct": 7.7,
+    "meca": 8.0
+   },
+   "total": 5650,
+   "cote": 10836,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2021-2023&mileage=98000-158000&fuel=2",
+   "coteN": 34,
+   "marge": 4916,
+   "notes": "2022, 128 979 km. Estimation catalogue 4 000 €, prix probable au marteau 4 876 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « peugeot 208 », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Bras suspension AVD mal attaché, Rétroviseur G HS, Orientation feux croisement, Clignotant G glace.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 9 900 € ; ne dépasse pas 5 600 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5600,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bras suspension AVD mal attaché",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur G HS",
+     "level": 1
+    },
+    {
+     "label": "Orientation feux croisement",
+     "level": 1
+    },
+    {
+     "label": "Clignotant G glace",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345832.jpg"
+  },
+  {
    "id": 90267228,
    "tier": 7000,
    "title": "Renault Mégane IV Berline Blue dCi 95 Zen",
@@ -2464,6 +3259,73 @@
    "photo": "data/photos/90267228.jpg"
   },
   {
+   "id": 90348385,
+   "tier": 7000,
+   "title": "Ford Focus Sw 1.5 Ecoblue 120 Ss Bva8 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348385.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 6707,
+   "cote": 11450,
+   "decote": 41,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20focus&regdate=2018-2020&mileage=109000-169000&fuel=2",
+   "coteN": 33,
+   "marge": 4743,
+   "notes": "2019, 139 137 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « ford focus », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. Vérifie l'historique d'entretien et fais un essai à froid. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5950,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348385.jpg"
+  },
+  {
+   "id": 90348325,
+   "tier": 7000,
+   "title": "Citroen C3 Societe Bluehdi 100 Ss Bvm6 Feel Nav",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348325.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.8,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 5792,
+   "cote": 10380,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c3&regdate=2022-2024&mileage=28000-88000&fuel=2",
+   "coteN": 34,
+   "marge": 4588,
+   "notes": "2023, 58 484 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « citroen c3 », 2022 à 2024, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable, contrôle volontaire) : aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Le document est un contrôle volontaire, pas un vrai PV de CT : il faudra passer un CT complet avant de revendre. Revente visée autour de 9 500 € ; ne dépasse pas 5 400 € au marteau.",
+   "flags": [
+    "Version société",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5400,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348325.jpg"
+  },
+  {
    "id": 90331955,
    "tier": 7000,
    "title": "Renault Mégane IV Blue dCi 115",
@@ -2499,6 +3361,166 @@
    "feeFixed": 72,
    "rank": 8,
    "photo": "data/photos/90331955.jpg"
+  },
+  {
+   "id": 90345761,
+   "tier": 7000,
+   "title": "Ford Fiesta 1.0 Ecoboost 100 Ch Ss Bvm6 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345761.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.0,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 6593,
+   "cote": 10990,
+   "decote": 40,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20fiesta&regdate=2018-2020&mileage=47000-107000&fuel=1",
+   "coteN": 34,
+   "marge": 4397,
+   "notes": "2019, 77 235 km. Estimation catalogue 5 700 €, prix probable au marteau 5 700 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « ford fiesta », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345761.jpg"
+  },
+  {
+   "id": 90345545,
+   "tier": 7000,
+   "title": "Fiat Panda 1.0 70 Ch Hybride Bsg S/S City",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345545.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.1,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 6364,
+   "cote": 10790,
+   "decote": 41,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20panda&regdate=2021-2023&mileage=4000-64000&fuel=6",
+   "coteN": 35,
+   "marge": 4386,
+   "notes": "2022, 34 156 km. Estimation catalogue 5 500 €, prix probable au marteau 5 500 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « fiat panda », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Orientation feux croisement.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 9 900 € ; ne dépasse pas 5 600 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5600,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Orientation feux croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345545.jpg"
+  },
+  {
+   "id": 90351979,
+   "tier": 7000,
+   "title": "Renault Clio Tce 90 Energy Business",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90351979.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.4,
+    "ct": 8.4,
+    "meca": 8.0
+   },
+   "total": 5220,
+   "cote": 9490,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2017-2019&mileage=87000-147000&fuel=1",
+   "coteN": 33,
+   "marge": 3970,
+   "notes": "2018, 117 494 km. Estimation catalogue 4 500 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « renault clio », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Jante ARD déformée, Ressorts/stabilisateurs AV mal attachés.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 8 700 € ; ne dépasse pas 4 900 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4900,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Jante ARD déformée",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AV mal attachés",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90351979.jpg"
+  },
+  {
+   "id": 90352950,
+   "tier": 7000,
+   "title": "Renault Scenic Tce 140 Energy Limited",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352950.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 7.9,
+    "meca": 8.0
+   },
+   "total": 6939,
+   "cote": 13340,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20scenic&regdate=2018-2020&mileage=88000-148000&fuel=1",
+   "coteN": 16,
+   "marge": 6061,
+   "notes": "2019, 118 633 km. Estimation catalogue 5 600 €, prix probable au marteau 6 003 €. Cote = médiane des prix demandés sur LeBonCoin (16 annonces « renault scenic », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Pare-chocs AVG/ARG mal fixés, Garde-boue AVG risque de chute, Phare AVD HS.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 12 200 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-chocs AVG/ARG mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Garde-boue AVG risque de chute",
+     "level": 2
+    },
+    {
+     "label": "Phare AVD HS",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352950.jpg"
   },
   {
    "id": 90267424,
@@ -2558,6 +3580,178 @@
    "rank": 9
   },
   {
+   "id": 90352820,
+   "tier": 7000,
+   "title": "Ford Kuga 1.5 Tdci 120 Ss 4X2 Bvm6 Titanium Business",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352820.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.1,
+    "ct": 7.9,
+    "meca": 8.0
+   },
+   "total": 6822,
+   "cote": 11990,
+   "decote": 43,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20kuga&regdate=2018-2020&mileage=125000-185000&fuel=2",
+   "coteN": 35,
+   "marge": 4828,
+   "notes": "2019, 155 190 km. Estimation catalogue 5 900 €, prix probable au marteau 5 900 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « ford kuga », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Pneus AR endommagés, Rotules suspension AV usure excessive, Clignotant D glace.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AR endommagés",
+     "level": 2
+    },
+    {
+     "label": "Rotules suspension AV usure excessive",
+     "level": 2
+    },
+    {
+     "label": "Clignotant D glace",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352820.jpg"
+  },
+  {
+   "id": 90346146,
+   "tier": 7000,
+   "title": "Volkswagen Polo 1.0 Tsi 95 Ss Bvm5 Confortline",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90346146.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.0,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 6707,
+   "cote": 11490,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=volkswagen%20polo&regdate=2017-2019&mileage=108000-168000&fuel=1",
+   "coteN": 33,
+   "marge": 4593,
+   "notes": "2018, 138 334 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « volkswagen polo », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Déformation mineure longeron G (mineure), Orientation feu croisement D.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5950,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Déformation mineure longeron G (mineure)",
+     "level": 2
+    },
+    {
+     "label": "Orientation feu croisement D",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90346146.jpg"
+  },
+  {
+   "id": 90348356,
+   "tier": 7000,
+   "title": "Citroen C3 Bluehdi 100 Ss Bvm6 Feel",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348356.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 8.2,
+    "meca": 8.0
+   },
+   "total": 5220,
+   "cote": 9990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c3&regdate=2020-2022&mileage=45000-105000&fuel=2",
+   "coteN": 29,
+   "marge": 4540,
+   "notes": "2021, 75 335 km. Estimation catalogue 4 500 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (29 annonces « citroen c3 », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Déformation mineure longeron AR (mineure), Orientation feux croisement, OBD connexion impossible (mineure).",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Déformation mineure longeron AR (mineure)",
+     "level": 2
+    },
+    {
+     "label": "Orientation feux croisement",
+     "level": 1
+    },
+    {
+     "label": "OBD connexion impossible (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348356.jpg"
+  },
+  {
+   "id": 90345700,
+   "tier": 7000,
+   "title": "Dacia Sandero Sce 65 Confort",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345700.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.1,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 6364,
+   "cote": 10990,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20sandero&regdate=2020-2022&mileage=43000-103000&fuel=1",
+   "coteN": 19,
+   "marge": 4476,
+   "notes": "2021, 73 709 km. Estimation catalogue 5 500 €, prix probable au marteau 5 500 €. Cote = médiane des prix demandés sur LeBonCoin (19 annonces « dacia sandero », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : Déformation mineure longeron G (mineure).",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Déformation mineure longeron G (mineure)",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345700.jpg"
+  },
+  {
    "id": 90331708,
    "tier": 7000,
    "title": "Citroën C3 Société BlueHDi 100 Feel Nav",
@@ -2599,6 +3793,218 @@
    "feeFixed": 72,
    "rank": 10,
    "photo": "data/photos/90331708.jpg"
+  },
+  {
+   "id": 90352860,
+   "tier": 7000,
+   "title": "Ford Fiesta 1.1 75 Ch Bvm5 Cool Connect",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352860.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.6,
+    "ct": 7.1,
+    "meca": 8.0
+   },
+   "total": 5217,
+   "cote": 9995,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20fiesta&regdate=2020-2022&mileage=65000-125000&fuel=1",
+   "coteN": 33,
+   "marge": 4288,
+   "notes": "2021, 95 655 km. Estimation catalogue 4 400 €, prix probable au marteau 4 498 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « ford fiesta », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Jante AVD déformée, Amortisseur AVG fuite, Boucle ceinture ARD, Feu position ARG glace.",
+   "advice": "Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Jante AVD déformée",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur AVG fuite",
+     "level": 2
+    },
+    {
+     "label": "Boucle ceinture ARD",
+     "level": 2
+    },
+    {
+     "label": "Feu position ARG glace",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352860.jpg"
+  },
+  {
+   "id": 90345034,
+   "tier": 7000,
+   "title": "Dacia Sandero Sce 75 Essentiel",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345034.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.3,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 5792,
+   "cote": 9990,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20sandero&regdate=2019-2021&mileage=27000-87000&fuel=1",
+   "coteN": 15,
+   "marge": 4158,
+   "notes": "2020, 57 533 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (15 annonces « dacia sandero », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Plaquettes AV usure excessive.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Plaquettes AV usure excessive",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345034.jpg"
+  },
+  {
+   "id": 90346001,
+   "tier": 7000,
+   "title": "Citroen C4 Cactus Bluehdi 100 Feel",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90346001.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.6,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 5220,
+   "cote": 9490,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c4&regdate=2015-2017&mileage=83000-143000&fuel=2",
+   "coteN": 13,
+   "marge": 4080,
+   "notes": "2016, 113 650 km. Estimation catalogue 4 500 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (13 annonces « citroen c4 », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Réglage siège conducteur HS, Plaques non conformes.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 8 700 € ; ne dépasse pas 4 900 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 4900,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Réglage siège conducteur HS",
+     "level": 2
+    },
+    {
+     "label": "Plaques non conformes",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90346001.jpg"
+  },
+  {
+   "id": 90345910,
+   "tier": 7000,
+   "title": "Fiat 500X 1.4 Multiair 140 Ch Dct Lounge",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345910.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.0,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 5792,
+   "cote": 9990,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20500x&regdate=2017-2019&mileage=76000-136000&fuel=1",
+   "coteN": 34,
+   "marge": 4008,
+   "notes": "2018, 106 426 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « fiat 500x », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Capuchon timonerie direction D, OBD anomalie antipollution (P0236) (mineure).",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Boîte auto",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Capuchon timonerie direction D",
+     "level": 2
+    },
+    {
+     "label": "OBD anomalie antipollution (P0236) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345910.jpg"
+  },
+  {
+   "id": 90345998,
+   "tier": 7000,
+   "title": "Ford Ecosport 1.0 Ecoboost 125 Bvm6 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345998.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.7,
+    "ct": 8.5,
+    "meca": 6.5
+   },
+   "total": 5563,
+   "cote": 9790,
+   "decote": 43,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20ecosport&regdate=2017-2019&mileage=50000-110000&fuel=1",
+   "coteN": 35,
+   "marge": 3777,
+   "notes": "2018, 80 137 km. Estimation catalogue 4 800 €, prix probable au marteau 4 800 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « ford ecosport », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Fuite de liquide AV.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide av (compte environ 450 € au garage). Fuite de liquide à l'avant : regarde d'où elle vient (huile, refroidissement, direction) avant d'enchérir haut. 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 9 000 € ; ne dépasse pas 5 050 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345998.jpg"
   },
   {
    "id": 90266900,
@@ -2655,6 +4061,44 @@
    "feeFixed": 72,
    "rank": 11,
    "photo": "data/photos/90266900.jpg"
+  },
+  {
+   "id": 90345714,
+   "tier": 7000,
+   "title": "Opel Cascada 1.4 Turbo 140 Ch Start/Stop Cosmo",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345714.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 8,
+    "marge": 8.8,
+    "ct": 8.5,
+    "meca": 6.5
+   },
+   "total": 6250,
+   "cote": 12000,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20cascada&regdate=2014-2016&mileage=71000-131000&fuel=1",
+   "coteN": 11,
+   "marge": 5300,
+   "notes": "2015, 101 260 km. Estimation catalogue 4 700 €, prix probable au marteau 5 400 €. Cote = médiane des prix demandés sur LeBonCoin (11 annonces « opel cascada », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Fuite de liquide AV.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide av (compte environ 450 € au garage). Fuite de liquide à l'avant : regarde d'où elle vient (huile, refroidissement, direction) avant d'enchérir haut. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345714.jpg"
   },
   {
    "id": 90331772,
@@ -2773,6 +4217,196 @@
    "photo": "data/photos/90316007.jpg",
    "new": "19h45",
    "rank": 14
+  },
+  {
+   "id": 90345224,
+   "tier": 7000,
+   "title": "Renault Clio E-Tech 140",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345224.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 5477,
+   "cote": 10500,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2020-2022&mileage=123000-183000&fuel=6",
+   "coteN": 34,
+   "marge": 4383,
+   "notes": "2021, 153 749 km. Estimation catalogue 4 000 €, prix probable au marteau 4 725 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault clio », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Roulement roue ARD bloqué, Étrier frein ARD défectueux, Essuie-glace AV inopérant.",
+   "advice": "Le point à chiffrer avant d'enchérir : roulement roue ard bloqué (compte environ 450 € au garage). Vérifie l'historique d'entretien et fais un essai à froid. Revente visée autour de 9 600 € ; ne dépasse pas 5 450 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5450,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Roulement roue ARD bloqué",
+     "level": 3
+    },
+    {
+     "label": "Étrier frein ARD défectueux",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace AV inopérant",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345224.jpg"
+  },
+  {
+   "id": 90348055,
+   "tier": 7000,
+   "title": "Renault Talisman Tce 150 Energy Edc Business",
+   "url": "https://www.interencheres.com/vehicules/x-694946/lot-90348055.html",
+   "city": "Alcopa Auction Lyon, Saint-Priest",
+   "saleAt": "2026-12-10T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.5,
+    "ct": 6.3,
+    "meca": 8.0
+   },
+   "total": 6478,
+   "cote": 11390,
+   "decote": 43,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20talisman&regdate=2016-2018&mileage=122000-182000&fuel=1",
+   "coteN": 30,
+   "marge": 4272,
+   "notes": "2017, 152 224 km. Estimation catalogue 5 600 €, prix probable au marteau 5 600 €. Cote = médiane des prix demandés sur LeBonCoin (30 annonces « renault talisman », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Pneus AV témoin d'usure atteint, Ressort/stabilisateur AVD mal attaché, Amortisseur ARG fuite, Pare-chocs AV mal fixé, Feu position AVG glace.",
+   "advice": "Beaucoup de petits travaux (4 postes), prévois environ 600 € de pièces. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 10 400 € ; ne dépasse pas 5 900 € au marteau.",
+   "flags": [
+    "Boîte auto",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5900,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AV témoin d'usure atteint",
+     "level": 2
+    },
+    {
+     "label": "Ressort/stabilisateur AVD mal attaché",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur ARG fuite",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AV mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Feu position AVG glace",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90348055.jpg"
+  },
+  {
+   "id": 90345797,
+   "tier": 7000,
+   "title": "Peugeot 3008 1.6 Bluehdi 120Ch Ss Bvm6 Allure",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345797.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 7.7,
+    "ct": 8.0,
+    "meca": 6.0
+   },
+   "total": 6250,
+   "cote": 10990,
+   "decote": 43,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%203008&regdate=2016-2018&mileage=161000-221000&fuel=2",
+   "coteN": 34,
+   "marge": 4250,
+   "notes": "2017, 191 606 km. Estimation catalogue 5 400 €, prix probable au marteau 5 400 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « peugeot 3008 », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Fuite de liquide AV, Orientation feu croisement AVD.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide av (compte environ 450 € au garage). Fuite de liquide à l'avant : regarde d'où elle vient (huile, refroidissement, direction) avant d'enchérir haut. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Orientation feu croisement AVD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345797.jpg"
+  },
+  {
+   "id": 90345667,
+   "tier": 7000,
+   "title": "Ford Focus 1.0 Ecoboost 125 Ss Bva8 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345667.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.2,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 6707,
+   "cote": 11490,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20focus&regdate=2018-2020&mileage=73000-133000&fuel=1",
+   "coteN": 33,
+   "marge": 4143,
+   "notes": "2019, 103 807 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « ford focus », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Fuite de liquide AV, Pneus AR endommagés, Plaquettes AR usure excessive.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide av (compte environ 450 € au garage). Fuite de liquide à l'avant : regarde d'où elle vient (huile, refroidissement, direction) avant d'enchérir haut. 1.0 EcoBoost : courroie de distribution dans l'huile et refroidissement à surveiller, demande l'historique d'entretien ; c'est un moteur à risque comme le PureTech. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [
+    "EcoBoost à surveiller",
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 5950,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Pneus AR endommagés",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AR usure excessive",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345667.jpg"
   },
   {
    "id": 90331901,
@@ -2930,6 +4564,110 @@
    "photo": "data/photos/90266942.jpg",
    "new": "19h45",
    "rank": 17
+  },
+  {
+   "id": 90345443,
+   "tier": 7000,
+   "title": "Hyundai Kona 1.0 T-Gdi 120 Creative",
+   "url": "https://www.interencheres.com/vehicules/x-696060/lot-90345443.html",
+   "city": "Alcopa Auction Rennes, La Mézière",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.9,
+    "ct": 5.7,
+    "meca": 5.0
+   },
+   "total": 6764,
+   "cote": 13000,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=hyundai%20kona&regdate=2019-2021&mileage=43000-103000&fuel=1",
+   "coteN": 34,
+   "marge": 5146,
+   "notes": "2020, 73 325 km. Estimation catalogue 5 500 €, prix probable au marteau 5 850 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « hyundai kona », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : OBD dysfonctionnement important, Contrôle émissions impossible, Pare-chocs AR mal fixé, Clignotant ARD glace défectueuse.",
+   "advice": "Le point à chiffrer avant d'enchérir : obd dysfonctionnement important et contrôle émissions impossible (compte environ 900 € au garage). Contrôle des émissions impossible : souvent un moteur pas assez chaud ou un voyant ; fais un diagnostic OBD avant la contre-visite. Petit essence turbo : vérifie l'entretien et la consommation d'huile. Revente visée autour de 11 900 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "OBD dysfonctionnement important",
+     "level": 3
+    },
+    {
+     "label": "Contrôle émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AR mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Clignotant ARD glace défectueuse",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90345443.jpg"
+  },
+  {
+   "id": 90352899,
+   "tier": 7000,
+   "title": "Renault Scenic Blue Dci 120 Life",
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352899.html",
+   "city": "Alcopa Auction Marseille, Vitrolles",
+   "saleAt": "2026-12-11T10:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.6,
+    "ct": 6.2,
+    "meca": 6.5
+   },
+   "total": 6707,
+   "cote": 11990,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20scenic&regdate=2018-2020&mileage=84000-144000&fuel=2",
+   "coteN": 16,
+   "marge": 4563,
+   "notes": "2019, 114 091 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote = médiane des prix demandés sur LeBonCoin (16 annonces « renault scenic », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Fuite de liquide AV, Pare-chocs AV mal fixé, Rétroviseur G HS, Orientation feu croisement D, OBD anomalie antipollution (P208A) (mineure).",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide av (compte environ 450 € au garage). Fuite de liquide à l'avant : regarde d'où elle vient (huile, refroidissement, direction) avant d'enchérir haut. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Nouvelle (18 h 37)"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AV mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur G HS",
+     "level": 1
+    },
+    {
+     "label": "Orientation feu croisement D",
+     "level": 1
+    },
+    {
+     "label": "OBD anomalie antipollution (P208A) (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.14400000000000002,
+   "feeFixed": 72,
+   "photo": "data/photos/90352899.jpg"
   },
   {
    "id": 90331298,
