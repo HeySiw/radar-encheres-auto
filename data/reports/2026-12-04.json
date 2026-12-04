@@ -1,0 +1,3265 @@
+{
+ "date": "2026-12-04",
+ "scanned": 822,
+ "kept": 67,
+ "note": "822 lots scannés sur toutes les ventes des 7 prochains jours (42 nouvelles voitures retenues + 25 d'hier pas encore vendues). 17 voitures à 3 000 € max, 27 à 5 000 €, 23 à 7 000 €. Cote = médiane des prix demandés sur LeBonCoin (même modèle, année ±1, ±30 000 km) : le lien sous chaque cote ouvre la recherche exacte. Ce sont des prix d'annonce, pas des prix de vente. Total = prix probable (estimation basse ou 45 % de la cote, + frais). 49 CT lus aujourd'hui (PV complets). Calibration sur 31 ventes d'hier : le marteau tombe en moyenne à ton enchère max + 2 €. Rien n'a été enchéri.",
+ "cars": [
+  {
+   "id": 90266896,
+   "tier": 3000,
+   "title": "Renault Twingo II 1.2 Lev 16V 75 ECO2 Walkman Limited EDIT…",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266896.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.3,
+    "ct": 7.7,
+    "meca": 8.0
+   },
+   "total": 2932,
+   "cote": 5490,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20twingo&regdate=2012-2014&mileage=63881-123881",
+   "coteN": 35,
+   "marge": 2288,
+   "notes": "2013, 93 881 km. Estimation catalogue 2 500 €, prix probable au marteau 2 500 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault twingo », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Déformation mineure longeron/traverse G, corrosion châssis AV, AVG, AVD, corrosion berceau AVG+AVD. Panneaux des 4 coins. Disques AV légèrement usés. Émissions mesurées et conformes.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 5 000 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Ressort/stabilisateur AVG+AVD endommagé",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
+     "level": 1
+    },
+    {
+     "label": "Feu de croisement AVD mal orienté",
+     "level": 1
+    },
+    {
+     "label": "Feux de position AVG+AVD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90266896.jpg"
+  },
+  {
+   "id": 90266866,
+   "tier": 3000,
+   "title": "Toyota Verso 126 D-4D 5PL Fap Skyview",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266866.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 6,
+    "marge": 8.1,
+    "ct": 7.9,
+    "meca": 6.5
+   },
+   "total": 2697,
+   "cote": 5100,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=toyota%20verso%20d-4d&regdate=2011-2013&mileage=212006-272006",
+   "coteN": 26,
+   "marge": 2063,
+   "notes": "2012, 242 006 km. Estimation catalogue 1 000 €, prix probable au marteau 2 295 €. Cote = médiane des prix demandés sur LeBonCoin (26 annonces « toyota verso d-4d », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Panneaux G, D, ARD, portes AVD, ARD, AVG. Silentblocs et protections d'amortisseurs AV, usure anormale pneus AV. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Revente visée autour de 4 600 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2550,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Ressort/stabilisateur AVD endommagé",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 2,
+   "photo": "data/photos/90266866.jpg"
+  },
+  {
+   "id": 90331931,
+   "tier": 3000,
+   "title": "Renault Clio III dCi 75 Business",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331931.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 6,
+    "marge": 7.9,
+    "ct": 7.7,
+    "meca": 6.5
+   },
+   "total": 2017,
+   "cote": 3790,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2011-2013&mileage=174690-234690&fuel=2",
+   "coteN": 21,
+   "marge": 1503,
+   "notes": "2012, 204 690 km, diesel, boîte manuelle. Estimation catalogue 1 500 €, prix probable au marteau 1 700 €. Cote = médiane des prix demandés sur LeBonCoin (21 annonces « renault clio », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : frein à main, feux.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 3 400 € ; ne dépasse pas 1 900 € au marteau.",
+   "flags": [],
+   "maxBid": 1900,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Frein de stationnement",
+     "level": 2
+    },
+    {
+     "label": "Projecteur",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Antibrouillard",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90331931.jpg"
+  },
+  {
+   "id": 90267548,
+   "tier": 3000,
+   "title": "Nissan Micra 1.2 80 Connect Edition Cvt",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267548.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 8,
+    "marge": 6.1,
+    "ct": 5.6,
+    "meca": 6.5
+   },
+   "total": 2955,
+   "cote": 5600,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=nissan%20micra&regdate=2010-2012&mileage=30482-90482",
+   "coteN": 22,
+   "marge": 1705,
+   "notes": "2011, 60 482 km. Estimation catalogue 2 000 €, prix probable au marteau 2 520 €. Cote = médiane des prix demandés sur LeBonCoin (22 annonces « nissan micra », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Châssis : déformation mineure longeron/traverse D, corrosion ARD, ARG, D, corrosion berceau AV. Panneaux AVG, ARG, ARD et portes AVD, ARD abîmés.",
+   "advice": "Le point à chiffrer avant d'enchérir : émissions non contrôlables (compte environ 450 € au garage). Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 5 100 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Fluctuation du freinage ARG+ARD",
+     "level": 2
+    },
+    {
+     "label": "Roulements de roue ARG+ARD serrés/bloqués",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR mal fixé/endommagé",
+     "level": 2
+    },
+    {
+     "label": "Plaque AV non conforme",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90267548.jpg"
+  },
+  {
+   "id": 90266800,
+   "tier": 3000,
+   "title": "Renault Clio III dCi 90 ECO2 Nightday",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266800.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 7,
+    "marge": 6.8,
+    "ct": 6.1,
+    "meca": 6.5
+   },
+   "total": 2383,
+   "cote": 4490,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio%20dci&regdate=2010-2012&mileage=171439-231439",
+   "coteN": 35,
+   "marge": 1537,
+   "notes": "2011, 201 439 km. Estimation catalogue 600 €, prix probable au marteau 2 020 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault clio dci », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Panneau ARD, portes ARG, AVG, AVD, rétroviseurs. Disques AV légèrement usés. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 4 100 € ; ne dépasse pas 2 300 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-brise fissuré/décoloré dans la zone de vision",
+     "level": 2
+    },
+    {
+     "label": "Pneus ARG+ARD au témoin d'usure",
+     "level": 2
+    },
+    {
+     "label": "Boucle de ceinture C",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AVG+AVD",
+     "level": 1
+    },
+    {
+     "label": "Essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 5,
+   "photo": "data/photos/90266800.jpg"
+  },
+  {
+   "id": 90331918,
+   "tier": 3000,
+   "title": "Citroën Grand C4 Picasso HDi 110 Rossignol",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331918.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 8,
+    "marge": 5.5,
+    "ct": 5.1,
+    "meca": 6.0
+   },
+   "total": 2646,
+   "cote": 4990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20grand%20c4%20picasso&regdate=2011-2013&mileage=131625-191625&fuel=2",
+   "coteN": 35,
+   "marge": 1364,
+   "notes": "2012, 161 625 km, diesel, boîte manuelle. Estimation catalogue 1 800 €, prix probable au marteau 2 250 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « citroen grand c4 picasso », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : frein de parking électrique, suspension arrière.",
+   "advice": "Le point à chiffrer avant d'enchérir : frein de parking électrique (2 défauts) (compte environ 450 € au garage). 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Annonce : sans roue de secours. Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Frein de parking électrique (2 défauts)",
+     "level": 3
+    },
+    {
+     "label": "Ressorts arrière",
+     "level": 2
+    },
+    {
+     "label": "Amortisseurs arrière",
+     "level": 2
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Feu stop",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90331918.jpg"
+  },
+  {
+   "id": 90331863,
+   "tier": 3000,
+   "title": "Citroën DS3 HDi 110 Sport Chic",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331863.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 7,
+    "marge": 5.8,
+    "ct": 6.9,
+    "meca": 5.0
+   },
+   "total": 2303,
+   "cote": 4290,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20ds3&regdate=2010-2012&mileage=193671-253671&fuel=2",
+   "coteN": 35,
+   "marge": 1237,
+   "notes": "2011, 223 671 km, diesel, boîte manuelle. Estimation catalogue 1 000 €, prix probable au marteau 1 950 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « citroen ds3 », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : pare-brise, pneus, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide avant (compte environ 450 € au garage). 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Revente visée autour de 3 900 € ; ne dépasse pas 2 200 € au marteau.",
+   "flags": [],
+   "maxBid": 2200,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Pare-brise",
+     "level": 2
+    },
+    {
+     "label": "Pneus",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
+   "photo": "data/photos/90331863.jpg"
+  },
+  {
+   "id": 90266853,
+   "tier": 3000,
+   "title": "Opel Corsa 1.4 Turbo 100 ch START/STOP Active",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266853.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 9,
+    "marge": 4.5,
+    "ct": 6.2,
+    "meca": 4.5
+   },
+   "total": 2818,
+   "cote": 4990,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20corsa&regdate=2015-2017&mileage=148440-208440",
+   "coteN": 33,
+   "marge": 1122,
+   "notes": "2016, 178 440 km. Estimation catalogue 2 400 €, prix probable au marteau 2 400 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « opel corsa », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Panneaux ARD, ARG, porte ARD. Pression des pneus à voir aux 4 roues, usure anormale pneus AR, dissymétrie suspension AR 32 %.",
+   "advice": "Le point à chiffrer avant d'enchérir : amortisseurs ard+avg endommagés/fuite et émissions non contrôlables (compte environ 900 € au garage). Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Amortisseurs ARD+AVG endommagés/fuite",
+     "level": 3
+    },
+    {
+     "label": "Émissions non contrôlables",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 8,
+   "photo": "data/photos/90266853.jpg"
+  },
+  {
+   "id": 90331928,
+   "tier": 3000,
+   "title": "Renault Scénic III dCi 130 15th",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331928.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 7,
+    "marge": 5.8,
+    "ct": 6.7,
+    "meca": 5.0
+   },
+   "total": 2017,
+   "cote": 3790,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20scenic&regdate=2010-2012&mileage=186283-246283&fuel=2",
+   "coteN": 34,
+   "marge": 1093,
+   "notes": "2011, 216 283 km, diesel, boîte manuelle. Estimation catalogue 1 000 €, prix probable au marteau 1 700 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault scenic », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : opacité trop élevée, bras.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité au-delà de la limite (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : toit ouvrant défaillant. Revente visée autour de 3 400 € ; ne dépasse pas 1 900 € au marteau.",
+   "flags": [],
+   "maxBid": 1900,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité au-delà de la limite",
+     "level": 3
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 9,
+   "photo": "data/photos/90331928.jpg"
+  },
+  {
+   "id": 90332208,
+   "tier": 3000,
+   "title": "Ford Ka 1.2 69 Titanium",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332208.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 9,
+    "marge": 4.0,
+    "ct": 6.2,
+    "meca": 5.0
+   },
+   "total": 2074,
+   "cote": 3900,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=ford%20ka&regdate=2009-2011&mileage=60085-120085&fuel=1",
+   "coteN": 35,
+   "marge": 776,
+   "notes": "2010, 90 085 km, essence, boîte manuelle. Estimation catalogue 1 600 €, prix probable au marteau 1 750 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « ford ka », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : frein à main, sonde lambda, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : sonde lambda hors tolérance et fuite de liquide avant (compte environ 900 € au garage). Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Annonce : centralisation à contrôler. Revente visée autour de 3 500 € ; ne dépasse pas 2 000 € au marteau.",
+   "flags": [],
+   "maxBid": 2000,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Sonde lambda hors tolérance",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Frein de stationnement (3 défauts)",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90332208.jpg"
+  },
+  {
+   "id": 90266788,
+   "tier": 3000,
+   "title": "Citroen C4 HDi 90 Live",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266788.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 7,
+    "marge": 5.5,
+    "ct": 5.5,
+    "meca": 3.5
+   },
+   "total": 2749,
+   "cote": 5200,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citro%C3%ABn%20c4%20hdi&regdate=2014-2016&mileage=213372-273372",
+   "coteN": 34,
+   "marge": 1431,
+   "notes": "2015, 243 372 km. Estimation catalogue 1 000 €, prix probable au marteau 2 340 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « citroën c4 hdi », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Carrosserie : panneaux ARG+ARD, portes ARD+AVG, ouvrant AR détérioré. Châssis : rien signalé. Autres mineures : disques/tambours aux 4 roues, silentblocs aux 4 coins, antibrouillard AVD. Km précédents cohérents : 231 443",
+   "advice": "Le point à chiffrer avant d'enchérir : contrôle des émissions impossible et fuite excessive de liquide av (compte environ 900 € au garage). Revente visée autour de 4 700 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Contrôle des émissions impossible",
+     "level": 3
+    },
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Plaques AV+AR (inscription manquante ou illisible)",
+     "level": 1
+    },
+    {
+     "label": "Balai d'essuie-glace AR",
+     "level": 1
+    },
+    {
+     "label": "Éclairage plaque AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90266788.jpg"
+  },
+  {
+   "id": 90332051,
+   "tier": 3000,
+   "title": "Alfa Romeo MiTo 1.6 JTDm 120",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332051.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 6,
+    "marge": 5.0,
+    "ct": 6.2,
+    "meca": 5.0
+   },
+   "total": 2703,
+   "cote": 4990,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=alfa%20romeo%20mito&regdate=2013-2015&mileage=123336-183336&fuel=2",
+   "coteN": 19,
+   "marge": 1237,
+   "notes": "2014, 153 336 km, diesel, boîte manuelle. Estimation catalogue 2 300 €, prix probable au marteau 2 300 €. Cote = médiane des prix demandés sur LeBonCoin (19 annonces « alfa romeo mito », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : jeu de direction, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : jeu dans la timonerie de direction et opacité non mesurable au ct (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Diesel : regarde fumées et ralenti, vérifie l'embrayage et le volant moteur (claquements au ralenti). Marque premium ou moins courante : la revente peut prendre un peu plus de temps. Annonce : pommeau manquant, coffre bloqué. Revente visée autour de 4 500 € ; ne dépasse pas 2 550 € au marteau.",
+   "flags": [],
+   "maxBid": 2550,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Jeu dans la timonerie de direction",
+     "level": 3
+    },
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Soufflet de direction",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90332051.jpg"
+  },
+  {
+   "id": 90332052,
+   "tier": 3000,
+   "title": "Mercedes Classe B 180 CDI Sport",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332052.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 6,
+    "marge": 4.8,
+    "ct": 6.0,
+    "meca": 4.5
+   },
+   "total": 2703,
+   "cote": 4850,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=mercedes%20classe%20b&regdate=2009-2011&mileage=150430-210430&fuel=2",
+   "coteN": 34,
+   "marge": 1167,
+   "notes": "2010, 180 430 km, diesel, boîte manuelle. Estimation catalogue 2 300 €, prix probable au marteau 2 300 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « mercedes classe b », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : rotule de direction, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : rotule de direction et opacité non mesurable au ct (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Diesel : regarde fumées et ralenti, vérifie l'embrayage et le volant moteur (claquements au ralenti). Marque premium ou moins courante : la revente peut prendre un peu plus de temps. Annonce : batterie défaillante. Revente visée autour de 4 400 € ; ne dépasse pas 2 500 € au marteau.",
+   "flags": [],
+   "maxBid": 2500,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Rotule de direction",
+     "level": 3
+    },
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Essuie-glace",
+     "level": 1
+    },
+    {
+     "label": "Clignotant",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 13,
+   "photo": "data/photos/90332052.jpg"
+  },
+  {
+   "id": 90332352,
+   "tier": 3000,
+   "title": "Peugeot 207 1.4 HDi 70",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332352.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 8,
+    "marge": 4.3,
+    "ct": 4.7,
+    "meca": 4.5
+   },
+   "total": 2360,
+   "cote": 4490,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20207&regdate=2009-2011&mileage=146859-206859&fuel=2",
+   "coteN": 35,
+   "marge": 960,
+   "notes": "2010, 176 859 km, diesel, boîte manuelle. Estimation catalogue 1 500 €, prix probable au marteau 2 000 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 207 », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : opacité, fuite avant, feux.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. 1.4 HDi : moteur simple et costaud, l'un des plus faciles à revendre. Annonce : sans roue de secours. Revente visée autour de 4 100 € ; ne dépasse pas 2 300 € au marteau.",
+   "flags": [],
+   "maxBid": 2300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs",
+     "level": 2
+    },
+    {
+     "label": "Projecteurs",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Code OBD P0087 (mineur)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 14,
+   "photo": "data/photos/90332352.jpg"
+  },
+  {
+   "id": 90331786,
+   "tier": 3000,
+   "title": "Renault Scénic III dCi 105",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331786.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 7,
+    "marge": 3.5,
+    "ct": 5.9,
+    "meca": 5.0
+   },
+   "total": 1559,
+   "cote": 2900,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20scenic&regdate=2009-2011&mileage=210889-270889&fuel=2",
+   "coteN": 35,
+   "marge": 511,
+   "notes": "2010, 240 889 km, diesel, boîte manuelle. Estimation catalogue 1 000 €, prix probable au marteau 1 300 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault scenic », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : ressort cassé, disques arrière, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : sans roue de secours. Revente visée autour de 2 600 € ; ne dépasse pas 1 450 € au marteau.",
+   "flags": [
+    "Marge serrée"
+   ],
+   "maxBid": 1450,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Disques arrière",
+     "level": 2
+    },
+    {
+     "label": "Ressort cassé",
+     "level": 2
+    },
+    {
+     "label": "Plaque d'immatriculation",
+     "level": 1
+    },
+    {
+     "label": "Feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90331786.jpg"
+  },
+  {
+   "id": 90331306,
+   "tier": 3000,
+   "title": "Citroën C4 HDi 90 Confort",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331306.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 4.5,
+   "sub": {
+    "reve": 6,
+    "marge": 3.3,
+    "ct": 4.2,
+    "meca": 3.5
+   },
+   "total": 2131,
+   "cote": 3990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c4&regdate=2010-2012&mileage=178511-238511&fuel=2",
+   "coteN": 16,
+   "marge": 649,
+   "notes": "2011, 208 511 km, diesel, boîte manuelle. Estimation catalogue 1 000 €, prix probable au marteau 1 800 €. Cote = médiane des prix demandés sur LeBonCoin (16 annonces « citroen c4 », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : feux, bras, opacité, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Annonce : batterie défaillante. Revente visée autour de 3 600 € ; ne dépasse pas 2 050 € au marteau.",
+   "flags": [],
+   "maxBid": 2050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Plaque d'immatriculation",
+     "level": 1
+    },
+    {
+     "label": "Rétroviseur",
+     "level": 1
+    },
+    {
+     "label": "Projecteurs",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 16,
+   "photo": "data/photos/90331306.jpg"
+  },
+  {
+   "id": 90331903,
+   "tier": 3000,
+   "title": "Opel Astra 1.7 CDTI 125",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331903.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 4.0,
+   "sub": {
+    "reve": 8,
+    "marge": 1.1,
+    "ct": 2.0,
+    "meca": 4.5
+   },
+   "total": 2246,
+   "cote": 4200,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20astra&regdate=2010-2012&mileage=144886-204886&fuel=2",
+   "coteN": 34,
+   "marge": 224,
+   "notes": "2011, 174 886 km, diesel, boîte manuelle. Estimation catalogue 1 000 €, prix probable au marteau 1 900 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « opel astra », 2010 à 2012, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite chargée : ressorts, bras, échappement, opacité, fuite.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. Diesel : regarde fumées et ralenti, vérifie l'embrayage et le volant moteur (claquements au ralenti). Revente visée autour de 3 800 € ; ne dépasse pas 2 150 € au marteau.",
+   "flags": [
+    "Marge serrée"
+   ],
+   "maxBid": 2150,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Ressorts",
+     "level": 2
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs",
+     "level": 2
+    },
+    {
+     "label": "Soufflet de transmission",
+     "level": 2
+    },
+    {
+     "label": "Échappement bruyant",
+     "level": 2
+    },
+    {
+     "label": "Ampoule",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 17,
+   "photo": "data/photos/90331903.jpg"
+  },
+  {
+   "id": 90331946,
+   "tier": 5000,
+   "title": "Renault Clio V Société Blue dCi 85",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331946.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.5,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 4762,
+   "cote": 9140,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2019-2021&mileage=128357-188357&fuel=2",
+   "coteN": 29,
+   "marge": 4338,
+   "notes": "2020, 158 357 km, diesel, boîte manuelle. Estimation catalogue 2 400 €, prix probable au marteau 4 100 €. Cote = médiane des prix demandés sur LeBonCoin (29 annonces « renault clio », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : CT favorable, disques un peu usés.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Annonce : sans roue de secours. Revente visée autour de 8 400 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Disques légèrement usés (mineur)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90331946.jpg"
+  },
+  {
+   "id": 90302272,
+   "tier": 5000,
+   "title": "Ford Focus diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302272.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 9.5,
+    "meca": 7.5
+   },
+   "total": 4957,
+   "cote": 9199,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=focus&regdate=2018-2020&mileage=153500-213500&fuel=2",
+   "coteN": 34,
+   "marge": 4202,
+   "notes": "2019, 183 500 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 4 140 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « focus diesel », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/10/2026 (photo du PV dans la galerie) : une seule majeure, réglage des feux de croisement. Mineures : disques AV un peu usés, usure anormale des pneus AV. Km au CT précédent : 153 054 (03/2025).",
+   "advice": "CT très propre : juste les feux à régler (c'est pour toi) et un parallélisme à vérifier vu l'usure des pneus AV. TDCi : regarde fumées et ralenti à froid. Lot de flotte (Chayette & Cheval, Paris), kilométrage non garanti mais cohérent avec les CT. Revente visée autour de 8 400 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Réglage des feux de croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302272.jpg",
+   "new": "12h37",
+   "rank": 2
+  },
+  {
+   "id": 90331844,
+   "tier": 5000,
+   "title": "Dacia Sandero SCe 75",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331844.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 4248,
+   "cote": 8135,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20sandero&regdate=2018-2020&mileage=68444-128444&fuel=1",
+   "coteN": 12,
+   "marge": 3697,
+   "notes": "2019, 98 444 km, essence, boîte manuelle. Estimation catalogue 2 200 €, prix probable au marteau 3 650 €. Cote = médiane des prix demandés sur LeBonCoin (12 annonces « dacia sandero », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : pare-chocs arrière.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Revente visée autour de 7 400 € ; ne dépasse pas 4 200 € au marteau.",
+   "flags": [],
+   "maxBid": 4200,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-chocs arrière",
+     "level": 2
+    },
+    {
+     "label": "Code OBD P0420 (mineur)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90331844.jpg"
+  },
+  {
+   "id": 90331848,
+   "tier": 5000,
+   "title": "Peugeot 208 Affaire BlueHDi 100",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331848.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.4,
+    "ct": 9.5,
+    "meca": 7.5
+   },
+   "total": 3733,
+   "cote": 7100,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2019-2021&mileage=165125-225125&fuel=2",
+   "coteN": 33,
+   "marge": 3327,
+   "notes": "2020, 195 125 km, diesel, boîte manuelle. Estimation catalogue 2 000 €, prix probable au marteau 3 200 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « peugeot 208 », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : réglage des feux seulement.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Annonce : sans roue de secours. Revente visée autour de 6 500 € ; ne dépasse pas 3 650 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 3650,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90331848.jpg"
+  },
+  {
+   "id": 90302257,
+   "tier": 5000,
+   "title": "Peugeot 208 diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302257.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.1,
+    "ct": 9.5,
+    "meca": 8
+   },
+   "total": 3784,
+   "cote": 6990,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=120357-180357&fuel=2",
+   "coteN": 34,
+   "marge": 3166,
+   "notes": "2017, 150 357 km (non garantis). Estimation catalogue 2 000 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 13/10/2026 (photo du PV dans la galerie) : une seule majeure, réglage des feux de croisement. Mineures : disques AV un peu usés, panneau ARG abîmé. Km : 147 634 au CT du 06/01/2026.",
+   "advice": "CT très propre : seulement les feux à régler, c'est pour toi. Prévois des disques et plaquettes AV bientôt. Diesel 4 CV (1.6 BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP. Revente visée autour de 6 400 € ; ne dépasse pas 3 500 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 3500,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Réglage des feux de croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302257.jpg",
+   "new": "12h37",
+   "rank": 5
+  },
+  {
+   "id": 90331938,
+   "tier": 5000,
+   "title": "Fiat 500 1.2 69 Lounge",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331938.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 9.2,
+    "meca": 8.0
+   },
+   "total": 3676,
+   "cote": 6990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiat%20500&regdate=2013-2015&mileage=48918-108918&fuel=1",
+   "coteN": 33,
+   "marge": 3164,
+   "notes": "2014, 78 918 km, essence, boîte manuelle. Estimation catalogue 2 500 €, prix probable au marteau 3 150 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « fiat 500 », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : câble de frein à main.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. Petit essence atmosphérique : mécanique simple, idéale pour une revente rapide à un jeune conducteur. Annonce : sans roue de secours. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [],
+   "maxBid": 3600,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Câble de frein à main",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90331938.jpg"
+  },
+  {
+   "id": 90331915,
+   "tier": 5000,
+   "title": "Renault Clio IV Société dCi 75",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331915.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.4,
+    "ct": 8.0,
+    "meca": 6.5
+   },
+   "total": 4705,
+   "cote": 8990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2015-2017&mileage=73600-133600&fuel=2",
+   "coteN": 34,
+   "marge": 3795,
+   "notes": "2016, 103 600 km, diesel, boîte manuelle. Estimation catalogue 3 000 €, prix probable au marteau 4 050 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault clio », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : opacité trop élevée (FAP/EGR à nettoyer).",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité au-delà de la limite (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité au-delà de la limite",
+     "level": 3
+    },
+    {
+     "label": "Plaque d'immatriculation",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
+   "photo": "data/photos/90331915.jpg"
+  },
+  {
+   "id": 90302190,
+   "tier": 5000,
+   "title": "Peugeot 208 diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302190.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.4,
+    "ct": 7.9,
+    "meca": 8
+   },
+   "total": 4686,
+   "cote": 8690,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=74163-134163&fuel=2",
+   "coteN": 34,
+   "marge": 3664,
+   "notes": "2017, 104 163 km (non garantis). Estimation catalogue 2 000 €, prix probable au marteau 3 910 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT 06/11/2026 : 3 défaillances majeures (pneus, pare-chocs AVD, feux), 3 mineures.",
+   "advice": "CT du 06/11/2026 léger pour toi : 4 pneus, un pare-chocs à refixer, réglage des phares, disques avant. Tout est dans ce que tu fais toi-même. Diesel 4 CV (1.6 HDi/BlueHDi) : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Lot d'une vente de flotte (Chayette & Cheval, Paris) : kilométrage non garanti, souvent entretenu mais carrosserie marquée. Revente visée autour de 7 900 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneumatiques AVG, ARD, AVD, ARG (majeure)",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AVD mal fixé (majeure)",
+     "level": 2
+    },
+    {
+     "label": "Orientation des feux de croisement (majeure)",
+     "level": 1
+    },
+    {
+     "label": "Disques de frein AV usés (mineure)",
+     "level": 1
+    },
+    {
+     "label": "Corrosion du berceau AV (mineure)",
+     "level": 1
+    },
+    {
+     "label": "Échappement endommagé (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302190.jpg",
+   "new": "12h37",
+   "rank": 8
+  },
+  {
+   "id": 90267250,
+   "tier": 5000,
+   "title": "Dacia Sandero 1.5 dCi 90 Fap Lauréate",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267250.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.8,
+    "ct": 8.2,
+    "meca": 8.0
+   },
+   "total": 3670,
+   "cote": 6990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20sandero%20dci&regdate=2012-2014&mileage=74744-134744",
+   "coteN": 35,
+   "marge": 3090,
+   "notes": "2013, 104 744 km. Estimation catalogue 2 200 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « dacia sandero dci », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : 4 panneaux, portes AVG/ARG. Opacité correcte (0,15)",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 6 400 € ; ne dépasse pas 3 600 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 3600,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pare-chocs AR",
+     "level": 2
+    },
+    {
+     "label": "Réglage feu de croisement AVG",
+     "level": 1
+    },
+    {
+     "label": "Glace de clignotant ARD",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 9,
+   "photo": "data/photos/90267250.jpg"
+  },
+  {
+   "id": 90332390,
+   "tier": 5000,
+   "title": "Renault Mégane III dCi 110 Authentique",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332390.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.8,
+    "ct": 7.5,
+    "meca": 8.0
+   },
+   "total": 3561,
+   "cote": 6745,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2012-2014&mileage=112675-172675&fuel=2",
+   "coteN": 32,
+   "marge": 2984,
+   "notes": "2013, 142 675 km, diesel, boîte manuelle. Estimation catalogue 2 000 €, prix probable au marteau 3 050 €. Cote = médiane des prix demandés sur LeBonCoin (32 annonces « renault megane », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : feux et rétroviseur.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 6 200 € ; ne dépasse pas 3 450 € au marteau.",
+   "flags": [],
+   "maxBid": 3450,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Rétroviseur",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Feu arrière",
+     "level": 1
+    },
+    {
+     "label": "Feu stop",
+     "level": 1
+    },
+    {
+     "label": "Clignotant mal fixé",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90332390.jpg"
+  },
+  {
+   "id": 90331866,
+   "tier": 5000,
+   "title": "Peugeot 208 Affaire e-HDi 92",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331866.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 8,
+    "marge": 9.3,
+    "ct": 10,
+    "meca": 7.5
+   },
+   "total": 3275,
+   "cote": 6170,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2013-2015&mileage=137921-197921&fuel=2",
+   "coteN": 34,
+   "marge": 2855,
+   "notes": "2014, 167 921 km, diesel, boîte manuelle. Estimation catalogue 2 000 €, prix probable au marteau 2 800 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « peugeot 208 », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : CT favorable, corrosion mineure.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 5 600 € ; ne dépasse pas 3 150 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 3150,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Corrosion (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90331866.jpg"
+  },
+  {
+   "id": 90331983,
+   "tier": 5000,
+   "title": "Renault Clio IV Société dCi 75",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331983.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 8,
+    "marge": 9.2,
+    "ct": 10,
+    "meca": 6.5
+   },
+   "total": 3104,
+   "cote": 5844,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2015-2017&mileage=172835-232835&fuel=2",
+   "coteN": 34,
+   "marge": 2700,
+   "notes": "2016, 202 835 km, diesel, boîte manuelle. Estimation catalogue 1 400 €, prix probable au marteau 2 650 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault clio », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : CT favorable, défauts mineurs seulement.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 5 300 € ; ne dépasse pas 3 000 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 3000,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Pneu et soufflets d'amortisseur (mineurs)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90331983.jpg"
+  },
+  {
+   "id": 90302264,
+   "tier": 5000,
+   "title": "Citroën C3 diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302264.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.1,
+    "ct": 7.9,
+    "meca": 8
+   },
+   "total": 3524,
+   "cote": 6500,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=c3&regdate=2013-2015&mileage=76000-136000&fuel=2",
+   "coteN": 33,
+   "marge": 2636,
+   "notes": "2014, 106 000 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 2 925 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « c3 diesel », 2013 à 2015, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 30/11/2026 (photo du PV dans la galerie) : majeures : 4 pneus, amortisseur ARD, réglage des feux. Mineures : antibrouillards, échappement abîmé sans fuite, portière ARD, panneau D, garde-boue AVG. Km : 105 552 au CT de 02/2026.",
+   "advice": "CT à ta portée : 4 pneus, un amortisseur AR et le réglage des feux, compte environ 350 € de pièces. Fais aussi le parallélisme (ripage −6,8 m/km). Diesel 4 CV : moteur simple et costaud. Revente visée autour de 6 000 € ; ne dépasse pas 3 250 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 3250,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "4 pneus gravement endommagés",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur ARD",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux de croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302264.jpg",
+   "new": "12h37",
+   "rank": 13
+  },
+  {
+   "id": 90332083,
+   "tier": 5000,
+   "title": "Dacia Duster dCi 110 Ambiance",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332083.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.8,
+    "ct": 6.4,
+    "meca": 6.5
+   },
+   "total": 4648,
+   "cote": 8940,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20duster&regdate=2015-2017&mileage=126275-186275&fuel=2",
+   "coteN": 34,
+   "marge": 3502,
+   "notes": "2016, 156 275 km, diesel, boîte manuelle. Estimation catalogue 3 700 €, prix probable au marteau 4 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « dacia duster », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : FAP (P242F), préchauffage, amortisseur.",
+   "advice": "Le point à chiffrer avant d'enchérir : codes obd p0380 + p242f (préchauffage / fap) (compte environ 450 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : centralisation à contrôler. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Codes OBD P0380 + P242F (préchauffage / FAP)",
+     "level": 3
+    },
+    {
+     "label": "Amortisseur qui fuit",
+     "level": 2
+    },
+    {
+     "label": "Rotule",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 14,
+   "photo": "data/photos/90332083.jpg"
+  },
+  {
+   "id": 90266775,
+   "tier": 5000,
+   "title": "Opel Astra 1.6 Cdti 136 ch START/STOP Innovation",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266775.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.4,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 4419,
+   "cote": 8000,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=opel%20astra%20cdti&regdate=2016-2018&mileage=105100-165100",
+   "coteN": 35,
+   "marge": 2941,
+   "notes": "2017, 135 100 km. Estimation catalogue 3 800 €, prix probable au marteau 3 800 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « opel astra cdti », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Code P0401 (anomalie mineure). Corrosion berceau AV. Plaquettes AV usure importante, disques AV légèrement usés, protections d'amortisseurs AV. Opacité conforme. Pas de défaut carrosserie noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : code défaut p0401 (vanne egr) (compte environ 450 € au garage). Revente visée autour de 7 300 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Code défaut P0401 (vanne EGR)",
+     "level": 3
+    },
+    {
+     "label": "Frein de stationnement insuffisant (10 % pour 18 %)",
+     "level": 2
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90266775.jpg"
+  },
+  {
+   "id": 90332124,
+   "tier": 5000,
+   "title": "Renault Mégane III CC dCi 130",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332124.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 7.9,
+    "ct": 6.6,
+    "meca": 8.0
+   },
+   "total": 3390,
+   "cote": 6500,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2009-2011&mileage=70482-130482&fuel=2",
+   "coteN": 35,
+   "marge": 2580,
+   "notes": "2010, 100 482 km, diesel, boîte manuelle. Estimation catalogue 2 400 €, prix probable au marteau 2 900 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault megane », 2009 à 2011, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : pneus, disques arrière, rotule.",
+   "advice": "dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 5 900 € ; ne dépasse pas 3 350 € au marteau.",
+   "flags": [],
+   "maxBid": 3350,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Disques arrière",
+     "level": 2
+    },
+    {
+     "label": "Pneus (3)",
+     "level": 2
+    },
+    {
+     "label": "Rotule",
+     "level": 2
+    },
+    {
+     "label": "Cabochon de clignotant",
+     "level": 1
+    },
+    {
+     "label": "Antibrouillard",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 16,
+   "photo": "data/photos/90332124.jpg"
+  },
+  {
+   "id": 90331334,
+   "tier": 5000,
+   "title": "Renault Mégane IV Blue dCi 115 Evolution",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331334.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 8,
+    "marge": 8.6,
+    "ct": 7.1,
+    "meca": 6.5
+   },
+   "total": 4934,
+   "cote": 9490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2021-2023&mileage=176544-236544&fuel=2",
+   "coteN": 34,
+   "marge": 4066,
+   "notes": "2022, 206 544 km, diesel, boîte manuelle. Estimation catalogue 4 000 €, prix probable au marteau 4 250 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault megane », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : freins arrière, stabilisatrice ; longeron légèrement déformé noté en mineur.",
+   "advice": "dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 8 700 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Plaquettes arrière",
+     "level": 2
+    },
+    {
+     "label": "Fixation de barre stabilisatrice",
+     "level": 2
+    },
+    {
+     "label": "Déformation légère de longeron (mineure)",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 17,
+   "photo": "data/photos/90331334.jpg"
+  },
+  {
+   "id": 90246452,
+   "tier": 5000,
+   "title": "Smart Fortwo",
+   "url": "https://www.interencheres.com/vehicules/x-695578/lot-90246452.html",
+   "city": "Sas Nouvelle Étude - Missika Thelliez, Paris",
+   "saleAt": "2026-12-09T14:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 8,
+    "marge": 8.6,
+    "ct": 5,
+    "meca": 8.0
+   },
+   "total": 4846,
+   "cote": 8990,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=smart%20fortwo&regdate=2015-2017&mileage=60526-120526",
+   "coteN": 35,
+   "marge": 3844,
+   "notes": "2016, 90 526 km. Estimation catalogue 3 500 €, prix probable au marteau 4 046 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « smart fortwo », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de PV : ni PDF, ni photo de PV dans la galerie (6 photos vérifiées).",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. Revente visée autour de 8 200 € ; ne dépasse pas 4 150 € au marteau.",
+   "flags": [
+    "Sans CT lu",
+    "Déjà vue hier"
+   ],
+   "maxBid": 4150,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "rank": 18,
+   "photo": "data/photos/90246452.jpg"
+  },
+  {
+   "id": 90331318,
+   "tier": 5000,
+   "title": "Renault Clio IV dCi 90 Business",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331318.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.6,
+    "ct": 5.9,
+    "meca": 6.5
+   },
+   "total": 4476,
+   "cote": 8545,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2018-2020&mileage=120647-180647&fuel=2",
+   "coteN": 24,
+   "marge": 3239,
+   "notes": "2019, 150 647 km, diesel, boîte manuelle. Estimation catalogue 3 600 €, prix probable au marteau 3 850 €. Cote = médiane des prix demandés sur LeBonCoin (24 annonces « renault clio », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : pare-brise, plaquettes, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 7 800 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Plaquettes",
+     "level": 2
+    },
+    {
+     "label": "Pare-brise fissuré",
+     "level": 2
+    },
+    {
+     "label": "Ampoule",
+     "level": 1
+    },
+    {
+     "label": "Catadioptre",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 19,
+   "photo": "data/photos/90331318.jpg"
+  },
+  {
+   "id": 90332192,
+   "tier": 5000,
+   "title": "Peugeot 5008 1.6 HDi 115 Allure 5pl",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332192.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 7.6,
+    "ct": 6.7,
+    "meca": 6.5
+   },
+   "total": 3904,
+   "cote": 7400,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%205008&regdate=2012-2014&mileage=111071-171071&fuel=2",
+   "coteN": 35,
+   "marge": 2816,
+   "notes": "2013, 141 071 km, diesel, boîte manuelle. Estimation catalogue 3 300 €, prix probable au marteau 3 350 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 5008 », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : rotule, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. 1.6 HDi : écoute le turbo et vérifie l'injection (fuite aux injecteurs, joints cuivre) à froid. Annonce : sans roue de secours. Revente visée autour de 6 800 € ; ne dépasse pas 3 800 € au marteau.",
+   "flags": [],
+   "maxBid": 3800,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Rotule",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 20,
+   "photo": "data/photos/90332192.jpg"
+  },
+  {
+   "id": 90302196,
+   "tier": 5000,
+   "title": "Ford Fiesta diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302196.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 6.3,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 3612,
+   "cote": 6200,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=fiesta&regdate=2014-2016&mileage=102195-162195&fuel=2",
+   "coteN": 34,
+   "marge": 1948,
+   "notes": "2015, 132 195 km (non garantis). Estimation catalogue 3 000 €, prix probable au marteau 3 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « fiesta diesel », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 06/11/2026 (photo du PV dans la galerie) : majeures : fuite de liquide à l'AV, pare-chocs AR mal fixé, réglage des feux. Mineure : antibrouillards. Km : 129 832 au CT du 04/08/2026.",
+   "advice": "Le point à chiffrer avant d'enchérir : la fuite à l'avant (huile, liquide de refroidissement ou boîte ?), compte environ 450 € au garage. Le pare-chocs et les feux sont pour toi. TDCi : regarde fumées et ralenti. Revente visée autour de 5 700 € ; ne dépasse pas 3 100 € au marteau.",
+   "flags": [
+    "Fuite AV",
+    "Déjà vue hier"
+   ],
+   "maxBid": 3100,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide excessive à l'AV",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AR mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux de croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302196.jpg",
+   "new": "12h37",
+   "rank": 21
+  },
+  {
+   "id": 90332386,
+   "tier": 5000,
+   "title": "Citroën Berlingo Multispace BlueHDi 100 XTR+",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332386.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.1,
+    "ct": 5.4,
+    "meca": 5.0
+   },
+   "total": 4934,
+   "cote": 9490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20berlingo%20multispace&regdate=2016-2018&mileage=124178-184178&fuel=2",
+   "coteN": 34,
+   "marge": 3356,
+   "notes": "2017, 154 178 km, diesel, boîte manuelle. Estimation catalogue 4 000 €, prix probable au marteau 4 250 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « citroen berlingo multispace », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : vitrage, pneus arrière, opacité, fuite.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 8 700 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Vitrage",
+     "level": 2
+    },
+    {
+     "label": "Pneus arrière",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 22,
+   "photo": "data/photos/90332386.jpg"
+  },
+  {
+   "id": 90302288,
+   "tier": 5000,
+   "title": "Peugeot 208 diesel (4 CV)",
+   "url": "https://www.interencheres.com/vehicules/x-695314/lot-90302288.html",
+   "city": "Ovv Chayette & Cheval, Paris",
+   "saleAt": "2026-12-09T12:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 10,
+    "marge": 6.4,
+    "ct": 5.1,
+    "meca": 6.5
+   },
+   "total": 3784,
+   "cote": 6990,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=208&regdate=2016-2018&mileage=110310-170310&fuel=2",
+   "coteN": 34,
+   "marge": 2226,
+   "notes": "2017, 140 310 km (non garantis). Estimation catalogue 2 500 €, prix probable au marteau 3 146 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « 208 diesel », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/06/2026 (photo du PV dans la galerie, il date de plus de 5 mois) : majeures : fuite de liquide à l'AV, amortisseurs AR, pare-brise fissuré, pare-chocs AR, essuie-glaces, ampoules de phares. Mineures : freinage AR déséquilibré, disques AV, lave-glace, éclairage de plaque, garde-boue AVD.",
+   "advice": "Le point à chiffrer avant d'enchérir : la fuite à l'avant (compte environ 450 € au garage). Pour toi : amortisseurs AR, essuie-glaces, ampoules, pare-chocs. Le pare-brise passe souvent par l'assurance bris de glace. Le CT de juin sera trop vieux pour revendre, refais-en un. Ne dépasse pas 3 000 € au marteau.",
+   "flags": [
+    "Fuite AV",
+    "CT de juin",
+    "Déjà vue hier"
+   ],
+   "maxBid": 3500,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide excessive à l'AV",
+     "level": 3
+    },
+    {
+     "label": "Amortisseurs AR (ARD, ARG)",
+     "level": 2
+    },
+    {
+     "label": "Pare-brise fissuré",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs AR mal fixé",
+     "level": 2
+    },
+    {
+     "label": "Balais d'essuie-glace",
+     "level": 1
+    },
+    {
+     "label": "Ampoules de phares",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.18,
+   "feeFixed": 72,
+   "photo": "data/photos/90302288.jpg",
+   "new": "12h37",
+   "rank": 23
+  },
+  {
+   "id": 90331864,
+   "tier": 5000,
+   "title": "Nissan Qashqai 1.5 dCi 110 Visia",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331864.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 8,
+    "marge": 6.6,
+    "ct": 5.2,
+    "meca": 4.5
+   },
+   "total": 3904,
+   "cote": 7490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=nissan%20qashqai&regdate=2012-2014&mileage=144979-204979&fuel=2",
+   "coteN": 35,
+   "marge": 2456,
+   "notes": "2013, 174 979 km, diesel, boîte manuelle. Estimation catalogue 2 000 €, prix probable au marteau 3 350 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « nissan qashqai », 2012 à 2014, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : rotules de direction, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : rotules de direction et fuite de liquide avant (compte environ 900 € au garage). dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : ouverture coffre défaillante. Revente visée autour de 6 800 € ; ne dépasse pas 3 850 € au marteau.",
+   "flags": [],
+   "maxBid": 3850,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Rotules de direction",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Soufflet de rotule",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glace arrière",
+     "level": 1
+    },
+    {
+     "label": "Antibrouillard",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 24,
+   "photo": "data/photos/90331864.jpg"
+  },
+  {
+   "id": 90331269,
+   "tier": 5000,
+   "title": "Mini One D 95 5 portes",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331269.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 5,
+    "marge": 7.3,
+    "ct": 5.6,
+    "meca": 6.0
+   },
+   "total": 4762,
+   "cote": 8990,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=mini&regdate=2014-2016&mileage=134432-194432&fuel=2",
+   "coteN": 17,
+   "marge": 3288,
+   "notes": "2015, 164 432 km, diesel, boîte manuelle. Estimation catalogue 4 100 €, prix probable au marteau 4 100 €. Cote = médiane des prix demandés sur LeBonCoin (17 annonces « mini », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : trains roulants et feux, opacité non mesurable.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Mini : chaîne de distribution et fuites d'huile à surveiller, pièces plus chères qu'une citadine française. Marque premium ou moins courante : la revente peut prendre un peu plus de temps. Annonce : sans roue de secours. Revente visée autour de 8 200 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Ressort / barre stabilisatrice endommagé",
+     "level": 2
+    },
+    {
+     "label": "Amortisseurs mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 25,
+   "photo": "data/photos/90331269.jpg"
+  },
+  {
+   "id": 90266863,
+   "tier": 5000,
+   "title": "Dacia Sandero TCe 90 E6 Stepway Prestige EASY-R",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266863.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 10,
+    "marge": 5.6,
+    "ct": 1.1,
+    "meca": 5.0
+   },
+   "total": 4648,
+   "cote": 8490,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20sandero%20tce&regdate=2015-2017&mileage=55680-115680",
+   "coteN": 35,
+   "marge": 2372,
+   "notes": "2016, 85 680 km. Estimation catalogue 4 000 €, prix probable au marteau 4 000 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « dacia sandero tce », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Panneaux des 4 coins, portes AVD, ARD. Disques AV légèrement usés. Émissions conformes. Pas de défaut châssis noté.",
+   "advice": "Le point à chiffrer avant d'enchérir : jeu dans la timonerie de direction av, avd, avg et une commande de conduite ne fonctionne pas correctement (compte environ 900 € au garage). TCe 90 : moteur correct mais surveille la consommation d'huile et la chaîne au démarrage à froid. Revente visée autour de 7 800 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Défaillance critique",
+    "Vente pro",
+    "Déjà vue hier"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Jeu dans la timonerie de direction AV, AVD, AVG",
+     "level": 3
+    },
+    {
+     "label": "Une commande de conduite ne fonctionne pas correctement",
+     "level": 3
+    },
+    {
+     "label": "CRITIQUE : Rotule de suspension AVG",
+     "level": 2
+    },
+    {
+     "label": "CRITIQUE : Risque de détachement",
+     "level": 2
+    },
+    {
+     "label": "Amortisseurs AVG+AVD mal fixés",
+     "level": 2
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
+     "level": 1
+    },
+    {
+     "label": "Feux de croisement AVD+AVG",
+     "level": 1
+    },
+    {
+     "label": "Feu de recul s'allume sans marche arrière",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 26,
+   "photo": "data/photos/90266863.jpg"
+  },
+  {
+   "id": 90331328,
+   "tier": 5000,
+   "title": "Renault Mégane IV Blue dCi 115 EDC",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331328.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 5.5,
+   "sub": {
+    "reve": 8,
+    "marge": 6.1,
+    "ct": 3.6,
+    "meca": 3.5
+   },
+   "total": 4419,
+   "cote": 8444,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2020-2022&mileage=195281-255281&fuel=2",
+   "coteN": 30,
+   "marge": 2595,
+   "notes": "2021, 225 281 km, diesel, boîte auto. Estimation catalogue 2 000 €, prix probable au marteau 3 800 €. Cote = médiane des prix demandés sur LeBonCoin (30 annonces « renault megane », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : freins, bras, opacité, fuite ; longeron légèrement déformé noté en mineur.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : sans roue de secours. Revente visée autour de 7 700 € ; ne dépasse pas 4 300 € au marteau.",
+   "flags": [
+    "Boîte auto"
+   ],
+   "maxBid": 4300,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Plaquettes",
+     "level": 2
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Déformation légère de longeron (mineure)",
+     "level": 2
+    },
+    {
+     "label": "Plaque d'immatriculation",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 27,
+   "photo": "data/photos/90331328.jpg"
+  },
+  {
+   "id": 90331323,
+   "tier": 7000,
+   "title": "Renault Clio V Société Blue dCi 85",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331323.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.5,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 5735,
+   "cote": 10950,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio&regdate=2019-2021&mileage=99111-159111&fuel=2",
+   "coteN": 33,
+   "marge": 5175,
+   "notes": "2020, 129 111 km, diesel, boîte manuelle. Estimation catalogue 3 200 €, prix probable au marteau 4 950 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « renault clio », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : réglage des feux seulement.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Revente visée autour de 10 000 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 1,
+   "photo": "data/photos/90331323.jpg"
+  },
+  {
+   "id": 90331954,
+   "tier": 7000,
+   "title": "Renault Mégane IV Blue dCi 115",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331954.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.2,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 6021,
+   "cote": 11195,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2020-2022&mileage=123264-183264&fuel=2",
+   "coteN": 34,
+   "marge": 5134,
+   "notes": "2021, 153 264 km, diesel, boîte manuelle. Estimation catalogue 5 200 €, prix probable au marteau 5 200 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault megane », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : réglage des feux seulement.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 200 € ; ne dépasse pas 5 800 € au marteau.",
+   "flags": [],
+   "maxBid": 5800,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 2,
+   "photo": "data/photos/90331954.jpg"
+  },
+  {
+   "id": 90331690,
+   "tier": 7000,
+   "title": "Peugeot 208 BlueHDi 100 Premium",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331690.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.5,
+   "sub": {
+    "reve": 10,
+    "marge": 9.5,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 5220,
+   "cote": 9980,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208&regdate=2020-2022&mileage=121682-181682&fuel=2",
+   "coteN": 35,
+   "marge": 4760,
+   "notes": "2021, 151 682 km, diesel, boîte manuelle. Estimation catalogue 4 000 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 208 », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : CT favorable, aucun défaut.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Annonce : sans roue de secours. Revente visée autour de 9 100 € ; ne dépasse pas 5 150 € au marteau.",
+   "flags": [],
+   "maxBid": 5150,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 3,
+   "photo": "data/photos/90331690.jpg"
+  },
+  {
+   "id": 90331316,
+   "tier": 7000,
+   "title": "Renault Scénic IV dCi 95 Life",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331316.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 9.4,
+    "ct": 8.5,
+    "meca": 8.0
+   },
+   "total": 5964,
+   "cote": 11490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20scenic&regdate=2017-2019&mileage=110727-170727&fuel=2",
+   "coteN": 33,
+   "marge": 5406,
+   "notes": "2018, 140 727 km, diesel, boîte manuelle. Estimation catalogue 3 600 €, prix probable au marteau 5 150 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « renault scenic », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : ampoule et réglage des feux.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [],
+   "maxBid": 5950,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Ampoule",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Code OBD P0071 (mineur)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 4,
+   "photo": "data/photos/90331316.jpg"
+  },
+  {
+   "id": 90267158,
+   "tier": 7000,
+   "title": "Renault Clio Blue dCi 85 Business",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267158.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.9,
+    "ct": 9.2,
+    "meca": 8.0
+   },
+   "total": 6250,
+   "cote": 11490,
+   "decote": 46,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20clio%20blue%20dci&regdate=2019-2021&mileage=61560-121560",
+   "coteN": 35,
+   "marge": 5090,
+   "notes": "2020, 91 560 km. Estimation catalogue 5 400 €, prix probable au marteau 5 400 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault clio blue dci », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Genre VASP et non VP : carte grise à vérifier. Usure anormale pneus AR, antibrouillards AV. Opacité conforme. Ni carrosserie ni châssis notés.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Version société/VASP : vérifie la carte grise, une VP se revend bien mieux. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 5950,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu ARG gravement endommagé",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 5,
+   "photo": "data/photos/90267158.jpg"
+  },
+  {
+   "id": 90331850,
+   "tier": 7000,
+   "title": "Dacia Duster dCi 110 Black Touch",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331850.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.9,
+    "ct": 9.5,
+    "meca": 8.0
+   },
+   "total": 6364,
+   "cote": 11490,
+   "decote": 45,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20duster&regdate=2016-2018&mileage=105762-165762&fuel=2",
+   "coteN": 35,
+   "marge": 5086,
+   "notes": "2017, 135 762 km, diesel, boîte manuelle. Estimation catalogue 5 500 €, prix probable au marteau 5 500 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « dacia duster », 2016 à 2018, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : une ampoule de feu stop.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [],
+   "maxBid": 5950,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Ampoule de feu stop",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 6,
+   "photo": "data/photos/90331850.jpg"
+  },
+  {
+   "id": 90267228,
+   "tier": 7000,
+   "title": "Renault Mégane IV Berline Blue dCi 95 Zen",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267228.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.2,
+    "ct": 9.2,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11990,
+   "decote": 42,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20m%C3%A9gane%20blue%20dci&regdate=2019-2021&mileage=99018-159018",
+   "coteN": 35,
+   "marge": 4904,
+   "notes": "2020, 129 018 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « renault mégane blue dci », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Ouvrant AV détérioré. Disques AR légèrement usés, lave-glace, pression des pneus aux 4 roues. Opacité conforme. Pas de défaut châssis noté.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 11 000 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus AVG+AVD gravement endommagés",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 7,
+   "photo": "data/photos/90267228.jpg"
+  },
+  {
+   "id": 90331955,
+   "tier": 7000,
+   "title": "Renault Mégane IV Blue dCi 115",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331955.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 9.0,
+   "sub": {
+    "reve": 9,
+    "marge": 9.1,
+    "ct": 9.2,
+    "meca": 7.5
+   },
+   "total": 5106,
+   "cote": 9670,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2021-2023&mileage=166304-226304&fuel=2",
+   "coteN": 34,
+   "marge": 4414,
+   "notes": "2022, 196 304 km, diesel, boîte manuelle. Estimation catalogue 4 400 €, prix probable au marteau 4 400 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « renault megane », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : pneus avant.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 8 800 € ; ne dépasse pas 5 000 € au marteau.",
+   "flags": [],
+   "maxBid": 5000,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus avant",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 8,
+   "photo": "data/photos/90331955.jpg"
+  },
+  {
+   "id": 90267424,
+   "tier": 7000,
+   "title": "Renault Kadjar dCi 130 Energy Intens",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267424.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 10,
+    "marge": 8.8,
+    "ct": 6.6,
+    "meca": 8
+   },
+   "total": 6604,
+   "cote": 12690,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=kadjar&regdate=2017-2019&mileage=82864-142864&fuel=2",
+   "coteN": 33,
+   "marge": 5556,
+   "notes": "2018, 112 864 km. Estimation catalogue 5 100 €, prix probable au marteau 5 710 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « kadjar diesel », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 19/11/2026 : défavorable, 3 majeures légères (feu de croisement AVG, éclairage de plaque, pneu ARG), aucune critique, châssis RAS. Mineures : silentblocs aux 4 roues, amortisseurs AV déséquilibrés, code P0380 (bougies de préchauffage). Carrosserie marquée presque tout autour (porte AVG enfoncée sur la photo).",
+   "advice": "CT léger côté mécanique : ampoules, plaque et un pneu, c'est pour toi. Les bougies de préchauffage (P0380) se font au garage, environ 1 h. Le vrai coût, c'est la carrosserie : panneaux abîmés tout autour, donc revente plutôt à 11 000 € qu'à la cote si tu ne refais pas la porte. dCi 130 : moteur solide, vérifie que la vidange est à jour. Ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Carrosserie à reprendre",
+    "Déjà vue hier"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Pneu ARG gravement endommagé",
+     "level": 2
+    },
+    {
+     "label": "Carrosserie abîmée sur plusieurs panneaux",
+     "level": 2
+    },
+    {
+     "label": "Réglage feu de croisement AVG",
+     "level": 1
+    },
+    {
+     "label": "Éclairage plaque AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "decote": 48,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "photo": "data/photos/90267424.jpg",
+   "new": "19h45",
+   "rank": 9
+  },
+  {
+   "id": 90331708,
+   "tier": 7000,
+   "title": "Citroën C3 Société BlueHDi 100 Feel Nav",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331708.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.5,
+    "ct": 8.7,
+    "meca": 8.0
+   },
+   "total": 5792,
+   "cote": 10390,
+   "decote": 44,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c3&regdate=2020-2022&mileage=39558-99558&fuel=2",
+   "coteN": 24,
+   "marge": 4408,
+   "notes": "2021, 69 558 km, diesel, boîte manuelle. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (24 annonces « citroen c3 », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite légère : réglage des feux et pneus avant.",
+   "advice": "CT léger : tout est à ta portée, un week-end de travail et elle est prête à vendre. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Annonce : sans roue de secours. Revente visée autour de 9 500 € ; ne dépasse pas 5 400 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 5400,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneus avant",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 10,
+   "photo": "data/photos/90331708.jpg"
+  },
+  {
+   "id": 90266900,
+   "tier": 7000,
+   "title": "Peugeot 208 BlueHDi 100 Ss BVM6 Allure Auto Ecole",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266900.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 5.9,
+    "meca": 6.5
+   },
+   "total": 6759,
+   "cote": 12990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%20208%20bluehdi&regdate=2022-2024&mileage=49900-109900",
+   "coteN": 35,
+   "marge": 5401,
+   "notes": "2023, 79 900 km. Estimation catalogue 5 800 €, prix probable au marteau 5 846 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 208 bluehdi », 2022 à 2024, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Déformation mineure longeron/traverse D et déformation mineure du berceau AV. Panneaux des 4 coins. Vitrages AR, ARG, ARD non conformes, pression des pneus aux 4 roues, disques AV légèrement usés. Usage auto-école, panne",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite excessive de liquide av (compte environ 450 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Ex-auto-école : embrayage souvent fatigué, à tester. Revente visée autour de 11 900 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Vente pro",
+    "Déjà vue hier"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite excessive de liquide AV",
+     "level": 3
+    },
+    {
+     "label": "Pare-chocs AVG",
+     "level": 2
+    },
+    {
+     "label": "Garde-boue AV, risque de blessure/chute",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AVG+AVD",
+     "level": 1
+    },
+    {
+     "label": "Essuie-glaces AV+AR",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 11,
+   "photo": "data/photos/90266900.jpg"
+  },
+  {
+   "id": 90331772,
+   "tier": 7000,
+   "title": "Dacia Duster ECO-G 100 Prestige",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331772.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.4,
+    "ct": 7.2,
+    "meca": 5.5
+   },
+   "total": 6021,
+   "cote": 11500,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=dacia%20duster&regdate=2020-2022&mileage=114835-174835&fuel=3",
+   "coteN": 17,
+   "marge": 4839,
+   "notes": "2021, 144 835 km, GPL, boîte manuelle. Estimation catalogue 5 000 €, prix probable au marteau 5 200 €. Cote = médiane des prix demandés sur LeBonCoin (17 annonces « dacia duster », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : catalyseur (P0420), pneus avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : code obd p0420 (catalyseur) (compte environ 450 € au garage). ECO-G (GPL) : le détendeur est signalé défaillant, compte 250 à 400 € posé ; le GPL se revend bien. Annonce : détendeur GPL défaillant. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [],
+   "maxBid": 5950,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Code OBD P0420 (catalyseur)",
+     "level": 3
+    },
+    {
+     "label": "Pneus avant",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 12,
+   "photo": "data/photos/90331772.jpg"
+  },
+  {
+   "id": 90332026,
+   "tier": 7000,
+   "title": "Mini One 102 Marylebone",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332026.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 6,
+    "marge": 9.5,
+    "ct": 10,
+    "meca": 8.0
+   },
+   "total": 5220,
+   "cote": 9990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=mini&regdate=2014-2016&mileage=117226-177226&fuel=1",
+   "coteN": 27,
+   "marge": 4730,
+   "notes": "2015, 147 226 km, essence, boîte manuelle. Estimation catalogue 4 300 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (27 annonces « mini », 2014 à 2016, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (favorable) : CT favorable, soufflets d'amortisseur mineurs.",
+   "advice": "CT favorable : c'est rare ici, tu peux la remettre en vente presque tout de suite. Mini : chaîne de distribution et fuites d'huile à surveiller, pièces plus chères qu'une citadine française. Marque premium ou moins courante : la revente peut prendre un peu plus de temps. Annonce : toit ouvrant défaillant. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [],
+   "maxBid": 5200,
+   "repairLevel": 1,
+   "defects": [
+    {
+     "label": "Soufflets d'amortisseur (mineurs)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 13,
+   "photo": "data/photos/90332026.jpg"
+  },
+  {
+   "id": 90316007,
+   "tier": 7000,
+   "title": "Toyota RAV4 2.2 D-4D 150 2WD Limited Edition",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90316007.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.5,
+    "ct": 5,
+    "meca": 8
+   },
+   "total": 5792,
+   "cote": 10600,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=rav4&regdate=2011-2013&mileage=125878-185878&fuel=2",
+   "coteN": 34,
+   "marge": 4508,
+   "notes": "2012, 155 878 km. Estimation catalogue 5 000 €, prix probable au marteau 5 000 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « rav4 diesel », 2011 à 2013, ± 30 000 km ; prix d'annonce, pas prix de vente). Pas de CT publié sur l'annonce. Pas de PV : ni PDF, ni photo de PV dans la galerie (1 seule photo).",
+   "advice": "Pas de CT publié : enchère prudente, garde 300 à 500 € pour les mauvaises surprises. 2.2 D-4D : écoute le moteur à froid et regarde s'il y a de la fumée blanche ou une perte de liquide de refroidissement (joint de culasse sur ce moteur). Le RAV4 se revend vite et cher. Ne dépasse pas 5 500 € au marteau.",
+   "flags": [
+    "Sans CT lu",
+    "Déjà vue hier"
+   ],
+   "maxBid": 5500,
+   "repairLevel": 1,
+   "defects": [],
+   "ctRead": false,
+   "decote": 45,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "photo": "data/photos/90316007.jpg",
+   "new": "19h45",
+   "rank": 14
+  },
+  {
+   "id": 90331901,
+   "tier": 7000,
+   "title": "Citroën C4 Cactus Société BlueHDi 100",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331901.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 8.3,
+    "ct": 7.2,
+    "meca": 6.5
+   },
+   "total": 5220,
+   "cote": 9999,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citroen%20c4%20cactus&regdate=2018-2020&mileage=49624-109624&fuel=2",
+   "coteN": 35,
+   "marge": 4139,
+   "notes": "2019, 79 624 km, diesel, boîte manuelle. Estimation catalogue 4 500 €, prix probable au marteau 4 500 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « citroen c4 cactus », 2018 à 2020, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : soufflet de transmission, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : fuite de liquide avant (compte environ 450 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Version société (2 places) : vérifie la carte grise, une VP 5 places se revend bien mieux ; la cote LeBonCoin mélange les deux. Annonce : sans roue de secours. Revente visée autour de 9 100 € ; ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Version société"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Soufflet de transmission",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 15,
+   "photo": "data/photos/90331901.jpg"
+  },
+  {
+   "id": 90267050,
+   "tier": 7000,
+   "title": "Renault Clio IV TCe 75 Business",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90267050.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 9,
+    "marge": 8.1,
+    "ct": 7.4,
+    "meca": 8
+   },
+   "total": 5563,
+   "cote": 9990,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=clio&regdate=2018-2019&mileage=66764-126764&fuel=1",
+   "coteN": 28,
+   "marge": 4047,
+   "notes": "2019, 96 764 km. Estimation catalogue 4 800 €, prix probable au marteau 4 800 €. Cote = médiane des prix demandés sur LeBonCoin (28 annonces « clio essence » 2018 à 2019, ± 30 000 km, Clio V écartées ; prix d'annonce, pas prix de vente). CT du 19/11/2026 : défavorable, majeures : rétroviseur D, réglage des 2 feux, 4 pneus, boucle de ceinture ; aucune critique, châssis RAS, pas de code défaut. Mineures : plaquettes AV très usées, disques AV un peu usés, lave-glace. Carrosserie marquée sur le côté G et l'arrière.",
+   "advice": "CT à ta portée : 4 pneus, plaquettes AV, rétroviseur, réglage des feux et une boucle de ceinture. Compte environ 400 € de pièces. Carrosserie marquée à l'arrière et côté G, à retoucher pour bien vendre. TCe 75 : 3 cylindres simple, surveille juste l'huile. Ne dépasse pas 5 200 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 5200,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "4 pneus gravement endommagés",
+     "level": 2
+    },
+    {
+     "label": "Boucle de ceinture endommagée",
+     "level": 2
+    },
+    {
+     "label": "Plaquettes AV très usées",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur D",
+     "level": 1
+    },
+    {
+     "label": "Réglage des feux de croisement",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "decote": 44,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "photo": "data/photos/90267050.jpg",
+   "new": "19h45",
+   "rank": 16
+  },
+  {
+   "id": 90266942,
+   "tier": 7000,
+   "title": "Renault Clio V TCe 140 Intens",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266942.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 8.0,
+   "sub": {
+    "reve": 10,
+    "marge": 7.2,
+    "ct": 7,
+    "meca": 8
+   },
+   "total": 6135,
+   "cote": 10990,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=clio&regdate=2021-2023&mileage=90975-150975&fuel=1",
+   "coteN": 34,
+   "marge": 3955,
+   "notes": "2022, 120 975 km. Estimation catalogue 5 300 €, prix probable au marteau 5 300 €. Cote = médiane des prix demandés sur LeBonCoin (34 annonces « clio essence », 2021 à 2023, ± 30 000 km ; prix d'annonce, pas prix de vente). CT du 13/11/2026 : défavorable, majeures antipollution (système antipollution défectueux, OBD code P0071, émissions non mesurables), aucune critique. Mineures : parallélisme (ripage −10,4 m/km), usure pneu ARD. Déformation mineure longeron/traverse G et D, porte AVD et ouvrants détériorés.",
+   "advice": "Le point à chiffrer avant d'enchérir : l'antipollution. P0071 vise souvent le capteur de température d'air extérieur ou d'admission, pièce peu chère, mais compte jusqu'à 900 € au garage si c'est plus. Fais le parallélisme. La déformation mineure de longeron est notée au CT : à faire regarder, elle peut gêner la revente. Ne dépasse pas 5 700 € au marteau.",
+   "flags": [
+    "Antipollution",
+    "Déformation mineure châssis",
+    "Déjà vue hier"
+   ],
+   "maxBid": 5700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Antipollution défectueux, OBD P0071",
+     "level": 3
+    },
+    {
+     "label": "Émissions non mesurables",
+     "level": 3
+    },
+    {
+     "label": "Parallélisme (ripage)",
+     "level": 2
+    },
+    {
+     "label": "Déformation mineure longeron/traverse",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "decote": 44,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "photo": "data/photos/90266942.jpg",
+   "new": "19h45",
+   "rank": 17
+  },
+  {
+   "id": 90331298,
+   "tier": 7000,
+   "title": "Peugeot 3008 1.6 BlueHDi 120 Allure",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331298.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 8.1,
+    "ct": 5.9,
+    "meca": 5.0
+   },
+   "total": 5735,
+   "cote": 10990,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=peugeot%203008&regdate=2015-2017&mileage=133285-193285&fuel=2",
+   "coteN": 35,
+   "marge": 4425,
+   "notes": "2016, 163 285 km, diesel, boîte manuelle. Estimation catalogue 1 700 €, prix probable au marteau 4 950 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « peugeot 3008 », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : freins avant, amortisseur, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Annonce : FAP à contrôler. Revente visée autour de 10 100 € ; ne dépasse pas 5 700 € au marteau.",
+   "flags": [],
+   "maxBid": 5700,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Plaquettes avant",
+     "level": 2
+    },
+    {
+     "label": "Amortisseur arrière qui fuit",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Corrosion légère châssis / berceau (mineure)",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 18,
+   "photo": "data/photos/90331298.jpg"
+  },
+  {
+   "id": 90331894,
+   "tier": 7000,
+   "title": "Renault Mégane IV Blue dCi 115 EDC",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331894.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 10,
+    "marge": 7.4,
+    "ct": 5.4,
+    "meca": 5.0
+   },
+   "total": 6021,
+   "cote": 11490,
+   "decote": 48,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20megane&regdate=2020-2022&mileage=122000-182000&fuel=2",
+   "coteN": 33,
+   "marge": 4269,
+   "notes": "2021, 152 000 km, diesel, boîte auto. Estimation catalogue 5 200 €, prix probable au marteau 5 200 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « renault megane », 2020 à 2022, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : stabilisatrice, opacité, fuite avant.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 500 € ; ne dépasse pas 5 950 € au marteau.",
+   "flags": [
+    "Boîte auto"
+   ],
+   "maxBid": 5950,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Fixation de barre stabilisatrice",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs avant",
+     "level": 2
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 19,
+   "photo": "data/photos/90331894.jpg"
+  },
+  {
+   "id": 90266818,
+   "tier": 7000,
+   "title": "Renault Grand Scenic dCi 110 Energy Edc Intens",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266818.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 7.5,
+   "sub": {
+    "reve": 9,
+    "marge": 6.8,
+    "ct": 5.5,
+    "meca": 8.0
+   },
+   "total": 6936,
+   "cote": 11690,
+   "decote": 41,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20grand%20sc%C3%A9nic%20dci&regdate=2017-2019&mileage=117827-177827",
+   "coteN": 20,
+   "marge": 3964,
+   "notes": "2018, 147 827 km. Estimation catalogue 6 000 €, prix probable au marteau 6 000 €. Cote = médiane des prix demandés sur LeBonCoin (20 annonces « renault grand scénic dci », 2017 à 2019, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Code P0380 (anomalie mineure). Usure anormale des 3 autres pneus. Opacité conforme. Ni carrosserie ni châssis notés.",
+   "advice": "Beaucoup de petits travaux (5 postes freins/train avant/carrosserie), prévois environ 750 € de pièces. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Revente visée autour de 10 700 € ; ne dépasse pas 6 050 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 6050,
+   "repairLevel": 2,
+   "defects": [
+    {
+     "label": "Pneu ARD",
+     "level": 2
+    },
+    {
+     "label": "Ressorts/stabilisateurs AVD+AVG mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Bras/triangles AVD+AVG mal attachés",
+     "level": 2
+    },
+    {
+     "label": "Rotule de suspension AVG",
+     "level": 2
+    },
+    {
+     "label": "Bougies de préchauffage (code P0380)",
+     "level": 2
+    },
+    {
+     "label": "Rétroviseur AVD manquant/non conforme",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 20,
+   "photo": "data/photos/90266818.jpg"
+  },
+  {
+   "id": 90331322,
+   "tier": 7000,
+   "title": "Renault Grand Scénic IV Blue dCi 150 EDC",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90331322.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 7.0,
+   "sub": {
+    "reve": 9,
+    "marge": 7.3,
+    "ct": 4.8,
+    "meca": 6.0
+   },
+   "total": 5563,
+   "cote": 10490,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=renault%20grand%20scenic&regdate=2019-2021&mileage=151367-211367&fuel=2",
+   "coteN": 33,
+   "marge": 3837,
+   "notes": "2020, 181 367 km, diesel, boîte auto. Estimation catalogue 4 800 €, prix probable au marteau 4 800 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « renault grand scenic », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : freins avant, train avant, opacité.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct (compte environ 450 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Beaucoup de petits travaux (4 postes freins/train avant/carrosserie), prévois environ 600 € de pièces. dCi : écoute un bruit de coussinets ou d'injecteurs à froid ; vidange faite récemment = bon signe. Annonce : 7 places. Revente visée autour de 9 600 € ; ne dépasse pas 5 450 € au marteau.",
+   "flags": [
+    "Boîte auto"
+   ],
+   "maxBid": 5450,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Plaquettes et disques avant",
+     "level": 2
+    },
+    {
+     "label": "Rotule de bras / silentbloc de bras",
+     "level": 2
+    },
+    {
+     "label": "Rotule",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs avant",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 21,
+   "photo": "data/photos/90331322.jpg"
+  },
+  {
+   "id": 90266774,
+   "tier": 7000,
+   "title": "Citroen C4 Cactus BlueHDi 100 Ss BVM6 Shine Business",
+   "url": "https://www.interencheres.com/vehicules/x-687788/lot-90266774.html",
+   "city": "Alcopa Auction Paris Sud, Sainte-Geneviève-Des-Bois",
+   "saleAt": "2026-12-07T09:00:00.000Z",
+   "score": 6.5,
+   "sub": {
+    "reve": 10,
+    "marge": 5.6,
+    "ct": 5.5,
+    "meca": 3.5
+   },
+   "total": 6707,
+   "cote": 11190,
+   "decote": 40,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=citro%C3%ABn%20c4%20cactus%20bluehdi&regdate=2019-2021&mileage=49871-109871",
+   "coteN": 35,
+   "marge": 3133,
+   "notes": "2020, 79 871 km. Estimation catalogue 5 800 €, prix probable au marteau 5 800 €. Cote = médiane des prix demandés sur LeBonCoin (35 annonces « citroën c4 cactus bluehdi », 2019 à 2021, ± 30 000 km ; prix d'annonce, pas prix de vente). CT : Code P16EA. Aucune mineure. Opacité moyenne 0,47 pour une limite de 0,51 (une mesure à 0,52). Ni carrosserie ni châssis notés.",
+   "advice": "Le point à chiffrer avant d'enchérir : obd et dysfonctionnement antipollution important (compte environ 1350 € au garage). BlueHDi : un voyant antipollution veut souvent dire AdBlue ou FAP, compte 300 à 900 € si c'est le cas. Revente visée autour de 10 200 € ; ne dépasse pas 5 800 € au marteau.",
+   "flags": [
+    "Déjà vue hier"
+   ],
+   "maxBid": 5800,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "OBD",
+     "level": 3
+    },
+    {
+     "label": "Dysfonctionnement antipollution important",
+     "level": 3
+    },
+    {
+     "label": "Code défaut P16EA",
+     "level": 3
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 22,
+   "photo": "data/photos/90266774.jpg"
+  },
+  {
+   "id": 90332131,
+   "tier": 7000,
+   "title": "Volkswagen Golf 1.6 TDI 90",
+   "url": "https://www.interencheres.com/vehicules/x-675203/lot-90332131.html",
+   "city": "Alcopa Auction Beauvais, Sainte-Geneviève",
+   "saleAt": "2026-12-07T08:30:00.000Z",
+   "score": 6.0,
+   "sub": {
+    "reve": 8,
+    "marge": 6.5,
+    "ct": 3.6,
+    "meca": 3.5
+   },
+   "total": 5106,
+   "cote": 9690,
+   "decote": 47,
+   "coteUrl": "https://www.leboncoin.fr/recherche?category=2&text=volkswagen%20golf&regdate=2015-2017&mileage=171800-231800&fuel=2",
+   "coteN": 33,
+   "marge": 3154,
+   "notes": "2016, 201 800 km, diesel, boîte manuelle. Estimation catalogue 4 400 €, prix probable au marteau 4 400 €. Cote = médiane des prix demandés sur LeBonCoin (33 annonces « volkswagen golf », 2015 à 2017, ± 30 000 km ; prix d'annonce, pas prix de vente). CT (contre-visite) : Contre-visite : pneus, soufflet, opacité, fuite.",
+   "advice": "Le point à chiffrer avant d'enchérir : opacité non mesurable au ct et fuite de liquide avant (compte environ 900 € au garage). Pour l'opacité : roule 30 km sur voie rapide puis fais un nettoyage FAP/EGR avant la contre-visite, ça passe souvent sans pièce. Diesel : regarde fumées et ralenti, vérifie l'embrayage et le volant moteur (claquements au ralenti). Revente visée autour de 8 900 € ; ne dépasse pas 5 000 € au marteau.",
+   "flags": [],
+   "maxBid": 5000,
+   "repairLevel": 3,
+   "defects": [
+    {
+     "label": "Opacité non mesurable au CT",
+     "level": 3
+    },
+    {
+     "label": "Fuite de liquide avant",
+     "level": 3
+    },
+    {
+     "label": "Pneus arrière",
+     "level": 2
+    },
+    {
+     "label": "Pare-chocs avant",
+     "level": 2
+    },
+    {
+     "label": "Soufflet de transmission",
+     "level": 2
+    },
+    {
+     "label": "Réglage des feux",
+     "level": 1
+    },
+    {
+     "label": "Feu arrière",
+     "level": 1
+    }
+   ],
+   "ctRead": true,
+   "feeRate": 0.144,
+   "feeFixed": 72,
+   "rank": 23,
+   "photo": "data/photos/90332131.jpg"
+  }
+ ]
+}
