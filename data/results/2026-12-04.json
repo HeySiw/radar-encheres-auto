@@ -1,321 +1,356 @@
 {
-"date": "2026-12-04",
-"updatedAt": "2026-12-04T13:08:22Z",
-"items": [
-{
-"id": 90208123,
-"status": "vendu",
-"hammer": 6100,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208123.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208123.html"
-},
-{
-"id": 90208127,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208127.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208127.html"
-},
-{
-"id": 90208166,
-"status": "vendu",
-"hammer": 900,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html"
-},
-{
-"id": 90208269,
-"status": "vendu",
-"hammer": 3900,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208269.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208269.html"
-},
-{
-"id": 90208489,
-"status": "vendu",
-"hammer": 5900,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208489.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208489.html"
-},
-{
-"id": 90208528,
-"status": "vendu",
-"hammer": 5600,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208528.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208528.html"
-},
-{
-"id": 90208598,
-"status": "vendu",
-"hammer": 5000,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208598.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208598.html"
-},
-{
-"id": 90208602,
-"status": "vendu",
-"hammer": 3800,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208602.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208602.html"
-},
-{
-"id": 90208639,
-"status": "vendu",
-"hammer": 2000,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208639.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208639.html"
-},
-{
-"id": 90208696,
-"status": "vendu",
-"hammer": 5700,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208696.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208696.html"
-},
-{
-"id": 90208700,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208700.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208700.html"
-},
-{
-"id": 90208731,
-"status": "vendu",
-"hammer": 7900,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208731.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208731.html"
-},
-{
-"id": 90208735,
-"status": "vendu",
-"hammer": 6000,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208735.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208735.html"
-},
-{
-"id": 90208753,
-"status": "vendu",
-"hammer": 2300,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208753.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208753.html"
-},
-{
-"id": 90208769,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208769.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208769.html"
-},
-{
-"id": 90208771,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208771.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208771.html"
-},
-{
-"id": 90208780,
-"status": "vendu",
-"hammer": 3800,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208780.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208780.html"
-},
-{
-"id": 90208897,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208897.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208897.html"
-},
-{
-"id": 90208936,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208936.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208936.html"
-},
-{
-"id": 90208976,
-"status": "vendu",
-"hammer": 4700,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208976.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208976.html"
-},
-{
-"id": 90208993,
-"status": "vendu",
-"hammer": 1400,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90208993.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90208993.html"
-},
-{
-"id": 90209001,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90209001.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90209001.html"
-},
-{
-"id": 90209014,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90209014.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90209014.html"
-},
-{
-"id": 90209015,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90209015.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90209015.html"
-},
-{
-"id": 90209062,
-"status": "vendu",
-"hammer": 5500,
-"url": "https://www.interencheres.com/vehicules/x-692534/lot-90209062.html",
-"source": "https://www.interencheres.com/vehicules/x-692534/lot-90209062.html"
-},
-{
-"id": 90245132,
-"status": "vendu",
-"hammer": 4200,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245132.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245132.html"
-},
-{
-"id": 90245147,
-"status": "vendu",
-"hammer": 6900,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245147.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245147.html"
-},
-{
-"id": 90245157,
-"status": "vendu",
-"hammer": 3300,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245157.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245157.html"
-},
-{
-"id": 90245162,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245162.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245162.html"
-},
-{
-"id": 90245166,
-"status": "vendu",
-"hammer": 3350,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245166.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245166.html"
-},
-{
-"id": 90245168,
-"status": "vendu",
-"hammer": 3800,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245168.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245168.html"
-},
-{
-"id": 90245195,
-"status": "vendu",
-"hammer": 2400,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245195.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245195.html"
-},
-{
-"id": 90245203,
-"status": "vendu",
-"hammer": 4500,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245203.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245203.html"
-},
-{
-"id": 90245206,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245206.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245206.html"
-},
-{
-"id": 90245229,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245229.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245229.html"
-},
-{
-"id": 90245239,
-"status": "vendu",
-"hammer": 7800,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245239.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245239.html"
-},
-{
-"id": 90245270,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245270.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245270.html"
-},
-{
-"id": 90245370,
-"status": "vendu",
-"hammer": 2400,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245370.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245370.html"
-},
-{
-"id": 90245414,
-"status": "vendu",
-"hammer": 1000,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html"
-},
-{
-"id": 90245420,
-"status": "vendu",
-"hammer": 2300,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html"
-},
-{
-"id": 90245421,
-"status": "vendu",
-"hammer": 2500,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html"
-},
-{
-"id": 90245430,
-"status": "invendu",
-"hammer": null,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html"
-},
-{
-"id": 90245444,
-"status": "vendu",
-"hammer": 2500,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html"
-},
-{
-"id": 90245455,
-"status": "vendu",
-"hammer": 2100,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245455.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245455.html"
-},
-{
-"id": 90245463,
-"status": "vendu",
-"hammer": 6600,
-"url": "https://www.interencheres.com/vehicules/x-693507/lot-90245463.html",
-"source": "https://www.interencheres.com/vehicules/x-693507/lot-90245463.html"
-}
-]
+ "date": "2026-12-04",
+ "updatedAt": "2026-12-05T11:58:00Z",
+ "items": [
+  {
+   "id": 90208123,
+   "status": "vendu",
+   "hammer": 6100,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208123.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208123.html"
+  },
+  {
+   "id": 90208127,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208127.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208127.html"
+  },
+  {
+   "id": 90208166,
+   "status": "vendu",
+   "hammer": 900,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208166.html"
+  },
+  {
+   "id": 90208269,
+   "status": "vendu",
+   "hammer": 3900,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208269.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208269.html"
+  },
+  {
+   "id": 90208489,
+   "status": "vendu",
+   "hammer": 5900,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208489.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208489.html"
+  },
+  {
+   "id": 90208528,
+   "status": "vendu",
+   "hammer": 5600,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208528.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208528.html"
+  },
+  {
+   "id": 90208598,
+   "status": "vendu",
+   "hammer": 5000,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208598.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208598.html"
+  },
+  {
+   "id": 90208602,
+   "status": "vendu",
+   "hammer": 3800,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208602.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208602.html"
+  },
+  {
+   "id": 90208639,
+   "status": "vendu",
+   "hammer": 2000,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208639.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208639.html"
+  },
+  {
+   "id": 90208696,
+   "status": "vendu",
+   "hammer": 5700,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208696.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208696.html"
+  },
+  {
+   "id": 90208700,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208700.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208700.html"
+  },
+  {
+   "id": 90208731,
+   "status": "vendu",
+   "hammer": 7900,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208731.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208731.html"
+  },
+  {
+   "id": 90208735,
+   "status": "vendu",
+   "hammer": 6000,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208735.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208735.html"
+  },
+  {
+   "id": 90208753,
+   "status": "vendu",
+   "hammer": 2300,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208753.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208753.html"
+  },
+  {
+   "id": 90208769,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208769.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208769.html"
+  },
+  {
+   "id": 90208771,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208771.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208771.html"
+  },
+  {
+   "id": 90208780,
+   "status": "vendu",
+   "hammer": 3800,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208780.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208780.html"
+  },
+  {
+   "id": 90208897,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208897.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208897.html"
+  },
+  {
+   "id": 90208936,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208936.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208936.html"
+  },
+  {
+   "id": 90208976,
+   "status": "vendu",
+   "hammer": 4700,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208976.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208976.html"
+  },
+  {
+   "id": 90208993,
+   "status": "vendu",
+   "hammer": 1400,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208993.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208993.html"
+  },
+  {
+   "id": 90209001,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209001.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90209001.html"
+  },
+  {
+   "id": 90209014,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209014.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90209014.html"
+  },
+  {
+   "id": 90209015,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209015.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90209015.html"
+  },
+  {
+   "id": 90209062,
+   "status": "vendu",
+   "hammer": 5500,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209062.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90209062.html"
+  },
+  {
+   "id": 90245132,
+   "status": "vendu",
+   "hammer": 4200,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245132.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245132.html"
+  },
+  {
+   "id": 90245147,
+   "status": "vendu",
+   "hammer": 6900,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245147.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245147.html"
+  },
+  {
+   "id": 90245157,
+   "status": "vendu",
+   "hammer": 3300,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245157.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245157.html"
+  },
+  {
+   "id": 90245162,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245162.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245162.html"
+  },
+  {
+   "id": 90245166,
+   "status": "vendu",
+   "hammer": 3350,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245166.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245166.html"
+  },
+  {
+   "id": 90245168,
+   "status": "vendu",
+   "hammer": 3800,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245168.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245168.html"
+  },
+  {
+   "id": 90245195,
+   "status": "vendu",
+   "hammer": 2400,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245195.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245195.html"
+  },
+  {
+   "id": 90245203,
+   "status": "vendu",
+   "hammer": 4500,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245203.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245203.html"
+  },
+  {
+   "id": 90245206,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245206.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245206.html"
+  },
+  {
+   "id": 90245229,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245229.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245229.html"
+  },
+  {
+   "id": 90245239,
+   "status": "vendu",
+   "hammer": 7800,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245239.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245239.html"
+  },
+  {
+   "id": 90245270,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245270.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245270.html"
+  },
+  {
+   "id": 90245370,
+   "status": "vendu",
+   "hammer": 2400,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245370.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245370.html"
+  },
+  {
+   "id": 90245414,
+   "status": "vendu",
+   "hammer": 1000,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245414.html"
+  },
+  {
+   "id": 90245420,
+   "status": "vendu",
+   "hammer": 2300,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245420.html"
+  },
+  {
+   "id": 90245421,
+   "status": "vendu",
+   "hammer": 2500,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245421.html"
+  },
+  {
+   "id": 90245430,
+   "status": "invendu",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245430.html"
+  },
+  {
+   "id": 90245444,
+   "status": "vendu",
+   "hammer": 2500,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245444.html"
+  },
+  {
+   "id": 90245455,
+   "status": "vendu",
+   "hammer": 2100,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245455.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245455.html"
+  },
+  {
+   "id": 90245463,
+   "status": "vendu",
+   "hammer": 6600,
+   "url": "https://www.interencheres.com/vehicules/x-693507/lot-90245463.html",
+   "source": "https://www.interencheres.com/vehicules/x-693507/lot-90245463.html"
+  },
+  {
+   "id": 90208178,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208178.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208178.html (page retirée, HTTP 410)"
+  },
+  {
+   "id": 90208264,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208264.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208264.html (page retirée, HTTP 410)"
+  },
+  {
+   "id": 90208330,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90208330.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90208330.html (page retirée, HTTP 410)"
+  },
+  {
+   "id": 90209098,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90209098.html (page retirée, HTTP 410)"
+  },
+  {
+   "id": 90320607,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-692534/lot-90320607.html",
+   "source": "https://www.interencheres.com/vehicules/x-692534/lot-90320607.html (page retirée, HTTP 410)"
+  }
+ ]
 }
