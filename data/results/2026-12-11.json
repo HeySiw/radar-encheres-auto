@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-12T00:08:24.946649Z",
+ "updatedAt": "2026-12-13T17:41:12.130328+00:00",
  "items": [
   {
    "id": 90352494,
@@ -576,6 +576,41 @@
    "hammer": null,
    "url": "https://www.interencheres.com/vehicules/x-693509/lot-90373788.html",
    "source": "Interenchères, page du lot (pricing.auctioned ; 404 = lot retiré/remis en vente), lue le 12/12 à 1 h 30"
+  },
+  {
+   "id": 90352611,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352611.html",
+   "source": "Interenchères, page du lot (HTTP 410 = lot retiré, prix non publié), lue le 13/12 à 18 h 50"
+  },
+  {
+   "id": 90352820,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352820.html",
+   "source": "Interenchères, page du lot (HTTP 410 = lot retiré, prix non publié), lue le 13/12 à 18 h 50"
+  },
+  {
+   "id": 90352533,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-694966/lot-90352533.html",
+   "source": "Interenchères, page du lot (HTTP 410 = lot retiré, prix non publié), lue le 13/12 à 18 h 50"
+  },
+  {
+   "id": 90447648,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693509/lot-90447648.html",
+   "source": "Interenchères, page du lot (HTTP 410 = lot retiré, prix non publié), lue le 13/12 à 18 h 50"
+  },
+  {
+   "id": 90447643,
+   "status": "retiré",
+   "hammer": null,
+   "url": "https://www.interencheres.com/vehicules/x-693509/lot-90447643.html",
+   "source": "Interenchères, page du lot (HTTP 410 = lot retiré, prix non publié), lue le 13/12 à 18 h 50"
   }
  ]
 }
