@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-15",
+ "updatedAt": "2026-12-15T16:50:00Z",
+ "items": [
+  {
+   "id": 90314619,
+   "status": "vendu",
+   "hammer": 4200,
+   "url": "https://www.interencheres.com/vehicules/x-695070/lot-90314619.html",
+   "source": "Interenchères, page du lot (pricing.auctioned)"
+  },
+  {
+   "id": 90314616,
+   "status": "vendu",
+   "hammer": 3000,
+   "url": "https://www.interencheres.com/vehicules/x-695070/lot-90314616.html",
+   "source": "Interenchères, page du lot (pricing.auctioned)"
+  }
+ ]
+}
